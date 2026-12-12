@@ -1,0 +1,859 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(12 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1595
+20 de octubre de 2026
+Presentado por el señor Rivera Schatz
+(Por Petición de la Federación de Alcaldes de Puerto Rico)
+Coautores la señora Barlucea Rodríguez; el señor Colón La Santa; la señora Pérez Soto; los
+señores Reyes Berríos, Rosa Ramos, Sánchez Álvarez y Santos Ortiz
+Referido a las Comisiones de Seguridad Pública y Asuntos del Veterano; y de Asuntos
+Municipales
+LEY
+Para crear la “Ley del Programa VALOR — Veteranos en Apoyo a la Labor de Orden y
+Resguardo”, a fin de establecer un marco legal especial que autorice a los municipios
+a nombrar como agentes de sus Cuerpos de la Policía Municipal, mediante
+nombramiento especial, a los miembros retirados del sistema de rango de la Policía
+de Puerto Rico, sin menoscabo de la pensión que reciben; establecer los requisitos
+de elegibilidad, las evaluaciones y el procedimiento para la expedición de la
+Certificación de Elegibilidad por la Policía de Puerto Rico; disponer un régimen
+retributivo especial de equiparación salarial; establecer como requisito de
+elegibilidad haber acumulado no menos de veintisiete (27) y menos de cuarenta (40)
+créditos de Seguro Social; alinear el Programa con la Ley 17-2006, según enmendada,
+conocida como “Ley para el Empleo Prioritario de Personas Mayores de 60 Años” y
+su reglamentación, salvo en cuanto al requisito de edad; exceptuar a los
+participantes de la aplicación del Artículo 1 de la Ley Núm. 187 de 2 de mayo de
+1952, según enmendada, del Artículo 1 de la Ley Núm. 40 de 15 de junio de 1959,
+según enmendada, y de los Artículos 2-101(c) y 2-104 de la Ley Núm. 447 de 15 de
+mayo de 1951, según enmendada; disponer sobre la cobertura del Seguro Social
+federal y ordenar al Secretario de Hacienda, en su carácter de Administrador Estatal
+del Seguro Social, las gestiones necesarias al amparo de la Sección 218 de la Ley
+Federal de Seguridad Social; añadir un inciso (f) al Artículo 17 de la Ley 83-2025,
+conocida como “Ley de la Policía de Puerto Rico”; añadir un último párrafo al
+
+2
+Artículo 3.026 de la Ley 107-2020, según enmendada, conocida como “Código
+Municipal de Puerto Rico”; y otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La seguridad pública es el más elemental de los deberes del Estado y la condición
+sin la cual ningún otro derecho se disfruta plenamente. La Constitución de Puerto Rico
+encomienda a la Asamblea Legislativa proveer para la protección de la vida y la
+propiedad y el ordenamiento ha distribuido esa responsabilidad entre el Gobierno central
+y los municipios. Desde la Ley Núm. 19 de 12 de mayo de 1977, y hoy, bajo el Capítulo
+IV del Libro III de la Ley 107-2020, según enmendada, conocida como “Código Municipal
+de Puerto Rico”, los Cuerpos de la Policía Municipal atienden a diario el patrullaje
+preventivo, la vigilancia de planteles escolares, el ordenamiento del tránsito, la protección
+de la propiedad municipal, la seguridad en actividades cívicas y el auxilio en
+emergencias. Son, en el sentido más literal, la primera línea de contacto entre el
+ciudadano y la autoridad, y con frecuencia la única presencia policial visible en barrios y
+comunidades rurales.
+Esa primera línea está hoy adelgazada. Los Cuerpos de la Policía Municipal
+operan con plantillas incompletas en un contexto de contracción poblacional,
+competencia por el talento, migración de personal adiestrado hacia el sector privado y
+hacia otras jurisdicciones, y limitaciones fiscales severas. Formar un agente municipal
+nuevo exige convocatoria, investigación de antecedentes, evaluación médica y
+psicológica, academia y adiestramiento equivalente al de la Policía de Puerto Rico,
+período probatorio de dos (2) años conforme al Artículo 3.026 del Código Municipal, y
+años adicionales de experiencia de campo antes de que el municipio recupere la
+inversión. Ese ciclo, medido en años y en cientos de miles de dólares por promoción de
+reclutas, no guarda proporción con la urgencia del problema que enfrentan los alcaldes.
+Simultáneamente, y en la dirección contraria, el país pierde cada año a decenas de
+agentes plenamente adiestrados. La Ley Núm. 447 de 15 de mayo de 1951, según
+enmendada, clasifica a los miembros de la Policía de Puerto Rico y de los Cuerpos de la
+
+3
+Policía Municipal como servidores públicos de alto riesgo y les impone un retiro
+obligatorio a una edad en la que la inmensa mayoría de la fuerza laboral del país
+permanece activa; la Exposición de Motivos de la Ley 71-2019 lo recuerda al señalar que
+“los policías cuentan con una edad de retiro obligatoria de 58 años”. El oficial del sistema
+de rango que se acoge a su retiro formal, por edad o por años de servicio, se separa del
+servicio público en plenitud de facultades, con dos o tres décadas de experiencia
+operacional, certificaciones vigentes y un dominio del oficio que ninguna academia
+reproduce en el corto plazo. El Estado invirtió en formarlo durante toda una carrera y
+luego lo deja marchar.
+Se retira, además, con una pensión modesta. La Ley 3-2013 redujo sustancialmente
+los beneficios de retiro de los servidores públicos, y la Exposición de Motivos de la Ley
+71-2019 reconoce que “los policías son los únicos empleados públicos que recibieron una
+reducción sustancial en su derecho de pensión y no tienen acceso a los beneficios del
+Seguro Social”. La Asamblea Legislativa ha intentado paliar esa situación mediante la
+Ley 40-2020, que creó el Fideicomiso para el Retiro de la Policía y su pago
+complementario anual, y mediante la Ley 81-2020. Con todo, la realidad cotidiana de
+muchos policías retirados es la de buscar empleo en el sector privado, muchas veces fuera
+del campo de la seguridad y no pocas veces fuera de Puerto Rico, para completar un
+ingreso que no alcanza. Retienen la vocación, la destreza y la disposición de servir; lo que
+les falta es un cauce legal para hacerlo sin renunciar a lo que ya ganaron.
+A esa pérdida de capital humano se suma una circunstancia contributiva poco
+conocida y de enorme consecuencia. Puerto Rico suscribió con la Administración del
+Seguro Social federal un acuerdo bajo la Sección 218 de la Ley Federal de Seguridad
+Social, 42 U.S.C. § 418, que extendió la cobertura del Seguro Social a los empleados
+públicos del Gobierno de Puerto Rico y de sus municipios. Sin embargo, los miembros de
+la Policía quedaron fuera de esa cobertura durante décadas. La propia Ley Núm. 447 lo
+refleja al disponer, en su Artículo 2-101(e), que los beneficios del Plan de Coordinación
+con el Seguro Social aplican a los participantes “con excepción de los miembros del
+
+4
+Cuerpo de la Policía y los alcaldes”. Intentos posteriores de incorporación mediante
+referéndum, conforme exige la Sección 218(d)(3) de la ley federal, no alcanzaron la
+mayoría requerida.
+Solo a partir del 1 de enero de 2020, como resultado de la Ley 71-2019, los
+miembros del sistema de rango comenzaron a cotizar al Seguro Social. El mecanismo fue
+indirecto: dicha ley redujo la aportación obligatoria del policía al Plan de Aportaciones
+Definidas de la Ley 106-2017 de ocho punto cinco por ciento (8.5%) a dos punto tres por
+ciento (2.3%), lo que activó la cobertura obligatoria del Seguro Social bajo la Sección
+3121(b)(7)(F) del Código de Rentas Internas federal. Y la propia Ley 71-2019 permitió a
+los policías a quienes faltaran menos de diez (10) años para el retiro obligatorio optar por
+no participar, precisamente porque no alcanzarían los cuarenta (40) créditos que la ley
+federal exige para tener derecho a beneficios de jubilación. La Exposición de Motivos de
+la Ley 81-2020 lo advirtió con claridad: “para ser acreedores de estos beneficios, es
+necesario que hayan cumplido con un mínimo de años cotizando al sistema, lo cual podrá
+ser un reto para muchos miembros de la policía”. Quien se retira en estos años acumula,
+en el mejor de los casos, una fracción de esos cuarenta créditos; muchos no acumulan
+ninguno.
+Ese cuadro cambió favorablemente con la aprobación de la Social Security Fairness
+Act of 2023, Ley Pública 118-273, firmada el 5 de enero de 2025, que derogó el Windfall
+Elimination Provision y el Government Pension Offset con efecto para los beneficios
+pagaderos desde enero de 2024. Hasta entonces, los créditos que un pensionado de un
+sistema no cubierto lograra acumular se veían severamente recortados. Hoy valen
+íntegros. Un empleo cubierto, aun de retribución modesta, permite al oficial retirado
+acreditar los cuatro (4) créditos anuales y completar, en pocos años, la protección de
+jubilación, de sobrevivencia y de Medicare que su carrera policial no le brindó. Facilitar
+ese camino no es una concesión graciosa: es reparar, sin costo para el erario, una
+desventaja que el propio ordenamiento le impuso.
+
+5
+El Estado ya reconoce, desde hace dos décadas, que ayudar a una persona a
+completar sus créditos de Seguro Social es un fin público legítimo que merece un
+programa propio. La Ley 17-2006, según enmendada por la Ley 151-2015, conocida como
+“Ley para el Empleo Prioritario de Personas Mayores de 60 Años”, y el Reglamento Núm.
+8748 del Departamento del Trabajo y Recursos Humanos, aprobado el 13 de mayo de
+2016, sostienen el Programa de Empleo Prioritario de Gerontos —conocido como
+Programa de Acción Dorada— cuyo propósito es ofrecer a personas de edad avanzada
+una oportunidad de empleo para completar los créditos requeridos por la
+Administración del Seguro Social. Ese programa exige haber acumulado por lo menos
+veintisiete (27) de los cuarenta (40) créditos requeridos, de modo que los créditos
+pendientes no excedan de trece (13), y acredita esa condición mediante certificación
+oficial de la Administración del Seguro Social. Esta Ley adopta deliberadamente el mismo
+criterio de créditos y la misma documentación, y se alinea con dicho programa en todo
+lo que resulte compatible con la naturaleza policial del empleo, con una sola diferencia:
+no aplica el requisito de edad de sesenta (60) años o más, porque para los miembros de
+la Policía la edad relevante es la del retiro obligatorio que la propia ley de retiro les
+impone, y que llega mucho antes. El policía retirado a los cincuenta y ocho (58) años con
+treinta (30) créditos es, en lo esencial, el mismo ciudadano que el Programa de Acción
+Dorada protege; lo que le falta no es la necesidad, sino la edad para entrar por esa puerta.
+Esta Ley le abre otra.
+La Asamblea Legislativa es consciente de que la cobertura del Seguro Social de los
+empleados de gobiernos estatales y municipales se rige por un régimen federal preciso.
+Conforme al Reglamento del Tesoro federal, 26 C.F.R. § 31.3121(b)(7)-2(d)(4)(ii), el
+pensionado que regresa a trabajar para un patrono que mantiene el mismo sistema de
+retiro del que se pensionó es tratado como participante de ese sistema, de modo que su
+cobertura de Seguro Social depende de que la posición que ocupe esté comprendida en
+el Acuerdo de la Sección 218 de Puerto Rico. Por ello, esta Ley no se limita a declarar un
+propósito: ordena al Secretario de Hacienda, en su carácter de Administrador Estatal del
+Seguro Social, certificar el estatus de cobertura de las posiciones creadas, y de ser
+
+6
+necesario, iniciar la modificación del Acuerdo conforme a la ley federal, y exige que cada
+oficial sea informado por escrito de su situación antes de aceptar el nombramiento. Se
+sientan así las bases jurídicas y administrativas para que el objetivo se cumpla, con
+transparencia hacia el oficial y hacia el municipio.
+El obstáculo que impide unir estas dos necesidades —municipios sin personal y
+oficiales adiestrados sin destino— es de origen estatutario. El Artículo 1 de la Ley Núm.
+187 de 2 de mayo de 1952, según enmendada, ordena la suspensión automática de la
+anualidad de todo pensionado que ocupe un cargo o puesto retribuido en el Gobierno de
+Puerto Rico o en cualquiera de sus agencias, instrumentalidades o subdivisiones políticas,
+categoría que comprende a los municipios. El Artículo 2-101(c) de la Ley Núm. 447 reitera
+la regla al disponer que “a pesar de ser vitalicia la anualidad de retiro por edad, si el
+pensionado se reintegra al servicio se suspenderá el pago de su anualidad”. Y la Ley
+Núm. 40 de 15 de junio de 1959, según enmendada, al enumerar las condiciones en que
+un pensionado puede servir al Gobierno “incluyendo a los municipios” sin menoscabo
+de su pensión, limita el empleo regular del pensionado por edad o años de servicio a
+media jornada y a la mitad de la retribución, aun después de la flexibilización introducida
+por la Ley 53-2022. Un policía municipal a media jornada no resuelve el problema
+operacional de ningún municipio.
+La suspensión opera por ministerio de ley y no admite renuncia ni consentimiento
+del pensionado. Solo la Asamblea Legislativa puede removerla. Conviene precisar,
+además, que el obstáculo no es de rango constitucional. La Sección 10 del Artículo VI de
+la Constitución de Puerto Rico dispone que “ninguna persona podrá recibir sueldo por
+más de un cargo o empleo en el gobierno de Puerto Rico”; pero la pensión no es sueldo
+por un cargo, sino la compensación diferida de servicios ya prestados, un derecho
+adquirido de naturaleza contractual que se consolida al retiro. Así lo confirma la propia
+estructura de la Ley Núm. 447, cuyo Artículo 2-101(d) permite al pensionado servir como
+legislador o alcalde, prestar servicios profesionales por honorarios y desempeñar empleo
+regular parcial sin que ello constituya doble sueldo. Lo que esta Ley hace es levantar una
+
+7
+restricción estatutaria de empleo sobre un derecho ya consolidado; no crear una
+compensación nueva.
+La Asamblea Legislativa ya removió ese obstáculo una vez, y lo hizo
+recientemente. El Artículo 17 de la Ley 83-2025, conocida como “Ley de la Policía de
+Puerto Rico”, autoriza al Superintendente a contratar como reservista al retirado “que se
+haya pensionado por retiro obligatorio por razón de edad, o por años de servicio”, previa
+evaluación y certificación de la Oficina de Asuntos Médicos de la Policía “de que sus
+condiciones físicas y mentales le permitan desempeñar sus labores”, y expresamente “sin
+menoscabo de la pensión que dicho pensionado recibe por disposición de ley”. Ese
+Artículo exceptúa a los reservistas, por nombre, de la Ley Núm. 187 de 1952 y de la Ley
+Núm. 40 de 1959; dispone que “no se les computará para efectos de retiro el tiempo que
+trabajen como reservistas, ni se les hará descuento alguno en ese sentido”; y limita su
+retribución al sueldo máximo que correspondería a un empleado de jornada completa en
+la misma labor. La figura del reservista tiene décadas de existencia pacífica en el
+ordenamiento y no ha sido impugnada. Su única limitación es de alcance: solo autoriza
+la contratación dentro de la propia Policía de Puerto Rico. Esta Ley extiende al ámbito
+municipal una solución ya probada, ya redactada y ya validada por esta misma Asamblea
+Legislativa, con una diferencia deliberada: los oficiales no ingresarán como reservistas,
+sino como agentes de pleno derecho de los Cuerpos de la Policía Municipal, con rango,
+uniforme, autoridad y responsabilidad.
+El Código Municipal ofrece el andamiaje restante. Su Artículo 3.026 ya contempla
+la presencia de oficiales retirados de la Policía de Puerto Rico en los Cuerpos municipales,
+al eximirlos del requisito de cuatro (4) años de servicio en el Cuerpo para ser considerados
+para ascenso a los rangos de Capitán, Inspector y Comandante, “siempre que posean los
+requisitos mínimos establecidos para estos rangos, y que no se encuentren bajo
+investigación o sujetos a medida correctiva administrativa”. El mismo Artículo dispone
+el ingreso al Cuerpo de miembros de la Policía Estatal que aprueben los exámenes
+correspondientes, y no fija edad máxima alguna para el nombramiento. Su Artículo 3.022
+
+8
+exige un adiestramiento igual al de la Policía de Puerto Rico, permite la convalidación de
+los cursos que lo equiparen y faculta a la jefatura estatal a emitir la certificación
+correspondiente. Su Artículo 3.025 confiere a los miembros del Cuerpo la facultad de
+efectuar arrestos como funcionarios del orden público. Y el Artículo 5 de la Ley 83-2025
+faculta al Superintendente a “emitir las correspondientes certificaciones a los miembros
+de esos Cuerpos” y a ratificar la reglamentación de las Policías Municipales. No hace
+falta, pues, crear estructuras nuevas: basta con articular las existentes, remover la barrera
+de la suspensión y dotar al proceso de una certificación de elegibilidad uniforme.
+Esta Ley se diseña bajo un principio rector de estricta neutralidad fiscal, atenta al
+Plan de Ajuste confirmado bajo el Título III de la Ley Pública 114-187, conocida como
+“Puerto Rico Oversight, Management, and Economic Stability Act” (PROMESA), y a los
+planes fiscales certificados a su amparo. No crea obligación de pensión alguna, no
+aumenta beneficio alguno, no extiende elegibilidad alguna y no genera pasivo actuarial
+de clase alguna. La pensión del oficial ya existe, ya fue devengada y ya está
+presupuestada y pagada mediante el sistema de pago directo (“PayGo”) de la Ley 106-
+2017. El tiempo servido bajo esta Ley no se computa para efectos de retiro, no conlleva
+descuento al oficial ni aportación patronal del municipio, y el Cargo PayGo permanece
+imputado a la entidad de la cual el pensionado se retiró. La retribución que el municipio
+paga proviene íntegramente de fondos municipales debidamente presupuestados, y es
+sustancialmente inferior a la que costaría reclutar, adiestrar y retener a un agente nuevo.
+Lo que esta Ley produce es ahorro público, no gasto.
+Ese encuadre encuentra respaldo en la doctrina de nuestro Tribunal Supremo. En
+Bayrón Toro v. Serra, 119 D.P.R. 605 (1987), se resolvió que el participante de un sistema
+de retiro tiene un derecho adquirido de naturaleza contractual y que, una vez retirado y
+cumplidas todas las condiciones, su pensión no está sujeta a cambios ni menoscabos. Esta
+Ley no menoscaba: amplía. Del mismo modo, el Artículo 1 de la Ley Núm. 40 de 1959
+reconoce desde hace más de sesenta años que la escasez de recursos humanos justifica el
+empleo de pensionados en el servicio público. Esta Ley no inventa ese supuesto de hecho;
+
+9
+lo constata en el ámbito de la seguridad pública municipal y lo regula con requisitos,
+evaluaciones, topes y controles.
+Se aclara, por último, que los miembros del sistema de rango de la Policía fueron
+expresamente excluidos del Programa de Retiro Incentivado por el Artículo 5(c) de la Ley
+80-2020, de modo que la limitación de siete (7) años que dicha ley impone al reempleo de
+sus participantes no alcanza a los oficiales a quienes esta Ley se dirige. Esta Ley no
+excepciona ni altera esa limitación respecto de persona alguna; se limita a constatar su
+inaplicabilidad.
+El programa que aquí se crea se denomina “Veteranos en Apoyo a la Labor de
+Orden y Resguardo” (VALOR). Su diseño responde a cinco decisiones de política pública.
+Primera, la participación es voluntaria para el oficial y para el municipio, y se reserva a
+quienes se hayan acogido a su retiro formal por edad o por años de servicio hayan
+permanecido no menos de un (1) año fuera del servicio activo —requisito que desalienta
+cualquier migración prematura de la Policía de Puerto Rico hacia los municipios— y
+hayan acumulado no menos de veintisiete (27) y menos de cuarenta (40) créditos de
+Seguro Social, el mismo umbral que rige en el Programa de Empleo Prioritario de
+Gerontos, de modo que el Programa se dirige precisamente a quienes están en
+condiciones de completar su protección contributiva. Segunda, la aptitud se acredita
+mediante evaluación física, mental y de aptitudes administrada por la propia Policía de
+Puerto Rico, que expide una Certificación de Elegibilidad uniforme y mantiene un
+registro accesible a todos los municipios; no se fija edad máxima, porque lo que importa
+es la capacidad demostrada. Tercera, el oficial ingresa como agente del Cuerpo, mediante
+un nombramiento especial de naturaleza contractual que no le confiere estatus de carrera
+ni permanencia, pero sí rango, autoridad, uniforme, disciplina y la posibilidad de
+ascender y recibir aumentos a costo del municipio. Cuarta, la retribución se rige por una
+regla de equiparación, pensión más aportación municipal no menor que el salario que
+devengaba como oficial activo, sujeto a un piso de legalidad que garantiza el
+cumplimiento de las leyes de salario mínimo y horas extras, y a un tope que impide que
+
+10
+el agente cueste más que un policía municipal regular de igual función. Quinta, el oficial
+no cotiza ni acumula para retiro, no participa de plan municipal alguno que comprometa
+su cobertura de Seguro Social, y conserva íntegra su pensión durante y después de su
+servicio.
+Este Programa describe con exactitud lo que Puerto Rico recupera cuando un
+oficial adiestrado, en pleno dominio de su oficio, regresa a servir en el pueblo donde vive:
+valor en el sentido del coraje que el oficio exige, y valor en el sentido de la valía que se
+estaba desperdiciando. Además, el municipio se dota de personal experimentado a una
+fracción del costo; el oficial continúa sirviendo, complementa un retiro insuficiente y
+completa su protección contributiva; y la comunidad recibe a un agente que conoce sus
+calles porque son las suyas.
+Por todo lo cual, esta Asamblea Legislativa entiende meritorio y necesario crear el
+Programa VALOR, en los términos que a continuación se disponen.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá y podrá ser citada como “Ley del Programa VALOR — Veteranos
+3 en Apoyo a la Labor de Orden y Resguardo”.
+4 Artículo 2.- Declaración de política pública.
+5 Se declara como política pública del Gobierno de Puerto Rico el aprovechamiento del
+6 adiestramiento, la experiencia y la capacidad operacional de los miembros retirados del
+7 sistema de rango de la Policía de Puerto Rico, mediante su incorporación voluntaria como
+8 agentes de los Cuerpos de la Policía Municipal, como medio para fortalecer la seguridad
+9 pública en los municipios, reducir el costo de la formación de personal policial y permitir
+10 que dichos oficiales complementen su retiro y completen la protección contributiva que
+11 su carrera en el servicio público no les proveyó. Esta política pública es complementaria
+
+11
+1 de la establecida en la Ley 17-2006, según enmendada, conocida como “Ley para el
+2 Empleo Prioritario de Personas Mayores de 60 Años”, y se implantará en armonía con
+3 ella.
+4 Esta Ley se implantará bajo el principio de estricta neutralidad fiscal. Ninguna de sus
+5 disposiciones se interpretará en el sentido de crear, aumentar, extender o garantizar
+6 obligación de pensión alguna, ni de generar pasivo actuarial de clase alguna contra el
+7 Gobierno de Puerto Rico, sus instrumentalidades o sus municipios.
+8 Artículo 3.- Definiciones.
+9 Para los fines de esta Ley, los siguientes términos tendrán el significado que a
+10 continuación se expresa:
+11 (a) “Acuerdo de la Sección 218” — significa el acuerdo suscrito entre el Gobierno
+12 de Puerto Rico y el Comisionado del Seguro Social federal al amparo de la
+13 Sección 218 de la Ley Federal de Seguridad Social, 42 U.S.C. § 418, según
+14 modificado.
+15 (b) “Agente VALOR” o “Participante” — significa el pensionado del sistema de
+16 rango de la Policía que, poseyendo Certificación de Elegibilidad vigente, es
+17 nombrado por un municipio como agente de su Cuerpo de la Policía Municipal
+18 conforme a esta Ley.
+19 (c) “Alcalde” — significa el primer ejecutivo del municipio, o el funcionario en
+20 quien este delegue conforme al Código Municipal.
+21 (d) “Aportación Municipal” — significa la retribución que el municipio paga al
+22 Agente VALOR por los servicios prestados, computada conforme al Artículo
+23 10 de esta Ley.
+
+12
+1 (e) “Certificación de Créditos” — significa la certificación oficial expedida por la
+2 Administración del Seguro Social federal que refleja la cantidad de Créditos de
+3 Seguro Social acumulados por una persona.
+4 (f) “Certificación de Elegibilidad” — significa el documento expedido por la
+5 Policía, conforme al Artículo 6 de esta Ley, mediante el cual se acredita que un
+6 pensionado reúne los requisitos para participar del Programa.
+7 (g) “Código Municipal” — significa la Ley 107-2020, según enmendada, conocida
+8 como “Código Municipal de Puerto Rico”.
+9 (h) “Comisionado Municipal” — significa el funcionario a cargo de la dirección
+10 inmediata y supervisión del Cuerpo conforme al Artículo 3.023 del Código
+11 Municipal.
+12 (i) “Créditos de Seguro Social” — significa los créditos o trimestres de cobertura
+13 (quarters of coverage) acreditados a una persona conforme a la Sección 213 de
+14 la Ley Federal de Seguridad Social, 42 U.S.C. § 413.
+15 (j) “Cuerpo” — significa el Cuerpo de la Policía Municipal organizado por un
+16 municipio conforme al Capítulo IV del Libro III del Código Municipal.
+17 (k) “Ley 17-2006” — significa la Ley 17-2006, según enmendada, conocida como
+18 “Ley para el Empleo Prioritario de Personas Mayores de 60 Años”, y la
+19 reglamentación adoptada a su amparo por el Departamento del Trabajo y
+20 Recursos Humanos, incluido el Reglamento Núm. 8748 de 13 de mayo de 2016.
+21 (l) “Nombramiento Especial” — significa el nombramiento de naturaleza
+22 contractual mediante el cual el Alcalde designa a un Participante como agente
+23 del Cuerpo, conforme al Artículo 8 de esta Ley.
+
+13
+1 (m) “Pensión” — significa la totalidad de los beneficios de retiro que el
+2 Participante recibe por razón de su servicio en la Policía con cargo a cualquier
+3 sistema de retiro auspiciado por el Gobierno de Puerto Rico, incluidos la
+4 anualidad, los pagos complementarios y cualquier otro beneficio que por ley le
+5 corresponda.
+6 (n) “Pensión Mensual Base” — significa, para los fines exclusivos del cómputo
+7 dispuesto en el Artículo 10 de esta Ley, el importe mensual bruto de la
+8 anualidad por retiro del Participante, excluidos los pagos complementarios
+9 anuales, las distribuciones de cuentas de aportaciones definidas y cualquier
+10 beneficio no recurrente.
+11 (o) “Policía” — significa la Policía de Puerto Rico, conforme a la Ley 83-2025.
+12 (p) “Programa VALOR” o “Programa” — significa el programa creado por el
+13 Artículo 4 de esta Ley.
+14 (q) “Retiro formal” — significa la separación definitiva del servicio activo en la
+15 Policía por haberse acogido a los beneficios de retiro por edad o por años de
+16 servicio bajo la ley de retiro aplicable, excluida la pensión por incapacidad.
+17 (r) “Salario de Referencia” — significa el sueldo base mensual que el Participante
+18 devengaba como miembro del sistema de rango de la Policía a la fecha de
+19 efectividad de su retiro, excluidos diferenciales, bonificaciones, pagos por
+20 horas extras y cualquier otra compensación no recurrente, según conste en la
+21 Certificación de Elegibilidad.
+
+14
+1 (s) “Secretario de Hacienda” — significa el Secretario del Departamento de
+2 Hacienda de Puerto Rico, en su carácter de Administrador Estatal del Seguro
+3 Social para el Gobierno de Puerto Rico y sus municipios.
+4 (t) “Superintendente” — significa el Superintendente de la Policía de Puerto Rico,
+5 o el funcionario que ejerza la jefatura de dicha agencia bajo cualquier
+6 denominación.
+7 Artículo 4.- Creación del Programa VALOR.
+8 Se crea el Programa VALOR (Veteranos en Apoyo a la Labor de Orden y Resguardo),
+9 adscrito a la Policía de Puerto Rico en cuanto a la evaluación y certificación de
+10 elegibilidad, y de administración municipal en cuanto al nombramiento, la supervisión y
+11 la retribución de los Participantes.
+12 El Programa tendrá por objeto habilitar el nombramiento de pensionados del sistema
+13 de rango de la Policía como agentes de los Cuerpos de la Policía Municipal, bajo las
+14 condiciones especiales que esta Ley establece y sin menoscabo alguno de la Pensión que
+15 dichos pensionados reciben.
+16 La participación en el Programa será voluntaria tanto para el pensionado como para
+17 el municipio. Ninguna disposición de esta Ley obligará a municipio alguno a nombrar
+18 Agentes VALOR, ni a pensionado alguno a solicitar la Certificación de Elegibilidad.
+19 Artículo 5.- Requisitos de elegibilidad.
+20 Será elegible para participar del Programa todo pensionado que reúna y mantenga
+21 durante toda la vigencia de su Nombramiento Especial salvo lo dispuesto en el inciso (j)
+22 los siguientes requisitos:
+
+15
+1 (a) Haberse acogido a retiro formal del sistema de rango de la Policía por edad o
+2 por años de servicio, y estar recibiendo la Pensión correspondiente.
+3 (b) Haber transcurrido no menos de un (1) año contado desde la fecha de
+4 efectividad de su separación del servicio activo en la Policía. Este requisito es
+5 de estricto cumplimiento y no podrá ser dispensado por autoridad alguna.
+6 (c) No haberse pensionado por incapacidad ocupacional o no ocupacional.
+7 (d) No haber sido destituido de la Policía ni de agencia gubernamental alguna; no
+8 haber renunciado mientras se encontraba bajo investigación administrativa o
+9 criminal; y no tener querella, investigación o procedimiento disciplinario o
+10 criminal pendiente al momento de solicitar la Certificación de Elegibilidad.
+11 (e) No haber sido convicto de delito grave, de delito menos grave que implique
+12 depravación moral, de delito contra la función pública, ni de delito que
+13 conlleve la prohibición de poseer o portar armas de fuego conforme a la Sección
+14 922(g) del Título 18 del Código de los Estados Unidos.
+15 (f) Estar cualificado para poseer y portar armas de fuego conforme a la ley federal
+16 y a la ley de Puerto Rico.
+17 (g) Aprobar las evaluaciones físicas, mental y de aptitudes dispuestas en el
+18 Artículo 7 de esta Ley.
+19 (h) Obtener y mantener vigente la Certificación de Elegibilidad expedida conforme
+20 al Artículo 6 de esta Ley.
+21 (i) No ocupar cargo electivo ni puesto de confianza en el municipio que lo nombra,
+22 ni ser persona cuya contratación esté prohibida por las normas sobre
+
+16
+1 nepotismo del Código Municipal o por la Ley 1-2012, según enmendada,
+2 conocida como “Ley de Ética Gubernamental de Puerto Rico”.
+3 (j) Haber acumulado, a la fecha de la solicitud de la Certificación de Elegibilidad,
+4 no menos de veintisiete (27) y menos de cuarenta (40) Créditos de Seguro
+5 Social, según conste en la Certificación de Créditos, de modo que los créditos
+6 pendientes no excedan de trece (13). Este requisito se acreditará únicamente al
+7 momento de la solicitud inicial. El hecho de que el Participante complete los
+8 cuarenta (40) créditos durante la vigencia de su Nombramiento Especial no
+9 afectará la validez de este, su renovación ni la Certificación de Elegibilidad.
+10 No se establece edad máxima ni mínima para participar del Programa, y no será de
+11 aplicación el requisito de edad dispuesto en la Ley 17-2006 y su reglamentación. La
+12 aptitud del Participante se determinará exclusivamente mediante las evaluaciones
+13 dispuestas en el Artículo 7, las cuales se administrarán en igualdad de condiciones a todo
+14 aspirante.
+15 Artículo 6.- Certificación de Elegibilidad.
+16 La Policía, por conducto del Superintendente, expedirá la Certificación de
+17 Elegibilidad a todo pensionado que la solicite y demuestre cumplir con los requisitos del
+18 Artículo 5 de esta Ley. Esta facultad se ejercerá en armonía con la conferida por el Artículo
+19 3.022 del Código Municipal y por el Artículo 5 de la Ley 83-2025.
+20 La Certificación de Elegibilidad consignará, como mínimo: el nombre del pensionado;
+21 el rango que ostentaba a la fecha de su retiro; los años de servicio acreditados; los
+22 adiestramientos, cursos y certificaciones que posee, con expresión de los que se
+23 convalidan conforme al Artículo 9 de esta Ley; el Salario de Referencia; la fecha de
+
+17
+1 efectividad de su separación del servicio activo; la cantidad de Créditos de Seguro Social
+2 acumulados según la Certificación de Créditos; y la constancia de que aprobó las
+3 evaluaciones del Artículo 7 y cumple con los incisos (c), (d), (e), (f) y (j) del Artículo 5. La
+4 Certificación de Créditos que se acompañe con la solicitud no podrá tener más de seis (6)
+5 meses de expedida; de tenerlos, el solicitante deberá obtener una nueva.
+6 El Superintendente resolverá toda solicitud dentro de los sesenta (60) días siguientes
+7 a su radicación completa. La denegatoria será motivada y por escrito, y podrá ser revisada
+8 conforme a la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
+9 Administrativo Uniforme del Gobierno de Puerto Rico”.
+10 La Certificación de Elegibilidad tendrá vigencia de dos (2) años y será renovable por
+11 términos iguales, previa repetición de las evaluaciones del Artículo 7. El Superintendente
+12 la revocará cuando sobrevenga cualquier causa que afecte los requisitos del Artículo 5,
+13 previa notificación al Participante y al municipio que lo nombró, y con observancia del
+14 debido proceso de ley.
+15 El Superintendente mantendrá un Registro de Elegibles del Programa VALOR,
+16 accesible a todos los municipios y actualizado no menos de una vez cada tres (3) meses.
+17 El Registro no divulgará información médica ni ninguna otra información protegida por
+18 ley.
+19 La expedición y renovación de la Certificación de Elegibilidad no conllevará costo
+20 alguno para el pensionado. La Policía sufragará las evaluaciones con cargo a sus recursos
+21 ordinarios; no obstante, el municipio que nombre a un Participante reembolsará a la
+22 Policía el costo de las evaluaciones de ese Participante, conforme a la tarifa que el
+
+18
+1 Superintendente establezca por reglamento y que no excederá el costo real de
+2 administrarlas.
+3 Artículo 7.- Evaluación física, mental y de aptitudes.
+4 Todo aspirante a la Certificación de Elegibilidad se someterá a las siguientes
+5 evaluaciones, administradas por la Policía:
+6 (a) Evaluación física, dirigida a constatar la condición y agilidad necesarias para el
+7 desempeño de las funciones policiales, conforme a los estándares que rijan para
+8 el ingreso al servicio activo.
+9 (b) Evaluación mental y psicológica, administrada por la Oficina de Asuntos
+10 Médicos de la Policía o por los profesionales que ésta designe, dirigida a
+11 certificar que las condiciones mentales del aspirante le permiten desempeñar
+12 las labores propias del cargo.
+13 (c) Examen de aptitudes, administrado por la Academia de la Policía, dirigido a
+14 constatar el dominio vigente del derecho penal y procesal penal aplicable, las
+15 normas sobre uso de la fuerza, los derechos civiles y constitucionales del
+16 ciudadano, el manejo y la portación de armas de fuego, y los protocolos de
+17 intervención.
+18 Las evaluaciones serán uniformes, estarán relacionadas con las funciones esenciales
+19 del puesto y responderán a una necesidad legítima del servicio. Se administrarán en
+20 cumplimiento con la Ley de Estadounidenses con Impedimentos, 42 U.S.C. §§ 12101 et
+21 seq., la Ley Núm. 44 de 2 de julio de 1985, según enmendada, y la Ley Núm. 100 de 30 de
+22 junio de 1959, según enmendada. Toda información médica obtenida será confidencial,
+
+19
+1 se mantendrá en expediente separado y no se divulgará al municipio salvo la certificación
+2 de aptitud o no aptitud.
+3 Artículo 8.- Nombramiento Especial como agente del Cuerpo; naturaleza.
+4 El Alcalde, a propuesta del Comisionado Municipal, nombrará al Participante como
+5 agente del Cuerpo mediante Nombramiento Especial, formalizado en contrato escrito
+6 que incorporará por referencia las disposiciones de esta Ley y de la reglamentación
+7 municipal aplicable. El Agente VALOR será miembro del Cuerpo para todos los fines del
+8 Capítulo IV del Libro III del Código Municipal, ostentará rango, portará el uniforme, la
+9 placa y la identificación del Cuerpo, y quedará sujeto a la cadena de mando, a las normas
+10 de conducta y disciplina y a la supervisión del Comisionado Municipal.
+11 El Nombramiento Especial se hará al rango de Policía Municipal. No obstante, cuando
+12 exista plaza vacante y el Participante reúna los requisitos mínimos del rango, el Alcalde
+13 podrá nombrarlo a un rango superior, hasta el rango equivalente al que ostentaba en la
+14 Policía a la fecha de su retiro, siéndole de aplicación lo dispuesto en el Artículo 3.026 del
+15 Código Municipal respecto de los oficiales retirados de la Policía de Puerto Rico.
+16 El Nombramiento Especial constituye una clasificación especial y distinta de las
+17 establecidas en el Artículo 2.044 del Código Municipal. El Agente VALOR no se
+18 considerará empleado de carrera, de confianza, transitorio ni irregular; no adquirirá
+19 estatus de carrera por el mero transcurso del tiempo; no estará sujeto al período
+20 probatorio dispuesto en el Artículo 3.026 del Código Municipal; no tendrá derecho a
+21 permanencia ni a reinstalación; y no acumulará licencias ni beneficios marginales, salvo
+22 aquellos que las leyes federales o estatales de aplicación forzosa exijan de modo
+23 irrenunciable.
+
+20
+1 El Agente VALOR no será participante del Plan de Aportaciones Definidas de la Ley
+2 106-2017, según enmendada, ni de sistema de retiro alguno auspiciado por el Gobierno
+3 de Puerto Rico, por razón de los servicios prestados bajo esta Ley.
+4 No obstante lo anterior, para los fines de la Ley de Normas Razonables de Trabajo, 29
+5 U.S.C. §§ 201 et seq., de las leyes laborales de Puerto Rico y de las leyes sobre seguridad
+6 y salud ocupacional y compensación por accidentes del trabajo, el Agente VALOR será
+7 empleado del municipio. Ninguna disposición de esta Ley ni cláusula contractual alguna
+8 podrá caracterizarlo como contratista independiente.
+9 Los municipios podrán establecer, por ordenanza, preferencia en el nombramiento a
+10 favor de los pensionados que sean residentes bona fide del municipio.
+11 Artículo 9.- Facultades, deberes, adiestramiento y convalidación.
+12 Una vez nombrado y certificado, el Agente VALOR ejercerá todas las facultades,
+13 deberes y responsabilidades que el Artículo 3.025 del Código Municipal confiere a los
+14 miembros del Cuerpo, incluida la de efectuar arrestos sin orden judicial como funcionario
+15 del orden público conforme a la Regla 11 de las Reglas de Procedimiento Criminal, y
+16 quedará sujeto a la totalidad de las normas de conducta, disciplina, uso de la fuerza y
+17 supervisión aplicables al Cuerpo.
+18 El Superintendente convalidará el adiestramiento, los cursos y las certificaciones que
+19 el Participante haya recibido durante su carrera en la Policía, conforme a la facultad
+20 conferida por el Artículo 3.022 del Código Municipal. La convalidación se hará constar
+21 en la Certificación de Elegibilidad y satisfará el requisito de adiestramiento igual al de la
+22 Policía de Puerto Rico exigido por dicho artículo.
+
+21
+1 El Superintendente podrá requerir, como condición para la convalidación, la
+2 aprobación de un curso de actualización cuya duración no excederá de cuarenta (40)
+3 horas, dirigido exclusivamente a los cambios en el estado de derecho, en los protocolos
+4 operacionales y en las normas de uso de la fuerza ocurridos con posterioridad a la
+5 separación del Participante.
+6 El Agente VALOR cumplirá con los requisitos de educación continua exigidos a los
+7 demás miembros del Cuerpo.
+8 Artículo 10.- Régimen retributivo especial.
+9 La Aportación Municipal se computará conforme a las siguientes reglas:
+10 (a) Regla de equiparación. La suma de la Pensión Mensual Base más la Aportación
+11 Municipal no será menor que el Salario de Referencia. El municipio aportará la
+12 diferencia entre ambos.
+13 (b) Regla de legalidad. La Aportación Municipal, considerada por sí sola y con
+14 independencia de la Pensión, nunca será menor que el salario mínimo aplicable
+15 multiplicado por las horas efectivamente trabajadas, ni menor que la
+16 retribución que las leyes federales y estatales exijan por concepto de horas
+17 extras. Cuando la aplicación del inciso (a) arroje una cantidad inferior a este
+18 piso, prevalecerá el piso y la compensación total del Participante excederá el
+19 Salario de Referencia en la medida necesaria para cumplir con la ley.
+20 (c) Regla de tope. La Aportación Municipal nunca excederá la retribución que el
+21 plan de clasificación y retribución del municipio asigne al rango que el
+22 Participante ostenta en el Cuerpo. Cuando la aplicación del inciso (a) arroje una
+
+22
+1 cantidad superior a este tope, prevalecerá el tope y la regla de equiparación se
+2 entenderá satisfecha hasta el mismo.
+3 Para todos los efectos legales, la Pensión no constituye salario pagado por el
+4 municipio, no se computará como parte de la Aportación Municipal para fines del salario
+5 mínimo o de las horas extras, y no será objeto de compensación, descuento ni retención
+6 por el municipio.
+7 La jornada de trabajo del Agente VALOR se fijará en el Nombramiento Especial y
+8 podrá ser completa o parcial, según las necesidades del Cuerpo. Las horas extras se
+9 computarán y pagarán conforme a la Sección 7 de la Ley de Normas Razonables de
+10 Trabajo, 29 U.S.C. § 207, incluida la exención parcial aplicable al personal de protección
+11 pública, y conforme a la ley de Puerto Rico. Al ingreso por horas extras del Agente
+12 VALOR le será de aplicación la exención contributiva dispuesta en el Artículo 2.059 del
+13 Código Municipal para los miembros de la Policía Municipal.
+14 Artículo 11.- Ascensos, aumentos y otros beneficios a costo municipal.
+15 El Agente VALOR podrá ser ascendido dentro de la estructura de rangos del Cuerpo
+16 conforme al Artículo 3.027 del Código Municipal, y podrá recibir aumentos, diferenciales
+17 y bonificaciones, todo ello con cargo exclusivo a fondos municipales y dentro del tope
+18 establecido en el inciso (c) del Artículo 10 de esta Ley.
+19 El ascenso o el aumento no convertirá al Agente VALOR en empleado de carrera, ni
+20 le conferirá permanencia, ni alterará ninguna de las condiciones especiales que esta Ley
+21 establece.
+22 Se exceptúa al Agente VALOR de las disposiciones sobre uniformidad de clasificación
+23 y retribución de los Artículos 2.047 y 2.056 del Código Municipal, únicamente en cuanto
+
+23
+1 resulten incompatibles con el régimen retributivo especial dispuesto en el Artículo 10 de
+2 esta Ley.
+3 Artículo 12.- No menoscabo de la Pensión; excepciones expresas.
+4 La Pensión del Agente VALOR continuará pagándose íntegra, sin suspensión,
+5 reducción, menoscabo, descuento ni interrupción de clase alguna, durante todo el tiempo
+6 que preste servicios al amparo de esta Ley y con posterioridad a ello. Las disposiciones
+7 de esta Ley tendrán prelación sobre cualquier legislación anterior o vigente, o sobre
+8 cualquier reglamentación adoptada en virtud de dicha legislación, que limite o
+9 menoscabe la pensión del Agente VALOR para que pueda servir al Gobierno de Puerto
+10 Rico o a los Municipios de Puerto Rico.
+11 A tal fin, se exceptúa expresamente a los Agentes VALOR nombrados conforme a esta
+12 Ley de la aplicación de:
+13 (a) el Artículo 1 de la Ley Núm. 187 de 2 de mayo de 1952, según enmendada,
+14 conocida como “Ley para Disponer la Suspensión del Pago de Anualidades o
+15 Pensiones a los Empleados Públicos Retirados o Pensionados cuando Ocupen
+16 Puestos Retribuidos en el Gobierno de Puerto Rico”;
+17 (b) el Artículo 1 de la Ley Núm. 40 de 15 de junio de 1959, según enmendada,
+18 conocida como “Ley para Disponer las Condiciones en que los Pensionados
+19 puedan Servir al Gobierno de Puerto Rico sin Menoscabo de sus Pensiones”,
+20 en cuanto a las limitaciones de jornada y retribución allí dispuestas;
+21 (c) el Artículo 2-101(c) de la Ley Núm. 447 de 15 de mayo de 1951, según
+22 enmendada, y cualquier disposición análoga de la Ley 106-2017, según
+
+24
+1 enmendada, o de cualquier otra ley de retiro aplicable, en cuanto ordenen la
+2 suspensión de la anualidad por razón de reingreso al servicio público; y
+3 (d) el Artículo 2-104 de la Ley Núm. 447 de 15 de mayo de 1951, según enmendada,
+4 en cuanto al retiro obligatorio de los servidores públicos de alto riesgo, el cual
+5 no será de aplicación a los servicios prestados como Agente VALOR.
+6 Ninguna agencia, instrumentalidad, corporación pública ni municipio podrá
+7 condicionar, retener o suspender el pago de la Pensión por razón de la participación del
+8 pensionado en el Programa.
+9 Artículo 13.- No acumulación para efectos de retiro.
+10 No se computará, para efectos de retiro, el tiempo que el Participante trabaje como
+11 Agente VALOR, ni se le hará descuento alguno por tal concepto.
+12 El municipio no vendrá obligado a realizar, ni realizará, aportación patronal alguna
+13 al sistema de retiro gubernamental por razón de los servicios prestados bajo esta Ley. La
+14 prestación de servicios como Agente VALOR no generará derecho, crédito, acreencia,
+15 beneficio adicional ni pasivo actuarial de clase alguna contra sistema de retiro alguno.
+16 Artículo 14.- Cobertura del Seguro Social federal.
+17 Constituye objetivo esencial de esta Ley que el Agente VALOR acumule los créditos
+18 del Seguro Social federal necesarios para cualificar a los beneficios del Título II de la Ley
+19 Federal de Seguridad Social. Se declara como política pública que las posiciones de
+20 Agente VALOR estén comprendidas en el Acuerdo de la Sección 218 en la mayor medida
+21 que la ley federal permita.
+22 Dentro de los noventa (90) días siguientes a la aprobación de esta Ley, el Secretario de
+23 Hacienda certificará por escrito al Superintendente, a la Asamblea Legislativa y a los
+
+25
+1 municipios si las posiciones de agente de los Cuerpos de la Policía Municipal, y en
+2 particular las de Agente VALOR, están comprendidas en el Acuerdo de la Sección 218.
+3 De no estarlo, el Secretario de Hacienda iniciará, dentro del mismo término, las gestiones
+4 necesarias ante la Administración del Seguro Social federal para modificar el Acuerdo e
+5 incluirlas, incluida la celebración del referéndum que exija la Sección 218(d)(3) de la Ley
+6 Federal de Seguridad Social, y rendirá informes trimestrales de progreso a la Asamblea
+7 Legislativa hasta su culminación.
+8 Antes de formalizar el Nombramiento Especial, el municipio informará por escrito al
+9 Participante, con acuse de recibo, si la posición está o no comprendida en el Acuerdo de
+10 la Sección 218 y, en consecuencia, si los servicios que prestará generarán o no créditos de
+11 Seguro Social. La omisión de esta notificación no invalidará el nombramiento, pero
+12 facultará al Participante a rescindirlo sin penalidad.
+13 Ningún municipio podrá incluir a un Agente VALOR en plan de retiro, plan de
+14 aportaciones definidas, plan de beneficio definido ni arreglo de compensación diferida
+15 alguno que tenga por efecto excluirlo de la cobertura del Seguro Social federal o
+16 menoscabar la acumulación de créditos. Se autoriza al Participante a acogerse
+17 voluntariamente a un plan de compensación diferida bajo la Sección 457(b) del Código
+18 de Rentas Internas federal que el municipio tenga establecido, siempre que ello no
+19 produzca dicho efecto. Ninguna disposición de esta Ley se interpretará como
+20 autorización para que un municipio establezca un plan bajo la Sección 401(k) de dicho
+21 Código.
+22 En todo caso, los servicios prestados como Agente VALOR estarán sujetos a la
+23 contribución del Seguro Hospitalario de Medicare conforme a la ley federal.
+
+26
+1 Artículo 15.- Alineación con la Ley 17-2006 y el Programa de Empleo Prioritario de
+2 Gerontos.
+3 El Programa VALOR se reconoce como programa complementario del Programa de
+4 Empleo Prioritario de Gerontos establecido al amparo de la Ley 17-2006, con el que
+5 comparte el propósito de permitir que las personas completen los Créditos de Seguro
+6 Social necesarios para cualificar a los beneficios de jubilación.
+7 En consecuencia: (a) el criterio de créditos dispuesto en el inciso (j) del Artículo 5 de
+8 esta Ley se interpretará y aplicará de manera uniforme con el que rige bajo la Ley 17-2006
+9 y su reglamentación; (b) la Certificación de Créditos exigida por esta Ley será la misma
+10 que se exige bajo dicho programa, con igual término de vigencia; (c) el requisito de edad
+11 dispuesto en la Ley 17-2006 y en su reglamentación no será de aplicación a los
+12 Participantes, cuya edad se rige por las disposiciones de retiro aplicables a los miembros
+13 de la Policía; y (d) las demás normas de la Ley 17-2006 y su reglamentación se aplicarán
+14 supletoriamente en cuanto resulten compatibles con la naturaleza policial del empleo y
+15 con esta Ley.
+16 El Secretario del Trabajo y Recursos Humanos, por conducto del Negociado de
+17 Adiestramiento, Empleo y Desarrollo Empresarial, y el Superintendente suscribirán,
+18 dentro de los ciento veinte (120) días siguientes a la aprobación de esta Ley, un acuerdo
+19 de colaboración para la orientación de los pensionados sobre la obtención de la
+20 Certificación de Créditos, el intercambio de información sobre elegibilidad y el referido
+21 recíproco de personas entre ambos programas, con sujeción a las leyes de
+22 confidencialidad aplicables.
+
+27
+1 La participación en el Programa VALOR no impedirá que el Participante, al cesar en
+2 el mismo sin haber completado los cuarenta (40) créditos, sea referido y admitido al
+3 Programa de Empleo Prioritario de Gerontos si cumple con los requisitos de la Ley 17-
+4 2006, ni viceversa.
+5 Artículo 16.- Cargo PayGo.
+6 El Cargo PayGo correspondiente a la Pensión del Agente VALOR permanecerá
+7 imputado a la entidad de la cual el Participante se retiró y no se trasladará, en todo ni en
+8 parte, al municipio que lo nombra.
+9 Ningún municipio vendrá obligado a asumir cargo, aportación, deuda ni pasivo
+10 alguno relacionado con la Pensión del Agente VALOR por razón de su nombramiento al
+11 amparo de esta Ley.
+12 La Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico y la Junta de
+13 Retiro del Gobierno de Puerto Rico emitirán, dentro de los noventa (90) días siguientes a
+14 la aprobación de esta Ley, las normas y comunicaciones necesarias para dar
+15 cumplimiento a este Artículo.
+16 Artículo 17.- Inaplicabilidad de la Ley 80-2020.
+17 Conforme al Artículo 5(c) de la Ley 80-2020, según enmendada, conocida como “Ley
+18 del Programa de Retiro Incentivado y de Justicia para Nuestros Servidores Públicos”, los
+19 agentes pertenecientes al sistema de rango de la Policía fueron expresamente excluidos
+20 de participar en el programa allí creado. En consecuencia, la limitación de siete (7) años
+21 dispuesta en el Artículo 11 de dicha Ley no es de aplicación a los Participantes del
+22 Programa.
+
+28
+1 Este Artículo tiene carácter meramente declarativo y no altera, enmienda ni deroga
+2 disposición alguna de la Ley 80-2020 respecto de persona alguna.
+3 Artículo 18.- Ética gubernamental, incompatibilidades y conflictos de intereses.
+4 El Agente VALOR será servidor público para todos los fines de la Ley 1-2012, según
+5 enmendada, conocida como “Ley de Ética Gubernamental de Puerto Rico”, y quedará
+6 sujeto a sus disposiciones sobre conflictos de intereses, incompatibilidades, uso de
+7 información y de propiedad pública, y presentación de informes financieros cuando le
+8 sea exigible.
+9 El Agente VALOR no podrá prestar servicios de seguridad privada, ni representar
+10 intereses privados, ante el municipio que lo nombra ni ante el Cuerpo al que pertenece,
+11 durante la vigencia de su Nombramiento Especial.
+12 No podrá nombrarse como Agente VALOR a persona alguna cuyo nombramiento
+13 esté prohibido por las normas sobre nepotismo del Código Municipal o de la Ley 1-2012.
+14 Artículo 19.- Duración, renovación y terminación del Nombramiento Especial.
+15 El Nombramiento Especial tendrá una vigencia máxima de un (1) año y podrá
+16 renovarse por términos iguales, sujeto a la vigencia de la Certificación de Elegibilidad y
+17 a la disponibilidad de fondos municipales.
+18 El Nombramiento Especial podrá darse por terminado por cualquiera de las partes,
+19 mediante notificación escrita con no menos de quince (15) días de antelación; por el
+20 incumplimiento de las normas de conducta o disciplina del Cuerpo, previa formulación
+21 de cargos y oportunidad de ser oído; o por la revocación o el vencimiento de la
+22 Certificación de Elegibilidad.
+
+29
+1 La terminación, la no renovación o la revocación de la Certificación de Elegibilidad
+2 no afectará en modo alguno el derecho del Participante a continuar recibiendo su
+3 Pensión.
+4 Artículo 20.- Responsabilidad, representación legal y seguros.
+5 El Agente VALOR gozará de la misma protección, representación legal, defensa y
+6 cubierta de seguros que el municipio provee a los demás miembros del Cuerpo, y
+7 quedará sujeto al mismo régimen de responsabilidad.
+8 Ninguna disposición de esta Ley se interpretará como renuncia a la inmunidad
+9 soberana ni como ampliación de la responsabilidad del Gobierno de Puerto Rico o de sus
+10 municipios más allá de lo dispuesto en la Ley Núm. 104 de 29 de junio de 1955, según
+11 enmendada, y en el Código Municipal.
+12 Artículo 21.- Informes y fiscalización.
+13 Cada municipio que nombre Agentes VALOR rendirá, dentro de los sesenta (60) días
+14 siguientes al cierre de cada año fiscal, un informe a su Legislatura Municipal y al
+15 Superintendente, en el que consignará el número de Participantes nombrados, sus rangos
+16 y funciones, las horas trabajadas, la Aportación Municipal total desembolsada y la fuente
+17 de los fondos utilizados.
+18 El Superintendente consolidará dichos informes y los remitirá anualmente a la
+19 Asamblea Legislativa, con sus recomendaciones sobre la operación del Programa, no más
+20 tarde del 31 de diciembre de cada año.
+21 Artículo 22.- Reglamentación.
+22 El Superintendente adoptará, dentro de los ciento ochenta (180) días siguientes a la
+23 vigencia de esta Ley, la reglamentación necesaria para la administración de la
+
+30
+1 Certificación de Elegibilidad, las evaluaciones, la convalidación de adiestramientos y el
+2 Registro de Elegibles, conforme a la Ley 38-2017, según enmendada.
+3 Cada municipio que opte por participar adoptará, por ordenanza, la reglamentación
+4 complementaria relativa al nombramiento, la supervisión, la jornada, la retribución y la
+5 disciplina de sus Agentes VALOR, en armonía con esta Ley y con el Código Municipal.
+6 La falta de adopción de la reglamentación dentro del término dispuesto no
+7 menoscabará la vigencia de esta Ley ni los derechos que ella confiere.
+8 Artículo 23.- Enmienda a la Ley 83-2025, según enmendada
+9 Se añade un inciso (f) al Artículo 17 de la Ley 83-2025, conocida como “Ley de la
+10 Policía de Puerto Rico”, para que lea como sigue:
+11 “Artículo 17.- Reservistas.
+12 (a) …
+13 ...
+14 (f) Nada de lo dispuesto en este Artículo limitará el nombramiento
+15 de pensionados del sistema de rango de la Policía de Puerto Rico como
+16 agentes de los Cuerpos de la Policía Municipal conforme a la Ley del
+17 Programa VALOR — Veteranos en Apoyo a la Labor de Orden y
+18 Resguardo. El Superintendente expedirá la Certificación de
+19 Elegibilidad, administrará las evaluaciones y mantendrá el Registro de
+20 Elegibles que dicha Ley dispone.”
+21 Artículo 24.- Enmienda a la Ley 107-2020, según enmendada
+22 Se añade un último párrafo al Artículo 3.026 de la Ley 107-2020, según enmendada,
+23 conocida como “Código Municipal de Puerto Rico”, para que lea como sigue:
+
+31
+1 “Artículo 3.026 - Nombramientos; Normas de Recursos Humanos;
+2 Período Probatorio; Rangos
+3 …
+4 El Alcalde podrá, además, nombrar como agentes del Cuerpo,
+5 mediante nombramiento especial de naturaleza contractual, a los
+6 pensionados del sistema de rango de la Policía de Puerto Rico que
+7 posean Certificación de Elegibilidad vigente conforme a la Ley del
+8 Programa VALOR — Veteranos en Apoyo a la Labor de Orden y
+9 Resguardo. Dichos agentes no se considerarán empleados de carrera, de
+10 confianza, transitorios ni irregulares para los fines del Artículo 2.044 de
+11 este Código; no estarán sujetos al período probatorio dispuesto en este
+12 Artículo; y su retribución, sus condiciones de servicio y las excepciones
+13 aplicables a los Artículos 2.047 y 2.056 de este Código se regirán por
+14 dicha Ley y, supletoriamente, por este Código.”
+15 Artículo 25.- Supremacía e interpretación.
+16 Las disposiciones de esta Ley prevalecerán sobre cualquier otra disposición de ley,
+17 reglamento, orden ejecutiva, ordenanza municipal o acuerdo que resulte inconsistente
+18 con ella, hasta donde alcance dicha inconsistencia.
+19 Esta Ley se interpretará liberalmente a favor de sus propósitos declarados y, en todo
+20 caso, de manera que no se genere obligación de pensión nueva ni pasivo actuarial alguno.
+21 Artículo 26.- Separabilidad.
+22 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+23 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley
+
+32
+1 fuera anulada o declarada inconstitucional; o se declare inconsistente con la Ley Pública
+2 114-187, conocida como “Puerto Rico Oversight, Management, and Economic Stability
+3 Act”, o con cualquier plan fiscal o plan de ajuste certificado a su amparo por un tribunal
+4 con jurisdicción y competencia, la resolución, dictamen o sentencia a tal efecto dictada no
+5 afectará, perjudicará ni invalidará el remanente de esta Ley.
+6 El efecto de dicha resolución, dictamen o sentencia quedará limitado a la cláusula,
+7 párrafo, subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsección,
+8 título, capítulo, subcapítulo, acápite o parte de la misma que así hubiere sido anulada o
+9 declarada inconstitucional o inconsistente. Si la aplicación a una persona o a una
+10 circunstancia de cualquier parte de esta Ley fuera invalidada o declarada
+11 inconstitucional, la resolución, dictamen o sentencia a tal efecto dictada no afectará ni
+12 invalidará la aplicación del remanente de esta Ley a aquellas personas o circunstancias
+13 en que se pueda aplicar válidamente.
+14 Es la voluntad expresa e inequívoca de esta Asamblea Legislativa que los tribunales
+15 hagan cumplir las disposiciones y la aplicación de esta Ley en la mayor medida posible,
+16 aunque se deje sin efecto, anule, invalide, perjudique o declare inconstitucional alguna
+17 de sus partes, o aunque se deje sin efecto, invalide o declare inconstitucional su aplicación
+18 a alguna persona o circunstancia.
+19 Artículo 27.- Cumplimiento con la Sección 204(a) de PROMESA.
+20 Se ordena a la Oficina de Gerencia y Presupuesto preparar el estimado formal del
+21 impacto de esta Ley sobre los gastos y los ingresos, requerido por la Sección 204(a)(2) de
+22 la Ley Pública 114-187, 48 U.S.C. § 2144(a)(2), y remitirlo por conducto del Gobernador
+23 dentro del término allí dispuesto.
+
+33
+1 Se declara expresamente que esta Ley no crea obligación de pensión nueva, no
+2 aumenta beneficio de retiro alguno, no extiende la elegibilidad a sistema de retiro alguno,
+3 no genera pasivo actuarial alguno y no impone costo alguno al Fondo General. La
+4 Aportación Municipal provendrá exclusivamente de fondos municipales debidamente
+5 presupuestados y consignados por ordenanza.
+6 Artículo 28.- Vigencia
+7 Esta Ley comenzará a regir inmediatamente después de su aprobación.

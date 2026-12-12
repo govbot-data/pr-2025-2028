@@ -1,0 +1,144 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(12 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa O rdinaria
+SENADO DE PUERTO RICO
+P. del S. 1370
+30 de junio de 2026
+Presentado por la señora Soto Aguilú
+Referido a la Comisión de Asuntos Municipales
+LEY
+Para añadir un nuevo Artículo 2.033-A a la Ley 107-2020, según enmendada, conocida
+como “Código Municipal de Puerto Rico”, a los fines de establecer que los
+municipios podrán autorizar el uso temporero condicionado de instalaciones
+municipales para servicios de bienestar animal; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Puerto Rico enfrenta una realidad persistente relacionada con animales realengos,
+abandonados y maltratados. Esta situación incide sobre el bienestar animal, la salud
+pública, la seguridad comunitaria, la salubridad y la capacidad de respuesta de los
+municipios.
+Los municipios son, en muchas ocasiones, el primer nivel de atención ante querellas,
+animales en vías públicas, casos de abandono, acumulación de animales y situaciones
+que requieren rescate, albergue temporero, adopción o manejo humanitario. A su vez, las
+organizaciones sin fines de lucro dedicadas al bienestar animal complementan esa labor
+mediante rescate, cuidado, alimentación, rehabilitación, esterilización, adopción y apoyo
+comunitario.
+
+2
+Una de las limitaciones principales que enfrentan estas organizaciones es la falta de
+espacios adecuados para operar o atender situaciones temporeras. En muchas ocasiones,
+no se requiere una transferencia permanente de propiedad ni una donación de bienes,
+sino el uso limitado y condicionado de una instalación municipal disponible para atender
+una necesidad específica de bienestar animal.
+Esta medida crea una herramienta adicional para que los municipios puedan
+autorizar, mediante acuerdo escrito, el uso temporero condicionado de instalaciones
+municipales disponibles, subutilizadas o en desuso parcial a favor de entidades sin fines
+de lucro dedicadas al rescate, albergue, adopción, esterilización, cuidado temporero,
+rehabilitación o manejo humanitario de animales realengos, abandonados o maltratados.
+La medida no impone a los municipios la obligación de ceder o autorizar el uso de
+sus instalaciones, sino que les reconoce la facultad discrecional de hacerlo, cuando así lo
+estimen conveniente. Cualquier autorización que se conceda no implicará la transferencia
+de titularidad de la propiedad ni generará derechos adquiridos a favor de las entidades
+beneficiarias, y tampoco limitará la facultad municipal de recuperar el uso de sus
+instalaciones. Asimismo, las entidades beneficiarias deberán cumplir con los permisos y
+requisitos aplicables en materia de salubridad, seguros, seguridad y bienestar animal.
+Todo uso autorizado estará sujeto a condiciones específicas, un término definido,
+mecanismos de fiscalización municipal y disposiciones para su terminación o revocación.
+Con esta legislación, la Asamblea Legislativa promueve una política pública de
+colaboración, eficiencia y respuesta comunitaria ante la crisis de animales realengos y
+abandonados. El bienestar animal requiere herramientas flexibles, espacios seguros y
+alianzas responsables entre municipios y entidades que ya realizan esta labor en las
+comunidades.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se añade un nuevo Artículo 2.033-A a la Ley Núm. 107-2020, según
+2 enmendada, para que lea como sigue:
+
+3
+1 “Artículo 2.033-A. — Uso temporero condicionado de instalaciones municipales
+2 para bienestar animal.
+3 El municipio podrá autorizar, mediante acuerdo escrito, el uso temporero
+4 condicionado de instalaciones municipales disponibles, subutilizadas o en desuso parcial
+5 a favor de entidades no partidistas sin fines de lucro dedicadas al rescate, albergue,
+6 adopción, esterilización, cuidado temporero, rehabilitación o manejo humanitario de
+7 animales realengos, abandonados o maltratados.
+8 El uso autorizado deberá responder a un fin público municipal relacionado con
+9 bienestar animal, salud pública, seguridad comunitaria, manejo de animales realengos o
+10 apoyo a programas de adopción, esterilización, rescate o cuidado temporero.
+11 Para fines de este Artículo, se entenderá por instalación municipal toda estructura,
+12 local, edificio, almacén, terreno, espacio auxiliar o cualquier otra propiedad inmueble
+13 municipal que el municipio determine disponible para un uso temporero compatible con
+14 el interés público y con las operaciones municipales.
+15 El acuerdo de uso temporero condicionado deberá incluir, como mínimo:
+16 (a) la identificación de la instalación municipal autorizada;
+17 (b) el propósito específico del uso permitido;
+18 (c) el término de duración del acuerdo;
+19 (d) las responsabilidades de mantenimiento, limpieza, seguridad y conservación
+20 de la instalación;
+21 (e) las condiciones de uso, áreas autorizadas y limitaciones aplicables;
+
+4
+1 (f) las obligaciones de la entidad beneficiaria en cuanto a permisos, salubridad,
+2 bienestar animal, seguros, manejo de desperdicios, control de olores, ruido y seguridad,
+3 cuando aplique;
+4 (g) la prohibición de transferir, subarrendar o ceder el uso autorizado sin
+5 aprobación previa del municipio;
+6 (h) el mecanismo de fiscalización municipal; y
+7 (i) una cláusula de terminación, revocación o desalojo en caso de incumplimiento,
+8 pérdida del fin público, necesidad municipal sobrevenida o uso distinto al autorizado.
+9 El uso temporero condicionado autorizado en este Artículo no constituirá
+10 transferencia de titularidad, donación, arrendamiento permanente ni derecho adquirido
+11 sobre la instalación municipal. Tampoco limitará la facultad del municipio de recuperar
+12 el uso del inmueble cuando medie incumplimiento, necesidad pública, emergencia,
+13 riesgo a la salud o seguridad, o cualquier otra razón de interés público debidamente
+14 fundamentada.
+15 La entidad beneficiaria asumirá, durante la vigencia del acuerdo, la
+16 responsabilidad exclusiva por la custodia, administración, operación, mantenimiento,
+17 limpieza, conservación y uso de la instalación municipal autorizada, así como por las
+18 actividades que allí se realicen. El municipio no asumirá responsabilidad por daños,
+19 pérdidas, reclamaciones, lesiones o perjuicios que se deriven del uso, manejo,
+20 mantenimiento u operación de esta, ni por las actuaciones u omisiones de la entidad
+21 beneficiaria, sus empleados, representantes, voluntarios, contratistas, participantes o
+22 cualquier otra persona que intervenga en sus actividades. El municipio podrá exigir,
+
+5
+1 como condición previa a la autorización de uso, que la entidad beneficiaria mantenga
+2 vigente las pólizas de seguros correspondientes, incluyendo cubierta de responsabilidad
+3 pública y cualquier otra que resulte razonablemente necesaria según la naturaleza de las
+4 actividades autorizadas. Asimismo, la entidad beneficiaria no podrá realizar
+5 modificaciones, construcciones, instalaciones o alteraciones a la instalación municipal sin
+6 la autorización previa y escrita del municipio. Al concluir el acuerdo, deberá entregar la
+7 propiedad en condiciones adecuadas de conservación, salvo el deterioro razonable por el
+8 uso autorizado.
+9 Nada de lo dispuesto en este Artículo eximirá a la entidad beneficiaria de cumplir
+10 con las leyes, reglamentos, permisos, normas sanitarias, disposiciones de bienestar
+11 animal, requisitos de seguridad, seguros o cualquier otra obligación aplicable al uso
+12 autorizado.
+13 El municipio requerirá informes periódicos sobre el uso de la instalación y los
+14 servicios prestados, siempre que dichos informes estén relacionados con el fin público
+15 autorizado.
+16 Las disposiciones de este Artículo no limitarán la facultad del municipio de ceder o donar
+17 bienes, prestar facilidades o arrendar propiedad municipal conforme a otros artículos de
+18 este Código, cuando dicho mecanismo resulte más adecuado al interés público
+19 municipal.”
+20 Sección 2.- Reglamentación municipal.
+
+6
+1 Los municipios podrán adoptar o enmendar las ordenanzas, reglamentos, normas
+2 internas, formularios o acuerdos modelo necesarios para implantar las disposiciones de
+3 esta Ley.
+4 Sección 3.- Aplicabilidad.
+5 Las disposiciones de esta Ley aplicarán a los acuerdos de uso temporero
+6 condicionado otorgados con posterioridad a la fecha de vigencia de esta Ley.
+7 Sección 4.- Vigencia.
+8 Esta Ley comenzará a regir inmediatamente después de su aprobación.
