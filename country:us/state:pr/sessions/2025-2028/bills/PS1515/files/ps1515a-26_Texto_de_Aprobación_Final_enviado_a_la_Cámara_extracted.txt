@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(12 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1515
+13 de octubre de 2026
+Presentado por el señor Rosa Ramos
+Coautores la señora Barlucea Rodríguez; el señor Colón La Santa; la señora Pérez Soto; el señor
+Reyes Berríos; la señora Román Rodríguez; los señores Sánchez Álvarez y Santos Ortiz
+Referido a la Comisión de Juventud, Recreación y Deportes
+LEY
+Para enmendar el inciso (a) del Artículo 2 de la Ley Núm. 167-2003, según enmendada,
+conocida como la “Carta de Derechos del Joven en Puerto Rico”, a los fines de
+ampliar hasta los treinta y cinco (35) años de edad el límite máximo comprendido
+en la definición del término “joven”, en atención a las realidades demográficas y
+sociales actuales; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Ley Núm. 167-2003, según enmendada, conocida como la “Carta de Derechos del
+Joven en Puerto Rico”, reconoce derechos y establece principios dirigidos al desarrollo
+integral de la juventud. Actualmente, el inciso (a) del Artículo 2 define como joven a toda
+persona entre los trece (13) y veintinueve (29) años de edad.
+Desde la aprobación de esta Ley, Puerto Rico ha experimentado cambios
+demográficos y sociales que justifican revisar ese límite de edad. Entre ellos se encuentra
+la disminución sostenida de los nacimientos y el hecho de que, desde hace casi una
+década, se registran más defunciones que nacimientos. Esta realidad plantea la
+importancia de fortalecer las políticas públicas que promueven el desarrollo, la
+participación y la aportación de las personas que residen en Puerto Rico.
+
+2
+La transición hacia la autonomía personal, educativa y económica no ocurre al
+mismo tiempo ni de la misma manera para todas las personas. Quienes tienen entre
+treinta (30) y treinta y cinco (35) años pueden continuar desarrollando su preparación
+académica o profesional, estableciendo un negocio, procurando estabilidad económica y
+participando activamente en sus comunidades. Por ello, mantener el límite actual en
+veintinueve (29) años puede dejar fuera de las políticas dirigidas a la juventud a personas
+que todavía atraviesan etapas importantes de crecimiento.
+Además, el ordenamiento jurídico reconoce el rango de edad hasta los treinta y cinco
+(35) años en otras iniciativas dirigidas al desarrollo económico. El Código de Incentivos
+de Puerto Rico define al “Joven Empresario” como una persona residente de Puerto Rico
+entre los dieciséis (16) y treinta y cinco (35) años de edad. Este criterio refleja que el
+Gobierno ya reconoce la pertinencia de extender hasta los treinta y cinco (35) años ciertas
+políticas dirigidas a promover el desarrollo y la participación de las personas jóvenes.
+A la luz de estas circunstancias, resulta conveniente actualizar la definición de
+“joven” contenida en la Carta de Derechos del Joven en Puerto Rico y extender hasta los
+treinta y cinco (35) años la edad máxima comprendida en ella. Esta enmienda procura
+atemperar la política pública a la realidad demográfica y social actual, promover una
+mayor coherencia entre las iniciativas gubernamentales y reconocer la aportación de las
+personas jóvenes adultas al desarrollo de Puerto Rico.
+DECRÉTESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el inciso (a) del Artículo 2 de la Ley Núm. 167-2003, según
+2 enmendada, conocida como la “Carta de Derechos del Joven en Puerto Rico”, para que
+3 lea como sigue:
+4 “Artículo 2.-Definiciones.
+5 Para efectos de esta Ley, los siguientes términos tendrán el significado que a
+6 continuación se expresa:
+
+3
+1 (a) Joven. -Se refiere a toda persona que se encuentre entre los trece (13) y treinta
+2 y cinco (35) años de edad.
+3 (b) Juventud.- Se refiere al cuerpo social dotado de una considerable influencia en
+4 el presente y el futuro de la sociedad puertorriqueña”
+5 Sección 2.- Se enmienda el Artículo 3 de la Ley Núm. 167-2003, según enmendada,
+6 conocida como la “Carta de Derechos del Joven en Puerto Rico”, para que lea como sigue:
+7 “Artículo 3. — Política Pública (1 L.P.R.A. § 446)
+8 Se crea la Carta de Derechos del Joven del Gobierno de Puerto Rico, con plena
+9 conciencia y responsabilidad de lograr el máximo desarrollo y bienestar pleno de
+10 la juventud desde sus 13 hasta 35 años de edad, y sin menoscabo de las leyes
+11 vigentes tendrá los derechos que aquí se establecen y le son conferidos”.
+12 Sección 3.- Reglamentación e implementación.
+13 Las agencias, instrumentalidades y demás entidades del Gobierno de Puerto Rico
+14 encargadas de administrar programas o servicios al amparo de la Ley Núm. 167-2003,
+15 según enmendada, revisarán y atemperarán sus reglamentos, normas, formularios y
+16 procedimientos administrativos a las disposiciones de esta Ley, dentro de los noventa
+17 (90) días siguientes a su aprobación.
+18 Sección 4.- Separabilidad.
+19 Si cualquier cláusula, párrafo, artículo, sección, inciso o parte de esta Ley fuere
+20 declarada inconstitucional por un tribunal competente, la sentencia a tal efecto dictada
+21 no afectará, perjudicará ni invalidará el resto de esta. El efecto de dicha sentencia quedará
+
+4
+1 limitado a la cláusula, párrafo, artículo, sección, inciso o parte de esta que así hubiere sido
+2 declarada inconstitucional. Es la voluntad expresa e inequívoca de esta Asamblea
+3 Legislativa que los tribunales hagan cumplir las disposiciones y la aplicación de esta Ley
+4 en la mayor medida posible, aunque se deje sin efecto, anule, invalide, perjudique o
+5 declara inconstitucional alguna de sus partes, o, aunque se deje sin efecto, invalide o
+6 declare inconstitucional su aplicación a alguna persona o circunstancia. Esta Asamblea
+7 Legislativa habría aprobado esta Ley sin importar la determinación de separabilidad que
+8 el tribunal pueda hacer.
+9 Sección 5.- Vigencia.
+10 Esta Ley comenzara a regir noventa (90) días después de su aprobación.
