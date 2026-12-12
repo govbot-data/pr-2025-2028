@@ -1,0 +1,36 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final en Senado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(16 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. del S. 658
+13 de noviembre de 2026
+Presentada por la señora Pérez Soto
+RESOLUCIÓN
+Para enmendar la Sección 3 de la R. del S. 390, que ordena a la Comisión de Educación,
+Arte y Cultura; y de Seguridad Pública y Asuntos del Veterano del Senado de
+Puerto Rico a realizar una investigación exhaustiva sobre el establecimiento,
+implementación y manejo de los protocolos de seguridad por parte del
+Departamento de Educación de Puerto Rico en las escuelas públicas de la Isla, al
+amparo de la Ley 85-2018, según enmendada, conocida como “Ley de Reforma
+Educativa de Puerto Rico”.
+RESUÉLVESE POR EL SENADO DE PUERTO RICO:
+1 Sección 1.- Se enmienda la Sección 3 de la R. del S. 390, según aprobada el 7 de mayo
+2 de 2026, para que lea como sigue:
+3 “Sección 3.-Las comisiones rendirán un informe final con los hallazgos, conclusiones
+4 y recomendaciones que estime pertinentes, incluyendo las acciones legislativas y
+5 administrativas que deban adoptarse con relación al asunto objeto de esta investigación,
+6 antes de finalizar la Quinta Sesión Ordinaria de la Vigésima Asamblea Legislativa.”
+7 Sección 2.- Esta Resolución entrará en vigor inmediatamente después de su
+8 aprobación.
