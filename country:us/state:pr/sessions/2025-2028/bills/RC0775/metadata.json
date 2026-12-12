@@ -103,7 +103,8 @@
     "logs_latest_update": "2026-08-22T05:34:57Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
-      "checked_at": "2026-11-27T17:53:58.781784Z"
+      "checked_at": "2026-12-12T20:52:45.226382Z",
+      "from_logs_update": "2026-08-22T05:34:57Z"
     }
   }
 }
