@@ -1,0 +1,214 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(12 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 3 ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1146
+18 de marzo de 2026
+Presentado por señor Ríos Santiago
+Coautores las señoras Álvarez Conde, Barlucea Rodríguez; los señores Colón La Santa, González
+López; la señora Pérez Soto; el señor Reyes Berríos; la señora Román Rodríguez; los señores
+Sánchez Álvarez y Santos Ortiz
+Referido a las Comisiones de Ciencia, Tecnología e Inteligencia Artificial; y de Relaciones
+Federales y Viabilización del Mandato del Pueblo Para la Solución del Estatus
+LEY
+Para crear la “Ley del Portal de Oportunidades Federales”; establecer un portal público
+adscrito a la Oficina de Gerencia y Presupuesto (OGP) y administrado
+tecnológicamente por la Puerto Rico Innovation and Technology Service (PRITS)
+para divulgar fondos federales disponibles para uso en Puerto Rico y su utilización
+proyectada; establecer deberes a las agencias gubernamentales; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Gobierno de Puerto Rico recibe anualmente múltiples asignaciones de fondos
+federales dirigidas a programas de asistencia social, desarrollo económico, salud,
+educación, vivienda y bienestar general. No obstante, una porción significativa de estos
+fondos requiere procesos de utilización activa, tales como convocatorias, solicitudes de
+propuestas (RFP), subastas o acuerdos colaborativos, para poder ser desembolsados y
+generar impacto real en las comunidades.
+
+2
+Actualmente, la información sobre estos fondos disponibles para uso se encuentra
+fragmentada entre diversas agencias gubernamentales, lo que dificulta su acceso por
+parte de municipios, organizaciones sin fines de lucro, entidades privadas y ciudadanos
+interesados. Esta fragmentación contribuye a la subutilización de recursos federales,
+limita la participación de potenciales beneficiarios y afecta la eficiencia en la ejecución
+de fondos públicos, lo que redunda en la pérdida de oportunidades de desarrollo
+económico y social para el pueblo de Puerto Rico. Si bien Puerto Rico cuenta con
+legislación relacionada al acceso a la información pública y a la publicación de datos
+gubernamentales, como la Ley Núm. 141-2019, según enmendada, conocida como “Ley
+de Transparencia y Procedimiento Expedito para el Acceso a la Información Pública” y
+la Ley Núm. 122-2019, según enmendada, conocida como “Ley de Datos Abiertos del
+Gobierno de Puerto Rico”, dichas disposiciones no establecen un mecanismo
+centralizado, proactivo y estructurado dirigido específicamente a la divulgación de
+oportunidades federales disponibles para uso, ni a la identificación de su propósito y
+utilización proyectada.
+Asimismo, resulta imprescindible que el Gobierno de Puerto Rico no solo divulgue
+la disponibilidad de estos fondos, sino también el propósito para el cual fueron
+asignados y la forma en que se proyecta su utilización, de manera que se promueva una
+gestión pública transparente, responsable y alineada con los objetivos establecidos por
+el Gobierno Federal.
+A tales efectos, esta Asamblea Legislativa entiende necesario establecer un
+mecanismo centralizado, accesible y transparente que permita identificar de manera
+clara y oportuna las oportunidades federales disponibles para uso, así como los
+requisitos, términos, propósitos y usos proyectados de dichos fondos.
+Mediante esta Ley, se crea el “Portal de Oportunidades Federales”, adscrito a la
+Oficina de Gerencia y Presupuesto (OGP), cuya administración tecnológica estará a
+cargo de Puerto Rico Innovation and Technology Service (PRITS) con el propósito de
+centralizar y divulgar información sobre fondos federales disponibles para uso,
+
+3
+fomentar la participación amplia y equitativa, y maximizar el aprovechamiento de
+recursos federales en beneficio del Pueblo de Puerto Rico.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como la “Ley del Portal de Oportunidades Federales”.
+3 Artículo 2.- Definiciones.
+4 Para fines de esta Ley, los siguientes términos tendrán el significado que a
+5 continuación se expresa:
+6 (a) “Agencia” significa unidad de trabajo adscrita al Gobierno Central que lleva a
+7 cabo el conjunto de funciones, cargos y puestos que constituyen toda la
+8 jurisdicción de una autoridad nominadora.
+9 (b) “OGP” significa Oficina de Gerencia y Presupuesto del Gobierno de Puerto
+10 Rico.
+11 (c) “Oportunidades federales” significa aquellas asignaciones de fondos
+12 federales que requieran proceso de solicitud, propuesta, subasta,
+13 convocatoria o cualquier mecanismo de participación para su utilización, así
+14 como aquellas disponibles para ser ejecutadas o distribuidas por terceros.
+15 (d) “Portal” significa plataforma digital denominada “Portal de Oportunidades
+16 Federales”, creada en virtud de esta Ley.
+17 (e) “PRITS” significa la Puerto Rico Innovation and Technology Service del
+18 Gobierno de Puerto Rico, por sus siglas (PRITS).
+19 Artículo 3.- Creación del Portal.
+
+4
+1 Se ordena a la Oficina de Gerencia y Presupuesto (OGP) establecer y supervisar
+2 el Portal de Oportunidades Federales, el cual será de acceso público, gratuito y de fácil
+3 uso.
+4 La Puerto Rico Innovation and Technology Service (PRITS) será responsable del
+5 diseño, desarrollo, implementación, administración y mantenimiento tecnológico del
+6 Portal, conforme a la política pública y supervisión establecida por la Oficina de
+7 Gerencia y Presupuesto (OGP). El Portal servirá como herramienta de planificación,
+8 monitoreo, evaluación y apoyo a la toma de decisiones gubernamentales en el uso de
+9 fondos federales.
+10 Artículo 4.- Contenido del Portal.
+11 El Portal incluirá, como mínimo, la siguiente información:
+12 (a) Nombre del programa o fondo federal;
+13 (b) Agencia administradora;
+14 (c) Cantidad total asignada;
+15 (d) Cantidad disponible para uso;
+16 (e) Cantidad utilizada;
+17 (f) Balance disponible;
+18 (g) Tipo de acceso, incluyendo, pero sin limitarse a:
+19 1) Subasta,
+20 2) Solicitud de propuestas (RFP),
+21 3) Subvenciones,
+22 4) Acuerdos colaborativos;
+
+5
+1 (h) Requisitos de elegibilidad;
+2 (i) Procedimiento para solicitar o participar;
+3 (j) Fecha de publicación;
+4 (k) Fecha límite para solicitar o participar;
+5 (l) Estado de la oportunidad (abierta, próxima o cerrada);
+6 (m) Enlaces directos a documentos, convocatorias y solicitudes;
+7 (n) Propósito específico para el cual fueron asignados los fondos federales,
+8 conforme a las disposiciones de la entidad federal correspondiente;
+9 (o) Descripción detallada del uso proyectado o planificado de los fondos por
+10 parte de la agencia administradora, incluyendo los programas, proyectos o servicios a
+11 ser impactados;
+12 (p) Indicadores de impacto, incluyendo, pero sin limitarse, a la población
+13 beneficiada, servicios a ser ofrecidos y resultados esperados de la utilización de los
+14 fondos.
+15 Artículo 5.- Obligaciones de las Agencias.
+16 Toda agencia estará obligada a:
+17 (a) Identificar las oportunidades federales bajo su jurisdicción;
+18 (b) Suministrar al Portal toda la información requerida, incluyendo, pero sin
+19 limitarse, al propósito de los fondos federales y su uso proyectado;
+20 (c) Certificar la veracidad de la información provista;
+21 (d) Mantener la información actualizada de forma continua;
+
+6
+1 (e) Someter una descripción clara y específica del uso planificado de los fondos,
+2 conforme a los parámetros, restricciones o guías establecidas por la entidad federal
+3 correspondiente.
+4 Artículo 6.- Término para el Suministro de Información.
+5 Las agencias deberán cumplir con los siguientes términos:
+6 (a) Publicación inicial:
+7 Toda agencia deberá suministrar al Portal la información completa relacionada
+8 con cada oportunidad federal, incluyendo el propósito de los fondos y su uso
+9 proyectado, dentro de un término no mayor de quince (15) días calendario desde que:
+10 (1) se reciba la asignación de fondos federales; o
+11 (2) se determine su disponibilidad para uso; disponiéndose que, cuando sea
+12 posible dicha información deberá publicarse en un término menor.
+13 (b) Oportunidades sujetas a procesos de convocatoria:
+14 Deberán ser publicadas en el Portal de forma simultánea o previa a su
+15 divulgación oficial por la agencia correspondiente.
+16 (c) Actualización:
+17 La información deberá actualizarse de manera oportuna y en ningún caso más
+18 tarde de diez (10) días calendario desde que ocurra cualquier cambio material en la
+19 oportunidad federal, incluyendo, pero sin limitarse, a cambios en su estado,
+20 adjudicación, disponibilidad de fondos, términos de participación o cierre de la
+21 oportunidad.
+22 (d) Determinación del uso:
+
+7
+1 En aquellos casos donde la agencia aún no haya definido el uso específico de los
+2 fondos al momento de su notificación inicial, vendrá obligada a actualizar dicha
+3 información dentro de un término no mayor de diez (10) días calendario desde la
+4 determinación final de su uso.
+5 Artículo 7.- Cumplimiento y Fiscalización.
+6 La Oficina de Gerencia y Presupuesto (OGP) velará por el cumplimiento de esta
+7 Ley y podrá requerir a las agencias informes periódicos sobre la información
+8 suministrada al Portal. La OGP publicará un informe anual sobre el cumplimiento de
+9 las agencias, incluyendo señalamientos de incumplimiento y recomendaciones
+10 correctivas.
+11 La Oficina de Gerencia y Presupuesto (OGP), con el apoyo técnico de PRITS,
+12 habilitará en el Portal una herramienta electrónica de fácil acceso para que cualquier
+13 ciudadano u organización pueda reportar irregularidades, omisiones o retrasos en la
+14 publicación de la información requerida por esta Ley.
+15 Artículo 8.- Accesibilidad y Funcionalidad.
+16 El Portal deberá:
+17 (a) Ser accesible al público sin necesidad de registro;
+18 (b) Permitir búsquedas por agencia, tipo de oportunidad, sector o palabra clave;
+19 (c) Incluir filtros para identificar oportunidades activas;
+20 (d) Permitir la descarga de información en formatos abiertos;
+21 (e) Cumplir con estándares de accesibilidad aplicables;
+
+8
+1 (f)Permitir la interoperabilidad e integración de datos con sistemas
+2 gubernamentales existentes.
+3 (g)Contar con una funcionalidad de suscripción voluntaria y gratuita. Este
+4 mecanismo permitirá a cualquier persona natural o jurídica registrar su dirección de
+5 correo electrónico y seleccionar categorías de interés (tales como salud, educación,
+6 municipios, organizaciones no gubernamentales, entre otras). El sistema generará y
+7 enviará notificaciones automáticas de forma inmediata cada vez que una Agencia
+8 publique o actualice información sobre fondos federales que coincidan con las
+9 categorías seleccionadas por el suscriptor.
+10 Artículo 9.- Reglamentación.
+11 La Oficina de Gerencia y Presupuesto (OGP), en coordinación con la Puerto Rico
+12 Innovation and Technology Service (PRITS), adoptará la reglamentación necesaria para
+13 implementar las disposiciones de esta Ley dentro de un término no mayor de noventa
+14 (90) días desde su aprobación.
+15 Artículo 10. - Separabilidad.
+16 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+17 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta ley
+18 fuera anulada o declara inconstitucional, la resolución, el dictamen o la sentencia
+19 dictada a tal efecto no afectará, perjudicará, ni invalidará el remanente de esta ley. El
+20 efecto de tal sentencia quedará limitado a la cláusula, párrafo, subpárrafo, oración,
+21 palabra, letra, artículo, disposición, sección, subsección, título, capítulo, subcapítulo,
+22 acápite o parte de ésta que así hubiera sido anulada o declarada inconstitucional.
+
+9
+1 Artículo 11.- Vigencia.
+2 Esta Ley entrará en vigor inmediatamente después de su aprobación.
