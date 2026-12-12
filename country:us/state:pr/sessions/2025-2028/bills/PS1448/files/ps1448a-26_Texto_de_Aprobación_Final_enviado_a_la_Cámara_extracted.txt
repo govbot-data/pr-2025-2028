@@ -1,0 +1,197 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(12 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1448
+1 de septiembre de 2026
+Presentado por el señor Reyes Berríos
+Coautores la señora Álvarez Conde; los señores Colón La Santa; la señora Pérez Soto; los señores
+Rosa Ramos y Santos Ortiz
+Referido a la Comisión de Seguridad Pública y Asuntos del Veterano
+LEY
+Para enmendar el inciso (b) del apartado Quinto de la Sección C y el inciso (d) de la
+Sección G del Artículo 4 de la Ley Núm. 203-2007, según enmendada, conocida como
+la “Carta de Derechos del Veterano Puertorriqueño del Siglo XXI”, a los fines de
+ordenar a la Oficina del Procurador del Veterano diseñar modelos uniformes para
+los rótulos requeridos por dichas disposiciones; requerir la inclusión de un código
+de respuesta rápida (QR Code) que facilite el acceso electrónico a información oficial
+sobre los derechos y beneficios reconocidos a los veteranos; establecer un término
+para la adopción de los modelos uniformes; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Ley Núm. 203-2007, según enmendada, conocida como la “Carta de Derechos
+del Veterano Puertorriqueño del Siglo XXI”, reconoce importantes derechos y beneficios
+a quienes han servido honorablemente en las Fuerzas Armadas de los Estados Unidos.
+La propia Carta reconoce que la efectividad de estos derechos requiere que los
+veteranos conozcan de su existencia. Por ello, contiene disposiciones que obligan a
+determinadas entidades a colocar rótulos visibles que informen sobre derechos
+específicos reconocidos por ley.
+
+2
+Entre estas, el Artículo 4 dispone que las agencias, oficinas y dependencias
+gubernamentales estatales y municipales deberán mantener en lugares visibles al público
+un rótulo informando sobre el derecho de los veteranos y demás personas cualificadas a
+obtener determinados certificados libres del pago de derechos. La Ley también
+encomienda al Procurador del Veterano velar por el fiel cumplimiento de esta
+disposición.
+Asimismo, la Ley Núm. 78-2020 fortaleció la Carta de Derechos del Veterano al
+extender el beneficio de fila expreso y turno prioritario para los veteranos y exigir a las
+entidades sujetas a sus disposiciones colocar avisos visibles informando sobre este
+derecho. Dicha legislación estableció requisitos sobre la ubicación y visibilidad de estos
+avisos y facultó a la Oficina del Procurador del Veterano a adoptar reglamentación
+relacionada con su confección y colocación.
+Aunque estas obligaciones de rotulación ya existen, la Ley no establece un modelo
+oficial uniforme que permita a los veteranos identificar fácilmente estos avisos
+independientemente de la entidad o establecimiento en que se encuentren. La ausencia
+de uniformidad puede resultar en diferencias en diseño, formato y presentación que
+reduzcan la efectividad de la rotulación como mecanismo de orientación.
+Esta Asamblea Legislativa entiende que la divulgación de los derechos de nuestros
+veteranos puede fortalecerse mediante un sistema uniforme y fácilmente reconocible. Un
+modelo oficial permitirá establecer una identidad visual consistente para los rótulos
+requeridos por la Carta de Derechos y facilitará que los veteranos puedan identificarlos
+con mayor rapidez.
+Asimismo, los avances tecnológicos permiten complementar la información
+contenida físicamente en un rótulo con acceso inmediato a recursos oficiales. La
+incorporación de un código de respuesta rápida, conocido comúnmente como “QR
+Code”, permitirá que cualquier veterano con acceso a un dispositivo móvil pueda
+consultar información oficial y actualizada sobre los derechos y beneficios que le reconoce
+el ordenamiento jurídico.
+
+3
+La utilización de esta tecnología resulta particularmente conveniente debido a que
+un rótulo posee necesariamente un espacio limitado, mientras que los derechos,
+beneficios, requisitos y procedimientos aplicables pueden ser más extensos y estar sujetos
+a modificaciones. Mediante un código QR, el rótulo puede cumplir su función principal
+de informar sobre el derecho correspondiente y, simultáneamente, ofrecer acceso directo
+a información más amplia mantenida por la Oficina del Procurador del Veterano.
+Esta medida no crea nuevos beneficios ni altera los derechos actualmente
+reconocidos a los veteranos. Su propósito es fortalecer y modernizar los mecanismos de
+divulgación que la propia Carta de Derechos ya exige, mediante la adopción de
+rotulación uniforme y la incorporación de herramientas tecnológicas que faciliten el
+acceso a información oficial.
+De esta manera, se procura que los derechos reconocidos por ley no solamente
+consten en el ordenamiento jurídico, sino que sean más fácilmente identificables y
+accesibles para aquellos a quienes están dirigidos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el inciso (b) del apartado Quinto de la Sección C del
+2 Artículo 4 de la Ley 203-2007, según enmendada, conocida como la “Carta de Derechos
+3 del Veterano Puertorriqueño del Siglo XXI”, para que lea como sigue:
+4 “Artículo 4.- Derechos concedidos por la Carta de Derechos del Veterano
+5 Puertorriqueño del Siglo XXI.
+6 Los siguientes derechos se conceden en beneficio del veterano:
+7 A. …
+8 …
+9 C. Derechos Relacionados con las Obligaciones Contributivas:
+10 …
+
+4
+1 Quinto: Certificados expedidos por dependencias gubernamentales.
+2 (a) …
+3 (b) Se ordena a las distintas agencias, oficinas y dependencias gubernamentales
+4 estatales y municipales a tener en lugares visibles al público un rótulo, expresando que
+5 será libre de pago los certificados a los veteranos, cónyuges supérstites y sus hijos
+6 menores de edad que cumplan con los requisitos del reglamento. La Oficina del
+7 Procurador del Veterano diseñará un modelo oficial y uniforme del rótulo requerido por
+8 este inciso, el cual será de uso obligatorio por todas las agencias, oficinas y dependencias
+9 gubernamentales estatales y municipales sujetas a esta disposición. El diseño deberá
+10 permitir que el rótulo sea fácilmente identificado y reconocido por los veteranos y
+11 cumplirá con los requisitos de accesibilidad aplicables.
+12 El rótulo incluirá un código de respuesta rápida (QR Code) que dirigirá a una
+13 página electrónica oficial de la Oficina del Procurador del Veterano que contenga
+14 información actualizada sobre los derechos y beneficios reconocidos a los veteranos por
+15 esta Ley y otras leyes aplicables, así como información para solicitar orientación y
+16 asistencia. La Oficina del Procurador del Veterano será responsable de mantener
+17 actualizada la información electrónica a la cual dirija el código de respuesta rápida (QR
+18 Code). Será deber del Procurador del Veterano velar por el fiel cumplimiento de esta
+19 disposición.”
+20 Sección 2.- Se enmienda el inciso (d) de la Sección G del Artículo 4 de la Ley 203-
+21 2007, según enmendada, conocida como la “Carta de Derechos del Veterano
+22 Puertorriqueño del Siglo XXI”, para que lea como sigue:
+
+5
+1 “Artículo 4.- Derechos concedidos por la Carta de Derechos del Veterano
+2 Puertorriqueño del Siglo XXI.
+3 Los siguientes derechos se conceden en beneficio del veterano:
+4 A. …
+5 …
+6 G. Derechos Adicionales
+7 …
+8 (d) Será obligación de las agencias, instrumentalidades y corporaciones públicas
+9 del Gobierno de Puerto Rico, sus municipios, y entidades privadas que reciban fondos
+10 públicos, así como las empresas comerciales, instituciones financieras, y oficinas y
+11 negocios del sector privado, reguladas por las leyes de Puerto Rico, que ofrecen servicios
+12 directos al ciudadano, diseñar y adoptar un sistema de fila expreso para veteranos.
+13 Mediante el mismo, se garantizará el que se cedan turnos de prioridad a los veteranos
+14 debidamente acreditados como tales, que acudan a dichos lugares por sí mismos o en
+15 compañía de familiares o tutores, a realizar gestiones administrativas y/o diligencias,
+16 exclusivamente en favor de estos. No obstante, esta obligación no aplicará al Registro de
+17 la Propiedad, adscrito al Departamento de Justicia de Puerto Rico, en consideración al
+18 principio fundamental de prioridad en la prestación de documentos públicos que rige en
+19 el derecho registral hipotecario puertorriqueño.
+20 Se dispone, además, que las entidades públicas y privadas incluidas en esta
+21 disposición, tendrán la responsabilidad de fijar, tanto en el área designada para tomar los
+22 turnos y/o anotarse en alguna lista de espera, como en la entrada principal de la facilidad,
+
+6
+1 específicamente en un área visible al público a la altura de la vista, un cartelón, letrero,
+2 rótulo, anuncio o aviso visible y legible desde una distancia de diez (10) pies, que entre
+3 cualquier otra información requerida por ley o reglamento respecto a la concesión de
+4 turnos prioritarios, informe sobre el derecho de turno prioritario reconocido a los
+5 veteranos, con una referencia específica a las disposiciones legales de las cuales emana
+6 dicho derecho.
+7 La Oficina del Procurador del Veterano diseñará un modelo oficial y uniforme del
+8 cartelón, letrero, rótulo, anuncio o aviso requerido por este inciso, el cual será de uso
+9 obligatorio por todas las entidades públicas y privadas sujetas a esta disposición. El
+10 diseño deberá permitir que el rótulo sea fácilmente identificado y reconocido por los
+11 veteranos y cumplirá con los requisitos de accesibilidad aplicables.
+12 El rótulo incluirá un código de respuesta rápida (QR Code) que dirigirá a una
+13 página electrónica oficial de la Oficina del Procurador del Veterano que contenga
+14 información actualizada sobre el derecho al turno prioritario y al sistema de fila expreso,
+15 así como sobre los demás derechos y beneficios reconocidos a los veteranos y los
+16 mecanismos disponibles para solicitar orientación y asistencia.
+17 La Oficina del Procurador del Veterano será responsable de mantener actualizada
+18 la información electrónica a la cual dirija el código de respuesta rápida (QR Code).
+19 La Oficina del Procurador del Veterano podrá adoptar aquella reglamentación
+20 necesaria y/o conveniente, relacionada a la implantación del sistema de turno de
+21 prioridad y de fila expreso aquí dispuesto, así como en cuanto a la confección y colocación
+22 de dicho cartelón, letrero, rótulo, anuncio o aviso, para que el mismo esté en
+
+7
+1 cumplimiento con las secciones pertinentes del Americans with Disabilities Act
+2 Accessibility Guidelines.
+3 …”
+4 Sección 3.- La Oficina del Procurador del Veterano tendrá un término de noventa
+5 (90) días, contados a partir de la vigencia de esta Ley, para diseñar y hacer disponibles
+6 los modelos oficiales y uniformes de los rótulos requeridos por esta Ley.
+7 Los modelos deberán hacerse disponibles, sin costo, a través de la página
+8 electrónica oficial de la Oficina del Procurador del Veterano, en un formato que permita
+9 su reproducción por las entidades sujetas a las disposiciones correspondientes de la Ley
+10 203-2007, según enmendada.
+11 Sección 4.- Las entidades públicas y privadas sujetas a las disposiciones
+12 enmendadas mediante esta Ley tendrán un término de noventa (90) días, contado a partir
+13 de la fecha en que la Oficina del Procurador del Veterano haga disponible el modelo
+14 oficial correspondiente, para sustituir o modificar la rotulación existente de conformidad
+15 con los requisitos establecidos en esta Ley.
+16 Sección 5.- Reglamentación.
+17 La Oficina del Procurador del Veterano podrá adoptar o enmendar la
+18 reglamentación que resulte necesaria para dar cumplimiento a las disposiciones de esta
+19 Ley.
+20 Sección 6.- Separabilidad.
+
+8
+1 Si cualquier disposición de esta Ley fuere declarada nula o inconstitucional por un
+2 tribunal con jurisdicción, la sentencia dictada no afectará, perjudicará ni invalidará las
+3 demás disposiciones de la misma.
+4 Sección 7.- Vigencia.
+5 Esta Ley comenzará a regir inmediatamente después de su aprobación.
