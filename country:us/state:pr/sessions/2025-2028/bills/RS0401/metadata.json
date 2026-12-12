@@ -72,22 +72,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
-      "organization_id": null
-    },
-    {
       "name": "Miembros   PNP",
       "classification": "primary",
       "entity_type": "person",
@@ -96,11 +80,11 @@
       "organization_id": null
     },
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
@@ -112,11 +96,27 @@
       "organization_id": null
     },
     {
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
       "name": "Eliezer  Molina P\u00e9rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Eliezer  Molina P\\u00e9rez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     }
   ],

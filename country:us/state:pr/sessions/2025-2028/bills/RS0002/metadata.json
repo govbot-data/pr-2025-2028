@@ -280,11 +280,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marissa   Jim\u00e9nez Santoni",
+      "name": "Eliezer  Molina P\u00e9rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marissa   Jim\\u00e9nez Santoni\"}",
+      "person_id": "~{\"name\": \"Eliezer  Molina P\\u00e9rez\"}",
       "organization_id": null
     },
     {
@@ -296,11 +296,11 @@
       "organization_id": null
     },
     {
-      "name": "Eliezer  Molina P\u00e9rez",
+      "name": "Marissa   Jim\u00e9nez Santoni",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eliezer  Molina P\\u00e9rez\"}",
+      "person_id": "~{\"name\": \"Marissa   Jim\\u00e9nez Santoni\"}",
       "organization_id": null
     },
     {

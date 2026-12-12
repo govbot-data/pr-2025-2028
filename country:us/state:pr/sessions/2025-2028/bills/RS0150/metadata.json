@@ -108,22 +108,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros   PNP",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Miembros   PNP\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jos\u00e9 Luis  Dalmau Santiago",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
-      "organization_id": null
-    },
-    {
       "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
@@ -137,6 +121,22 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jos\u00e9 Luis  Dalmau Santiago",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Miembros   PNP",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Miembros   PNP\"}",
       "organization_id": null
     }
   ],
