@@ -1,0 +1,237 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(12 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1396
+18 de agosto de 2026
+Presentado por el señor Morales Rodríguez
+(Por Petición del Museo de las Americas)
+Coautores la señora Barlucea Rodríguez; los señores Colón La Santa, González López; la señora
+Pérez Soto; los señores Reyes Berríos, Sánchez Álvarez y Santos Ortiz
+Referido a la Comisión de Turismo, Recursos Naturales y Ambientales
+LEY
+Para establecer la “Ruta de la Cultura del Viejo San Juan”; ordenar a la Compañía de
+Turismo de Puerto Rico a desarrollar y distribuir un producto turístico-cultural
+que incluya delimitar los lugares participantes, desarrollar su identidad gráfica,
+implantar la rotulación correspondiente y lanzar una campaña de divulgación;” y
+para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Viejo San Juan constituye uno de los centros culturales y artísticos más
+importantes del Caribe y de América Latina. Su condición de ciudad amurallada,
+declarada Patrimonio de la Humanidad por la UNESCO desde 1983, alberga una
+extraordinaria concentración de museos, galerías, organizaciones culturales,
+monumentos históricos e instituciones dedicadas a las artes y la cultura puertorriqueña.
+Esta riqueza, sin embargo, carece de una herramienta de orientación integrada que
+permita al visitante identificar, recorrer y apreciar de forma coherente y accesible el
+conjunto de sus atractivos artísticos y culturales.
+
+2
+El turismo en Puerto Rico atraviesa un momento de crecimiento histórico. Al cierre
+de 2025, el aeropuerto Luis Muñoz Marín, el principal aeropuerto de la isla, registró 13.6
+millones de pasajeros, según datos del Grupo Aeroportuario del Sureste (ASUR),
+entidad dueña de Aerostar Airport Holdings. Se recibieron 11.9 millones de viajeros
+domésticos y 1.5 millones de viajeros internacionales. A su vez, más de 1.6 millones de
+pasajeros de cruceros llegaron a los puertos de Puerto Rico, lo que representó un
+aumento de casi 8% en comparación con 2024. San Juan es la puerta de entrada
+principal de este flujo de visitantes: en 2025, San Juan concentró cerca del 66% de los
+visitantes que recibe Puerto Rico y se posicionó como uno de los destinos más visitados
+del Caribe. El impacto económico de esta actividad es significativo: la llegada de
+pasajeros de cruceros genera un impacto directo en comercios, excursiones, atracciones
+y operadores turísticos en el Viejo San Juan. En 2025, el gasto de los visitantes en San
+Juan superó los $7,800 millones.
+Sin embargo, este crecimiento notable no ha venido acompañado de una
+infraestructura de orientación cultural adecuada para el visitante que llega a la isleta
+y/o desembarca en la isleta. En el caso de los turistas de cruceros estos disponen de un
+tiempo limitado en el destino frecuentemente entre cuatro y ocho horas. Al igual que les
+ocurre a los visitantes que entran por el aeropuerto o por cruceros estos no cuentan con
+una ruta claramente definida y señalizada que los conduzcan hacia los principales
+atractivos artísticos y culturales del Viejo San Juan. Por consiguiente, tienden a
+deambular por las calles de la ciudad sin un itinerario claro, concentrándose en las
+inmediaciones del puerto en caso de los cruceristas y desaprovechando la
+extraordinaria oferta cultural que la isleta tiene para ofrecer. Esta ausencia de
+orientación representa una oportunidad perdida tanto para el visitante como para las
+instituciones culturales y los comercios de la ciudad.
+La creación de una Ruta de la Cultura del Viejo San Juan responde precisamente a
+esta necesidad. El turismo cultural representa una de las modalidades de mayor
+crecimiento en la industria turística mundial. Los visitantes que se desplazan motivados
+
+3
+por el arte, la historia y la cultura tienden a permanecer más tiempo en el destino, a
+gastar más en la economía local y a regresar con mayor frecuencia. Puerto Rico, y el
+Viejo San Juan en particular, posee condiciones excepcionales para posicionarse como
+destino de turismo cultural de primer orden en la región. El Viejo San Juan es la
+segunda ciudad colonial más antigua del Nuevo Mundo y la mejor conservada. Es, a su
+vez, la ciudad al aire libre con la mayor concentración de arte por milla cuadrada con
+sus trece museos y salas de exposiciones; sobre 400 edificios históricos, dos castillos
+coloniales; el Palacio de Santa Catalina, la mansión ejecutiva de más continuo uso en
+Las Américas; la Catedral de San Juan, la segunda más antigua en Las Américas; ocho
+plazas, ocho fuentes y decenas de esculturas.
+La Ruta articulará, visibilizará y promoverá de manera sistemática la oferta
+artística y cultural de la isleta, dotándola de una identidad gráfica reconocible, una
+señalización adecuada en el espacio urbano y los materiales de divulgación necesarios
+para orientar al visitante desde el momento en que desembarca. Esta iniciativa
+beneficiará tanto a las instituciones participantes como a la economía del Viejo San Juan,
+fortaleciendo el tejido cultural de la ciudad y proyectando internacionalmente su
+imagen como destino de excelencia artística.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Esta Ley se conocerá como la "Ley de la Ruta de la Cultura del Viejo
+2 San Juan".
+3 Artículo 2.- Política Pública
+4 Se declara política pública del Gobierno de Puerto Rico promover el turismo
+5 cultural mediante la creación, señalización y divulgación de rutas artísticas y
+6 culturales que faciliten el acceso del visitante y del residente al patrimonio artístico
+7 de Puerto Rico, con especial énfasis en la isleta del Viejo San Juan como centro
+8 histórico y cultural de la isla.
+
+4
+1 Para los propósitos de esta Ley, los siguientes términos tendrán el significado que
+2 a continuación se indica:
+3 a) Ruta de la Cultura del Viejo San Juan: El itinerario cultural integrado que
+4 comprende los lugares de interés cultural y patrimonial ubicados dentro de los
+5 límites geográficos de la isleta del Viejo San Juan, según sean delimitados por la
+6 Compañía de Turismo de Puerto Rico conforme a lo dispuesto en esta Ley.
+7 b) Compañía: La Compañía de Turismo de Puerto Rico, corporación pública
+8 creada mediante la Ley Núm. 10 de 18 de junio de 1970, según enmendada.
+9 c) Lugares participantes: Los museos, galerías de arte, fundaciones culturales,
+10 instituciones de cultura, monumentos, espacios públicos de valor artístico y
+11 cualquier otro establecimiento o lugar de interés cultural ubicado en la isleta del
+12 Viejo San Juan que sea incluido en la Ruta conforme al proceso establecido en esta
+13 Ley.
+14 d) Identidad gráfica: El conjunto de elementos visuales que identifican y
+15 distinguen la Ruta de la Cultura del Viejo San Juan, incluyendo su nombre, logotipo,
+16 paleta de colores, tipografía y demás elementos de diseño que la Compañía
+17 desarrolle para tal fin.
+18 e) Rotulación: Los elementos de señalización física instalados en el espacio
+19 urbano de la isleta del Viejo San Juan para orientar al visitante en el recorrido de la
+20 Ruta, incluyendo los identificadores individuales de cada lugar participante.
+21 f) Desarrollo del producto turístico-cultural y su distribución: identificación del
+22 patrimonio local, diseño de una experiencia estructurada con identidad propia y su
+23 integración a los canales de venta especializados para este tipo de actividad.
+
+5
+1 Artículo 3. - Creación de la Ruta de la Cultura del Viejo San Juan
+2 Se crea la Ruta de la Cultura del Viejo San Juan como producto turístico y
+3 cultural oficial del Gobierno de Puerto Rico. La Ruta se circunscribirá
+4 geográficamente al Viejo San Juan y será administrada por la Compañía de Turismo
+5 de Puerto Rico.
+6 Artículo 4.- Delimitación de los Lugares Participantes
+7 La Compañía delimitará los lugares a incluir en la Ruta de la Cultura del Viejo
+8 San Juan mediante un proceso de evaluación que considere, entre otros criterios, la
+9 naturaleza cultural del lugar, ofrecimiento y horario consistente y continuo, su
+10 accesibilidad al público, su aportación al patrimonio cultural de Puerto Rico y su
+11 ubicación dentro de los límites geográficos del Viejo San Juan.
+12 Sin que ello constituya una lista exhaustiva ni excluyente, serán considerados
+13 para su inclusión en la Ruta, entre otros, los siguientes lugares:
+14 • Museo de las Américas
+15 • Galeria de arte de la Compañía de Turismo
+16 • Instituto de Cultura Puertorriqueña
+17 • El Bastión
+18 • Museo Casa Blanca
+19 • Galería Delia Picó de la Liga de Arte de Puerto Rico
+20 • La Casa de los Contrafuertes
+21 • Museo de San Juan
+22 • Museo Felisa Rincón de Gautier
+23 • Museo del Mar
+
+6
+1 • Fundación Casa Cortés
+2 • La Casa del Libro
+3 • Fundación Nacional para la Cultura Popular
+4 • Plaza de Armas
+5 • Capilla del Cristo
+6 • Casa Estrecha
+7 • Catedral de San Juan Bautista
+8 • Iglesia San José
+9 • La Rogativa
+10 La Compañía podrá incluir otros lugares que cumplan con los criterios
+11 establecidos en este Artículo, así como actualizar periódicamente la lista de lugares
+12 participantes conforme la Ruta se desarrolle y consolide.
+13 La Ruta comenzará en el Cuartel de Ballajá, en la parte norte de la isleta, donde
+14 hay una gran concentración de lugares de interés.
+15 La Compañía desarrollará la identidad gráfica de la Ruta de la Cultura del Viejo
+16 San Juan, la cual incluirá, entre otros elementos, su nombre oficial, logotipo, paleta
+17 de colores institucional y tipografía. Esta identidad gráfica servirá de base para todos
+18 los materiales de divulgación y para la rotulación física de la Ruta en el espacio
+19 urbano de la isleta.
+20 La Compañía diseñará e instalará la rotulación de la Ruta en los espacios públicos
+21 correspondientes de la isleta del Viejo San Juan, incluyendo un identificador
+22 individual para cada lugar participante que permita al visitante reconocer su
+23 pertenencia a la Ruta. La rotulación respetará la normativa aplicable a la
+
+7
+1 intervención en el espacio urbano del Viejo San Juan, incluyendo las disposiciones
+2 del Instituto de Cultura Puertorriqueña y de la Oficina Estatal de Conservación
+3 Histórica en lo relativo a la zona histórica y el Municipio de San Juan. La instalación
+4 de la rotulación y señalización se llevará a cabo una vez cuente con la evaluación y
+5 recomendación favorable del Instituto de Cultura Puertorriqueña, quien contará con
+6 un término de 30 días para llevar a cabo dicha gestión.
+7 La Compañía se asegurará de establecer las normas de calidad y atención que
+8 recibe el visitante, para estandarizar la experiencia, así como la capacitación de los
+9 empleados de los distintos museos, fundaciones, salas de exhibición, etc.
+10 Artículo 5.- Campaña de Divulgación
+11 La Compañía desarrollará e implantará una campaña de divulgación de la Ruta
+12 de la Cultura del Viejo San Juan que incluirá, como mínimo, los siguientes
+13 elementos:
+14 a) Distribución de información sobre la Ruta en todos los centros de recursos de
+15 información al visitante operados por la Compañía en Puerto Rico.
+16 b) Producción y distribución de panfletos con el mapa y la descripción de los
+17 lugares participantes de la Ruta, disponibles en español e inglés como mínimo.
+18 c) Presencia de la Ruta en las plataformas digitales y redes sociales oficiales de la
+19 Compañía.
+20 d) Coordinación con la oficina de Discover Puerto Rico (DMO, por sus siglas en
+21 inglés) o su sucedáneo, las aerolíneas, hoteles, paradores, cruceros, transportistas,
+22 organizaciones de comerciantes del Viejo San Juan y demás establecimientos
+
+8
+1 turísticos para la divulgación y distribución de los materiales de promoción de la
+2 Ruta.
+3 e) Coordinación con el Municipio de San Juan para la implantación y divulgación
+4 de la Ruta en sus centros de orientación y plataformas de promoción.
+5 f) Desarrollar acuerdos y paquetes promocionales con mayoristas especializados
+6 en el tema de la cultura en los principales mercados de visitantes a Puerto Rico.
+7 g) Promoción especial de la Ruta el Día Internacional de los Museos celebrado
+8 cada año el 18 de mayo que busca concienciar sobre el papel fundamental de los
+9 museos en el intercambio y enriquecimiento cultural, ofreciendo actividades,
+10 talleres y entrada gratuita en casi todos los museos del país.
+11 Integración de la Ruta en los eventos internacionales del sector turístico que
+12 calendarizan en conjunto con Discover Puerto Rico, como por ejemplo la Feria
+13 Internacional de Turismo (FITUR).
+14 Artículo 6.- Plazo de Implantación
+15 La Compañía de Turismo de Puerto Rico dispondrá de un plazo de seis (6) meses
+16 contados a partir de la fecha de aprobación de esta Ley para haber completado la
+17 delimitación de los lugares participantes, desarrollado la identidad gráfica,
+18 implantado la rotulación en la isleta del Viejo San Juan y lanzado oficialmente la
+19 Ruta de la Cultura del Viejo San Juan mediante su campaña de divulgación.
+20 Artículo 7.- Coordinación Interagencial
+21 Para el cumplimiento de los propósitos de esta Ley, la Compañía coordinará con
+22 el Instituto de Cultura Puertorriqueña, la Oficina Estatal de Conservación Histórica,
+23 el Municipio de San Juan y cualquier otra agencia o entidad cuya participación sea
+
+9
+1 necesaria para la implantación de la Ruta, incluyendo la instalación de la rotulación
+2 en el espacio urbano histórico, según dispuesto en el Artículo 4 de esta Ley.
+3 Artículo 8.- Informe a la Asamblea Legislativa
+4 La Compañía rendirá un informe a la Asamblea Legislativa dentro de los noventa
+5 (90) días siguientes al vencimiento del plazo establecido en el Artículo 6 de esta Ley,
+6 detallando las acciones tomadas para la implantación de la Ruta de la Cultura del
+7 Viejo San Juan, los lugares incluidos, los materiales producidos y el alcance de la
+8 campaña de divulgación realizada. Posteriormente, rendirá un informe anual de las
+9 gestiones y logros alcanzados en la implantación y de desarrollo de esta Ruta.
+10 Artículo 9.- Cláusula de Separabilidad.
+11 Si cualquier parte de esta Ley fuese declarada nula o inconstitucional por un
+12 Tribunal con jurisdicción, el dictamen no afectará ni invalidará el resto de la Ley y su
+13 efecto quedará limitado al asunto objeto del dictamen.
+14 Artículo 10.- Vigencia
+15 Esta Ley entrará en vigor inmediatamente después de su aprobación.
