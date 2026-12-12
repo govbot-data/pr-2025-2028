@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final en Senado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(28 DE SEPTIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20 ma Asamblea 4 ta Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. del S. 607
+24 de septiembre de 2026
+Presentada por el señor Sánchez Álvarez
+RESOLUCIÓN
+Para enmendar la Sección 4 de la R. del S. 398, según aprobada el 19 de junio de 2026, a
+los fines de extender el término de tiempo de la Comisión de Transportación,
+Telecomunicaciones, Servicios Públicos y Asuntos del Consumidor del Senado de
+Puerto Rico, para rendir su informe final; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Con la aprobación de la R. del S. 398, se le ordenó a la Comisión de Transportación,
+Telecomunicaciones, Servicios Públicos y Asuntos del Consumidor del Senado de Puerto
+Rico, realizar una investigación exhaustiva sobre la reconfiguración de plazas de peaje en
+expresos y autopistas de Puerto Rico a sistemas bidireccionales, incluyendo la
+metodología de cobro aplicada; determinar si las tarifas vigentes reflejan el cobro íntegro
+en ambas direcciones o una distribución proporcional del costo total por tramo; analizar
+comparativamente los recibos emitidos antes y después de dicha conversión; verificar el
+cumplimiento con los requisitos de rotulación y divulgación del tarifario vigente; y para
+otros fines relacionados.
+La investigación ordenada estaba supuesta a culminar para en o antes del mes de
+septiembre de 2026. No obstante, debido a lo abarcador del tema tratado por la
+Resolución, se entiende apropiado extender el término de tiempo con el que debe contar
+la Comisión de Transportación, Telecomunicaciones, Servicios Públicos y Asuntos del
+Consumidor, para llevar a cabo lo ordenado.
+
+2
+RESUÉLVESE POR EL SENADO DE PUERTO RICO:
+1 Sección 1. – Se enmienda la Sección 4 de la R. del S. 398, según aprobada el 19 de
+2 junio de 2026, para que lea como sigue:
+3 “Sección 4.– La Comisión rendirá un informe con sus hallazgos, conclusiones y
+4 recomendaciones, incluyendo cualquier acción legislativa o administrativa que deba
+5 ser adoptada con relación a esta investigación, en o antes del cierre de la 4ta Sesión
+6 Ordinaria.”
+7 Sección 2.- Esta Resolución entrará en vigor inmediatamente después de su
+8 aprobación.
