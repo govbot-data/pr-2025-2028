@@ -144,7 +144,8 @@
     "logs_latest_update": "2026-07-21T18:58:29Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
-      "checked_at": "2026-11-27T17:54:02.087399Z"
+      "checked_at": "2026-12-12T21:11:47.284770Z",
+      "from_logs_update": "2026-07-21T18:58:29Z"
     }
   }
 }
