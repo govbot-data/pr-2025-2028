@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final en Senado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(20 DE AGOSTO DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. del S. 583
+18 de agosto de 2026
+Presentada por el señor González López
+RESOLUCIÓN
+Para enmendar la Sección 4 de la R. del S. 435, según aprobada el 17 de febrero de 2026,
+a los fines de extender el término de tiempo de la Comisión de Planificación,
+Permisos, Infraestructura y Urbanismo del Senado de Puerto Rico, para rendir su
+informe final.
+EXPOSICIÓN DE MOTIVOS
+Con la aprobación de la R. del S. 435, se le ordenó a las comisiones de Planificación,
+Permisos e Infraestructura del Senado de Puerto Rico, realizar una investigación sobre el
+impacto de los apagones y fluctuaciones de energía eléctrica en el funcionamiento del
+sistema de acueductos y alcantarillados de Puerto Rico; los daños ocasionados a bombas
+y otros equipo esenciales para su operación; la continuidad del servicio a la ciudadanía;
+y la coordinación y posible responsabilidad de LUMA Energy LLC; y para otros fines
+relacionados.
+La investigación ordenada estaba supuesta a culminar el 16 de agosto de 2026. No
+obstante, se entiende apropiado extender el término de tiempo con el que debe contar la
+Comisión, para llevar a cabo lo ordenado.
+RESUÉLVESE POR EL SENADO DE PUERTO RICO:
+1 Sección 1.- Se enmienda la Sección 4 de la R. del S. 435, según aprobada el 17 de
+2 febrero de 2026, para que lea como sigue:
+
+2
+1 “Sección 4.- La comisión rendirá un informe parcial con sus hallazgos, conclusiones
+2 y recomendaciones en o antes del cierre de la 4ta Sesión Ordinaria. Además, rendirá
+3 informes parciales con sus hallazgos, conclusiones y recomendaciones durante el
+4 término de la Vigésima Asamblea Legislativa y un informe final antes de la conclusión
+5 de esta.”
+6 Sección 2.- Esta Resolución entrará en vigor inmediatamente después de su
+7 aprobación.
+2
