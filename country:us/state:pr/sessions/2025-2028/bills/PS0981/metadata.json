@@ -218,11 +218,11 @@
       "organization_id": null
     },
     {
-      "name": "Rafael   Santos Ortiz",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     },
     {
@@ -234,6 +234,14 @@
       "organization_id": null
     },
     {
+      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
@@ -242,19 +250,11 @@
       "organization_id": null
     },
     {
-      "name": "Thomas  Rivera Schatz",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

@@ -64,11 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
+      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
+      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eddie  Charbonier Chinea",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     },
     {
@@ -88,14 +96,6 @@
       "organization_id": null
     },
     {
-      "name": "Eddie  Charbonier Chinea",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
-      "organization_id": null
-    },
-    {
       "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
@@ -104,11 +104,11 @@
       "organization_id": null
     },
     {
-      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

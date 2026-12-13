@@ -226,6 +226,14 @@
       "organization_id": null
     },
     {
+      "name": "Rafael   Santos Ortiz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
@@ -239,14 +247,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Rafael   Santos Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     },
     {

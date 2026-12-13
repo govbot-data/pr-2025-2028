@@ -64,6 +64,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Gretchen M. Hau",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "organization_id": null
+    },
+    {
       "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
@@ -80,19 +88,11 @@
       "organization_id": null
     },
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Gretchen M. Hau",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
@@ -112,11 +112,11 @@
       "organization_id": null
     },
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

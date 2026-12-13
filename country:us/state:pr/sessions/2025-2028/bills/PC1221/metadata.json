@@ -54,6 +54,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Swanny  E. Vargas Laureano",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
@@ -83,14 +91,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Swanny  E. Vargas Laureano",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],
