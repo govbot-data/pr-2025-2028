@@ -122,27 +122,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Vimarie  Pe\u00f1a D\u00e1vila",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Sol Y. Higgins Cuadrado",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     },
     {
@@ -162,27 +146,11 @@
       "organization_id": null
     },
     {
-      "name": "Wanda   Del Valle Correa",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmen   Medina Calder\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Nelie  Lebr\u00f3n Robles",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     },
     {
@@ -194,19 +162,11 @@
       "organization_id": null
     },
     {
-      "name": "Lilibeth  Rosas Vargas",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Luis J. Jim\u00e9nez Torres",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     },
     {
@@ -218,6 +178,14 @@
       "organization_id": null
     },
     {
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
@@ -226,11 +194,35 @@
       "organization_id": null
     },
     {
-      "name": "Gretchen M. Hau",
+      "name": "Vimarie  Pe\u00f1a D\u00e1vila",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carmen   Medina Calder\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Luis J. Jim\u00e9nez Torres",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nelie  Lebr\u00f3n Robles",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
@@ -242,11 +234,19 @@
       "organization_id": null
     },
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lilibeth  Rosas Vargas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

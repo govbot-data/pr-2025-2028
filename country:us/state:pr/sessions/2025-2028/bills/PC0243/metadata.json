@@ -358,14 +358,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
-      "organization_id": null
-    },
-    {
       "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
@@ -379,6 +371,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jerry   Nieves Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

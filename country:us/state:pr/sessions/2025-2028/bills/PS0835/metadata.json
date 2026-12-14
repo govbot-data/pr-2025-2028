@@ -228,14 +228,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmelo  R\u00edos Santiago",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
-      "organization_id": null
-    },
-    {
       "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
@@ -257,6 +249,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carmelo  R\u00edos Santiago",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
       "organization_id": null
     }
   ],

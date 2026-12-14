@@ -248,11 +248,11 @@
       "organization_id": null
     },
     {
-      "name": "Luis  P\u00e9rez Ortiz",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     },
     {
@@ -264,19 +264,19 @@
       "organization_id": null
     },
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
-      "organization_id": null
-    },
-    {
       "name": "Roberto   Rivera Ruiz de Porras",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Luis  P\u00e9rez Ortiz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],
