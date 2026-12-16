@@ -234,30 +234,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Juan O. Morales Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jeison  Rosa Ramos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Nitza  Moran Trinidad",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
-      "organization_id": null
-    },
-    {
       "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
@@ -266,11 +242,11 @@
       "organization_id": null
     },
     {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "name": "Juan O. Morales Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
@@ -287,6 +263,30 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeison  Rosa Ramos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nitza  Moran Trinidad",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
       "organization_id": null
     }
   ],

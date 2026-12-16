@@ -142,6 +142,30 @@
   ],
   "sponsorships": [
     {
+      "name": "Nitza  Moran Trinidad",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wanda  Soto Tolentino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gregorio  Mat\u00edas  Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
+      "organization_id": null
+    },
+    {
       "name": "Migdalia   Padilla Alvelo",
       "classification": "primary",
       "entity_type": "person",
@@ -166,30 +190,6 @@
       "organization_id": null
     },
     {
-      "name": "Nitza  Moran Trinidad",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Gregorio  Mat\u00edas  Rosario",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Rafael   Santos Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
-      "organization_id": null
-    },
-    {
       "name": "Luis  D. Col\u00f3n  La Santa",
       "classification": "primary",
       "entity_type": "person",
@@ -198,11 +198,11 @@
       "organization_id": null
     },
     {
-      "name": "Wanda  Soto Tolentino",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],
