@@ -1,0 +1,186 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1662
+14 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para enmendar el inciso (h) del Artículo 23.05 de la Ley 22-2000, según enmendada,
+conocida como “Ley de Vehículos y Tránsito de Puerto Rico”, a los fines de
+limitar la cuantía total de recargos impuestos por demora en el pago de multas
+de tránsito al veinticinco por ciento (25%) del valor original de la multa; evitar la
+acumulación desproporcionada de recargos por dicho concepto; disponer que los
+términos para el pago de las multas, la concesión de descuentos por pronto pago
+y la imposición de recargos comenzarán a decursar a partir de la fecha en que la
+multa haya sido válidamente notificada conforme a las disposiciones de esta Ley;
+y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El alto costo de vida en Puerto Rico representa uno de los principales retos que
+enfrentan las familias puertorriqueñas. Los costos asociados a la energía eléctrica, la
+alimentación, la vivienda, los servicios de salud y la transportación ejercen una presión
+considerable sobre estas, limitando la capacidad económica de muchos ciudadanos
+para satisfacer otras obligaciones. Ante esta realidad, resulta necesario que el gobierno
+examine aquellos procesos y mecanismos de penalización económica que, lejos de
+facilitar el cumplimiento de las obligaciones, puedan agravar la situación de los
+
+2
+ciudadanos y hasta resultar contraproducentes a los propósitos de la penalidad
+misma.
+Actualmente, la Ley 22-2000, según enmendada, conocida como “Ley de
+Vehículos y Tránsito de Puerto Rico”, establece que será deber de todo infractor pagar
+las multas administrativas de tránsito dentro de los treinta (30) días siguientes a la
+fecha de su expedición, salvo en aquellos casos en que se solicite un recurso de revisión
+judicial. Como incentivo para el pago, la Ley dispone descuentos en el pago de las
+multas cuando estas se satisfacen dentro de los términos determinados. No obstante,
+una vez transcurridos los treinta (30) días desde su expedición, se impone un recargo
+de diez (10) dólares, seguido de recargos adicionales de cinco (5) dólares por cada mes
+de retraso, sin límite de acumulación.
+Si bien los recargos establecidos en la legislación vigente pueden resultar
+razonables en determinadas circunstancias, su imposición mediante cuantías fijas,
+independientemente del importe de la multa original, produce resultados que no
+siempre responden a criterios de proporcionalidad. Mientras que un recargo de diez
+(10) dólares sobre una multa de quinientos (500) dólares representa apenas un dos por
+ciento (2%) de la sanción original, ese mismo recargo sobre una multa de tan solo
+cincuenta (50) dólares representa un veinte por ciento (20%) de esta. A ello se suma
+que la acumulación mensual de recargos, sin un límite máximo, puede ocasionar que
+incluso aquellos recargos que inicialmente resultaban razonables terminen superando
+considerablemente la cuantía de la multa original.
+Esta Asamblea Legislativa reconoce el interés legítimo del Estado en promover
+el cumplimiento de la ley de tránsito y el pago diligente de las multas emitidas. Los
+recargos por pagos tardíos constituyen un mecanismo para incentivar dicho
+cumplimiento, por lo que su imposición no resulta, por sí misma, irrazonable. Sin
+embargo, la ausencia de un límite de acumulación puede generar obligaciones
+económicas desproporcionadas respecto a la infracción cometida y agravar las
+dificultades económicas de aquellos ciudadanos que no han podido satisfacer sus
+multas oportunamente.
+
+3
+Por otro lado, la acumulación desproporcionada de recargos puede resultar
+contraproducente a los propios intereses fiscales del Estado. Cuando las cantidades
+adeudadas alcanzan niveles irrazonables, se desincentiva el pago de las multas y se
+propicia que los ciudadanos posterguen el cumplimiento de sus obligaciones ante la
+expectativa de que se aprueben futuras amnistías que les permitan satisfacer sus
+deudas por cuantías sustancialmente menores. A su vez, la aprobación recurrente de
+amnistías puede generar un incentivo involuntario para el incumplimiento de las
+obligaciones de pago. El establecimiento de un límite razonable a la acumulación de
+recargos procura incentivar el pago voluntario de las multas, propiciar un flujo más
+constante de recaudos y reducir la necesidad de recurrir periódicamente a
+mecanismos extraordinarios de amnistía.
+Otro aspecto que merece particular atención es el momento a partir del cual
+comienzan a decursar los términos para el pago de las multas, la concesión de
+descuentos por pronto pago y la imposición de recargos. La fecha de expedición de
+una multa no necesariamente coincide con la fecha en que esta es notificada al
+ciudadano, toda vez que no todas las multas administrativas de tránsito son
+entregadas personalmente al infractor al momento de su expedición. Como
+consecuencia, un ciudadano podría perder la oportunidad de acogerse a los
+descuentos dispuestos por ley e incluso acumular recargos antes de que la multa le
+haya sido válidamente notificada.
+Las garantías constitucionales del debido proceso de ley, consagradas en la
+Sección 7 del Artículo II de la Constitución del Estado Libre Asociado de Puerto Rico,
+requieren que el gobierno observe determinadas salvaguardas procesales cuando sus
+actuaciones puedan afectar los intereses propietarios de los ciudadanos. Entre estas
+garantías se encuentran la notificación adecuada y la oportunidad de ser oído. En el
+contexto de las multas administrativas de tránsito, una notificación adecuada permite
+al ciudadano conocer la obligación económica que se le imputa, evaluar su
+procedencia y determinar si corresponde satisfacer su pago o ejercer los remedios que
+le reconoce la ley para impugnar la multa o los recargos impuestos.
+
+4
+La imposición de recargos por demora en el pago de una obligación económica
+presupone que el ciudadano haya tenido una oportunidad razonable para satisfacerla.
+Resulta contrario a los principios de razonabilidad y a las garantías del debido proceso
+de ley penalizar económicamente a un ciudadano por no haber satisfecho
+oportunamente una multa que no le ha sido notificada conforme a derecho. La demora
+del Estado en efectuar dicha notificación no debe traducirse en una carga económica
+adicional para el ciudadano ni menoscabar su oportunidad de cuestionar la
+procedencia de las cantidades que le son reclamadas.
+Resulta necesario establecer expresamente que los términos para el pago de las
+multas administrativas de tránsito, la concesión de descuentos por pronto pago y la
+imposición de recargos comenzarán a decursar a partir de la fecha en que la multa
+haya sido válidamente notificada conforme a las disposiciones de la Ley 22-2000. De
+esta manera, se garantiza al ciudadano una oportunidad razonable para satisfacer
+voluntariamente su obligación o ejercer los remedios administrativos o judiciales que
+resulten aplicables, sin que la demora gubernamental en efectuar la notificación opere
+en a sus expensas.
+Por tanto, mediante esta Ley se conserva el mecanismo vigente de recargos por
+demora en el pago de multas administrativas de tránsito, pero se establece un límite
+máximo equivalente al veinticinco por ciento (25%) de la cuantía original de cada
+multa. Asimismo, se garantiza que los ciudadanos dispongan de la totalidad de los
+términos establecidos por ley para satisfacer sus multas y acogerse a los descuentos
+correspondientes, una vez estas hayan sido válidamente notificadas. De esta manera,
+se mantienen los incentivos para el pago oportuno, se evita la acumulación
+desproporcionada de recargos y se fortalece la protección de las garantías del debido
+proceso de ley. Con ello, la Asamblea Legislativa procura establecer un balance entre
+la responsabilidad fiscal del Estado, el cumplimiento ciudadano de la ley, la protección
+de los derechos constitucionales y la realidad económica de las familias
+puertorriqueñas.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+
+5
+1 Sección 1.- Se enmienda el inciso (h) del Artículo 23.05 de la Ley 22-2000, según
+2 enmendada, para que lea como sigue:
+3 “Artículo 23.05.- Procedimiento administrativo
+4 Con relación a las faltas administrativas de tránsito, se seguirán las normas
+5 siguientes:
+6 (a) …
+7 (b) …
+8 (c) …
+9 (d) …
+10 (e) …
+11 (f) …
+12 (g) …
+13 (h) Será deber del infractor pagar todo boleto dentro de los treinta (30) días a partir
+14 de la fecha de su [expedición] notificación válida conforme a las disposiciones de esta Ley,
+15 salvo en los casos que solicite un recurso de revisión judicial, conforme a lo establecido
+16 en el inciso (l) de este Artículo. Todo pago de infracción realizado dentro del periodo
+17 de quince (15) días a partir de la fecha de [la infracción] su notificación válida, tendrá
+18 derecho a un descuento de treinta por ciento (30%) del monto total de la infracción.
+19 De no pagarse dentro de quince (15) días, tendrá derecho a un descuento de quince
+20 por ciento (15%) si se paga antes de cumplidos los treinta (30) días a partir de la fecha
+21 de [la infracción] su notificación válida. Luego de pasados los treinta (30) días a partir
+22 de la fecha de notificación válida de la multa, aplicará un recargo de diez (10) dólares y a
+
+6
+1 partir de ahí, conllevará un recargo de cinco (5) dólares adicionales por cada mes de
+2 retraso. No obstante, en ningún caso la totalidad de los recargos por demora en el pago de una
+3 multa podrá exceder el veinticinco por ciento (25%) de la cuantía original de esta. Dicho límite
+4 será aplicable tanto al recargo inicial como a la acumulación de recargos mensuales. Una vez
+5 alcanzado dicho límite, no se impondrán recargos adicionales.
+6 Será responsabilidad del Departamento acreditar la fecha y el medio mediante el cual se
+7 efectuó válidamente la notificación de la multa, conforme a las disposiciones de esta Ley. En
+8 ningún caso se impondrán recargos correspondientes a periodos anteriores a dicha notificación.
+9 La mera expedición del boleto o su incorporación a los registros del Departamento, sin que se
+10 haya efectuado la notificación correspondiente conforme a las disposiciones de esta Ley, no dará
+11 lugar a la imposición de recargos.
+12 El recargo podrá ser pagado junto al boleto en cualquier colecturía antes del
+13 vencimiento de la fecha de pago del permiso del vehículo de motor o de la licencia de
+14 conducir. En los casos de infracciones de movimiento, de no realizarse el pago dentro
+15 de los sesenta (60) días de emitido, la misma será incluida en la licencia de conducir
+16 del infractor o del conductor certificado. En el caso que se extravíe el boleto de
+17 notificación de la multa administrativa y dicha multa no aparezca aún en los registros
+18 correspondientes del Departamento, el infractor podrá efectuar el pago mediante la
+19 radicación de una declaración al efecto, en la forma y manera en que el Secretario
+20 disponga mediante el reglamento. Dicho pago será acreditado contra cualquier multa
+21 pendiente expedida con anterioridad al mismo, en orden cronológico.
+22 …
+
+7
+1 (i) …
+2 …”
+3 Sección 2.- El Departamento de Transportación y Obras Públicas y la Autoridad de
+4 Carreteras y Transportación enmendarán la reglamentación vigente, sistemas de
+5 información y procedimientos administrativos para dar cumplimiento a las
+6 disposiciones de esta Ley, en un término no mayor de sesenta (60) días a partir de su
+7 vigencia.
+8 Sección 3.- Esta Ley entrará en vigor inmediatamente después de su aprobación.

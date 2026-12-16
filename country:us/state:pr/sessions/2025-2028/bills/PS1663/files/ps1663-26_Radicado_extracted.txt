@@ -1,0 +1,209 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1663
+14 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para enmendar el Artículo 3.13-A, el inciso (q) del Artículo 23.05 y el Artículo 25.03 de
+la Ley 22-2000, según enmendada, conocida como “Ley de Vehículos y Tránsito
+de Puerto Rico”, a los fines de garantizar a los ciudadanos el acceso a información
+detallada sobre los recargos impuestos por demora en el pago de multas
+administrativas de tránsito; ampliar la información que deberán contener las
+notificaciones de cobro de multas administrativas de tránsito; promover la
+transparencia gubernamental y facilitar la fiscalización de las cantidades
+adeudadas por los ciudadanos; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Los avances tecnológicos han transformado la manera en que los ciudadanos
+interactúan con las instituciones gubernamentales. En Puerto Rico, la digitalización de
+los servicios del Departamento de Transportación y Obras Públicas (DTOP),
+particularmente mediante la aplicación CESCO Digital, ha facilitado
+considerablemente el acceso a información y la realización de múltiples trámites
+gubernamentales, incluyendo la consulta y el pago de multas administrativas de
+tránsito. Estos esfuerzos de modernización gubernamental deben venir acompañados
+de medidas que fortalezcan la transparencia de las actuaciones del Estado y permitan
+
+2
+a los ciudadanos validar la corrección de las obligaciones económicas que se les
+imponen.
+Todo ciudadano tiene derecho a conocer el origen, la composición y la
+evolución de las cantidades que el Estado le reclama. El acceso a dicha información no
+debe depender de que el ciudadano tenga que trasladarse a una dependencia
+gubernamental, incurrir en gastos adicionales o realizar gestiones que puedan evitarse
+mediante el aprovechamiento de las herramientas tecnológicas existentes. La propia
+Ley 22-2000, según enmendada, conocida como “Ley de Vehículos y Tránsito de
+Puerto Rico”, reconoce en el inciso (q) de su Artículo 23.05 que los servicios
+electrónicos del DTOP deben permitir a los ciudadanos identificar sus deudas por
+concepto de infracciones de tránsito y constatar la corrección y veracidad de las
+infracciones que les son imputadas. Cónsono con dicha política pública, resulta
+necesario garantizar que los ciudadanos también puedan validar la procedencia de los
+recargos impuestos por demora en el pago de las multas.
+Actualmente, el inciso (h) del Artículo 23.05 de la referida Ley dispone la
+imposición de recargos por demora en el pago de multas administrativas de tránsito,
+los cuales pueden acumularse mensualmente y de manera ilimitada mientras
+permanezca pendiente el pago de la multa. Si bien los ciudadanos pueden consultar
+mediante CESCO Digital las multas que figuran en sus expedientes y la cuantía
+acumulada de los recargos, conocer únicamente la totalidad de estos últimos no
+permite constatar adecuadamente la corrección de su cómputo. Para ello, resulta
+necesario que el ciudadano tenga acceso a un desglose individualizado y cronológico
+que le permita conocer la fecha y cuantía de cada recargo impuesto, así como cualquier
+pago, descuento, crédito o ajuste efectuado a su deuda.
+Mediante la aprobación de la Ley 29-2026, esta Asamblea Legislativa adelantó
+importantes esfuerzos dirigidos a fortalecer los mecanismos electrónicos de
+notificación de multas administrativas de tránsito. Dicha Ley incorporó expresamente
+a CESCO Digital entre los medios de notificación reconocidos por la Ley 22-2000 y
+estableció la información mínima que deberá estar disponible en la aplicación respecto
+
+3
+a las multas expedidas. No obstante, las disposiciones relativas a la información que
+deberá contener la aplicación y las notificaciones de cobro no requieren que se informe
+separadamente la cuantía de la multa y la pluralidad de los recargos acumulados. La
+presente Ley procura dar continuidad a dichos esfuerzos legislativos, ampliando la
+información que deberá estar disponible para los ciudadanos.
+La Asamblea Legislativa reconoce que la modernización de los servicios
+gubernamentales no debe limitarse a facilitar los procesos de cobro y el cumplimiento
+de las obligaciones económicas de los ciudadanos con el Estado. Los avances
+tecnológicos también deben servir como instrumentos para promover la
+transparencia, facilitar la fiscalización y restaurar la confianza de la ciudadanía en sus
+instituciones. Por ello, es necesario enmendar la Ley 22-2000, según enmendada, a los
+fines de garantizar que los ciudadanos tengan acceso, mediante las plataformas
+electrónicas del DTOP, a información detallada sobre los recargos impuestos y las
+demás transacciones que incidan sobre sus balances pendientes de pago. Asimismo,
+se dispone ampliar el contenido mínimo de las notificaciones de cobro, de manera que
+estas permitan distinguir claramente entre la cuantía de la multa, los recargos
+acumulados de manera cronológica y el balance pendiente de pago.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. — Se enmienda el Artículo 3.13-A de la Ley 22-2000, según enmendada,
+2 para que lea como sigue:
+3 “Artículo 3.13-A. — Licencia de conducir virtual.
+4 A toda persona que se autorice a conducir un vehículo de motor, y de así solicitarlo,
+5 el Secretario le facilitará el acceso a una aplicación móvil (app) que contendrá la
+6 licencia de conducir virtual del solicitante.
+7 ...
+
+4
+1 Así mismo, la aplicación móvil incluirá toda multa expedida contra la persona. La
+2 multa deberá contener el nombre completo del infractor, fecha de la infracción y de
+3 notificación, naturaleza y fundamento legal de la infracción, y [cuantía a pagar] la
+4 cuantía de la multa a pagar, la cuantía de los recargos acumulados y desglosados por fecha de
+5 imposición, si alguno, y el balance pendiente de pago. Además, la aplicación móvil permitirá al
+6 ciudadano acceder, libre de costo, a la información detallada e individualizada sobre las multas
+7 administrativas de tránsito y sus recargos, conforme a lo dispuesto en el inciso (q) del Artículo
+8 23.05 de esta Ley.
+9 Además de la información que antecede, el Secretario incluirá en la licencia de
+10 conducir virtual aquella otra información que a su juicio estime pertinente. También,
+11 a solicitud del poseedor de la licencia virtual, el Secretario incluirá si tiene pérdida de
+12 la capacidad auditiva y el grado de la misma.
+13 ...”
+14 Sección 2. — Se enmienda el inciso (q) del Artículo 23.05 de la Ley 22-2000, según
+15 enmendada, para que lea como sigue:
+16 “Artículo 23.05. — Procedimiento administrativo.
+17 (a) ...
+18 ...
+19 (q) Sin perjuicio de lo establecido en los incisos precedentes, toda persona podrá
+20 efectuar el pago de multas administrativas por conceptos de infracciones de tránsito y
+21 por faltas administrativas contempladas en los incisos previos de este Artículo, a
+22 través del servicio cibernético instituido por el Departamento de Transportación y
+
+5
+1 Obras Públicas para esta finalidad o en el portal cibernético para renovar la licencia en
+2 línea (pr.gov). El referido servicio cibernético contendrá acopio de toda infracción de
+3 tránsito o falta administrativa, de forma tal que los conductores puedan identificar sus
+4 deudas por tales infracciones y constatar la corrección y veracidad de las infracciones
+5 que les son imputadas. El acceso al servicio cibernético aquí creado estará
+6 condicionado a la entrada del número de licencia de conducir que corresponda al
+7 usuario que interese lograr acceso al mismo, así como a la entrada de un número
+8 asignado por el Departamento a cada conductor, el cual constituirá un segundo código
+9 de acceso al servicio, como garantía de la confidencialidad del mismo. El acceso al
+10 servicio cibernético estará sujeto a las normas de verificación y confidencialidad
+11 establecidas para ese portal.
+12 El Secretario garantizará que, mediante la aplicación móvil del Departamento para las
+13 licencias virtuales, CESCO Digital, su portal electrónico o cualquier otro sistema digital que
+14 los sustituya, toda persona pueda acceder a información actualizada, detallada e
+15 individualizada sobre cada multa administrativa de tránsito registrada contra su licencia de
+16 conducir o el permiso de su vehículo de motor.
+17 La información correspondiente a cada multa deberá incluir, como mínimo, lo siguiente:
+18 (1) El número de identificación del boleto o multa administrativa;
+19 (2) La fecha de expedición de la multa;
+20 (3) La naturaleza de la infracción imputada y su fundamento legal;
+21 (4) La fecha y el medio mediante el cual se notificó la multa, según conste en los registros
+22 del Departamento;
+
+6
+1 (5) La cuantía de la multa;
+2 (6) Un desglose individualizado y cronológico de los recargos impuestos, incluyendo la
+3 fecha y cuantía de cada recargo;
+4 (7) La cuantía total de los recargos acumulados, si alguno;
+5 (8) La fecha, cuantía y naturaleza de los pagos, descuentos, créditos o ajustes efectuados
+6 respecto a la multa y sus recargos, si alguno; y
+7 (9) El balance pendiente de pago.
+8 Cuando alguno de los datos requeridos no conste en los registros del Departamento, se
+9 deberá informar expresamente dicha circunstancia.
+10 La información aquí requerida estará disponible libre de costo y en un formato que permita
+11 al ciudadano descargarla, almacenarla e imprimirla, a los fines de facilitar la verificación de las
+12 cantidades adeudadas y el ejercicio de los remedios que le reconoce la Ley.
+13 Las disposiciones de este inciso serán aplicables a todas las multas administrativas de
+14 tránsito que figuren como pendientes de pago en los registros del Departamento, incluyendo
+15 aquellas relacionadas con el sistema AutoExpreso, en cuanto a la información que corresponda
+16 a su naturaleza y a los cargos autorizados por ley. Nada de lo aquí dispuesto se interpretará
+17 como una autorización para imponer recargos o cargos adicionales que no estén expresamente
+18 autorizados por ley.
+19 (r) ...
+20 ...”
+21 Sección 3. — Se enmienda el Artículo 25.03 de la Ley 22-2000, según enmendada,
+22 para que lea como sigue:
+
+7
+1 “Artículo 25.03. — Contenido de la notificación.
+2 Toda notificación de cobro, ya sea por correo postal; correo electrónico; a través de
+3 la aplicación móvil (app) del Departamento para las licencias virtuales, CESCO
+4 Digital, o cualquier otro sistema digital autorizado por el Secretario con propósitos de
+5 notificación ciudadana; o por edicto, debe contener como mínimo lo siguiente:
+6 a) Nombre completo del infractor
+7 b) Fecha de la infracción
+8 c) Naturaleza de la infracción y fundamento legal de la infracción
+9 d) [Cuantía a pagar] Número de identificación del boleto o multa administrativa
+10 e) La fecha y el medio mediante el cual se notificó la multa
+11 f) Cuantía de la multa a pagar
+12 g) Cuantía de los recargos acumulados y desglosados por fecha de imposición, si alguno
+13 h) Cuantía total de los pagos, descuentos, créditos o ajustes aplicados, si alguno
+14 i) Balance pendiente de pago
+15 Las cuantías requeridas en los apartados anteriores deberán presentarse de manera
+16 desglosada, clara y comprensible para el ciudadano.
+17 La notificación que contenga el nombre completo del infractor, la fecha de la infracción, la
+18 naturaleza y fundamento legal de la infracción y la cuantía de la multa será válida para fines
+19 del Artículo 25.02 sobre prescripción de multas. No obstante, no podrán cobrarse los recargos
+20 que, al momento del pago, no consten de forma desglosada en la notificación de cobro o en la
+21 información disponible al ciudadano conforme al inciso (q) del Artículo 23.05 de esta Ley.”
+22 Sección 4. — Implementación.
+
+8
+1 El Secretario del Departamento de Transportación y Obras Públicas, en
+2 coordinación con el Puerto Rico Innovation and Technology Service (PRITS), la
+3 Autoridad de Carreteras y Transportación, el Departamento de Hacienda y cualquier
+4 otra entidad pública o privada que intervenga en la administración, registro o cobro
+5 de multas administrativas de tránsito, adoptará las medidas administrativas,
+6 reglamentarias y tecnológicas necesarias para dar fiel cumplimiento a las
+7 disposiciones de esta Ley.
+8 El Secretario dispondrá de un término no mayor de noventa (90) días, contados a
+9 partir de la aprobación de esta Ley, para implementar las modificaciones necesarias a
+10 los sistemas de información y plataformas electrónicas del Departamento, así como a
+11 los mecanismos de notificación de cobro de multas administrativas.
+12 Sección 5. — Separabilidad.
+13 Si cualquier disposición de esta Ley o su aplicación a cualquier persona o
+14 circunstancia fuese declarada nula o inconstitucional por un tribunal con jurisdicción,
+15 dicho dictamen no afectará ni invalidará las restantes disposiciones de esta Ley ni su
+16 aplicación a otras personas o circunstancias.
+17 Sección 6. — Vigencia.
+18 Esta Ley entrará en vigor inmediatamente después de su aprobación.

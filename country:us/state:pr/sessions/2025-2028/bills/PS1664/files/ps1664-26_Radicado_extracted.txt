@@ -1,0 +1,332 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1664
+14 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para enmendar el Artículo 3.13-A y añadir un nuevo Artículo 23.05-A a la Ley 22-2000,
+según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”,
+a los fines de establecer un mecanismo electrónico para la presentación,
+tramitación y resolución de reclamaciones relacionadas con errores
+administrativos en el registro y cobro de multas administrativas de tránsito y
+cargos relacionados con el sistema AutoExpreso, mediante la aplicación CESCO
+Digital; establecer un término para la resolución de dichas reclamaciones;
+paralizar la acumulación de recargos e intereses durante la tramitación de las
+reclamaciones; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Los avances tecnológicos de las pasadas décadas han permitido transformar la
+prestación de servicios gubernamentales y facilitar la ejecución de trámites que
+anteriormente requerían la comparecencia presencial de los ciudadanos a las
+dependencias del gobierno. En Puerto Rico, la digitalización de los servicios del
+Departamento de Transportación y Obras Públicas (DTOP), particularmente mediante
+la aplicación CESCO Digital, ha permitido que los ciudadanos puedan consultar
+información relacionada con sus licencias de conducir y vehículos de motor, así como
+satisfacer el pago de multas administrativas de tránsito, sin necesidad de acudir
+presencialmente a una oficina gubernamental.
+
+2
+Sin embargo, la modernización de los servicios gubernamentales no debe
+limitarse a facilitar los procesos de cobro y el cumplimiento de las obligaciones
+económicas de los ciudadanos con el Estado. Los avances tecnológicos también deben
+servir para facilitar el ejercicio de sus derechos y el acceso a los remedios
+administrativos que les reconoce nuestro ordenamiento jurídico. En la medida en que
+el Estado ha desarrollado mecanismos electrónicos que permiten a los ciudadanos
+consultar y pagar sus multas administrativas de tránsito, resulta igualmente necesario
+desarrollar mecanismos que les permitan presentar reclamaciones y solicitar la
+corrección de errores administrativos a través de esas mismas plataformas.
+Los errores administrativos en el registro y cobro de multas de tránsito pueden
+manifestarse de diversas maneras, incluyendo la duplicidad de multas, la falta de
+acreditación de pagos efectuados, la atribución incorrecta de multas a una licencia de
+conducir o vehículo de motor, el cómputo incorrecto de recargos, la permanencia de
+multas prescritas en los registros gubernamentales y las discrepancias relacionadas
+con los planes de pago. Asimismo, los ciudadanos pueden enfrentar errores
+administrativos relacionados con los cargos, pagos y balances correspondientes al
+sistema AutoExpreso.
+La necesidad de acudir presencialmente a las oficinas del DTOP, de los Centros
+de Servicios al Conductor (CESCO) o de AutoExpreso para solicitar la corrección de
+estos errores puede representar una inversión considerable de tiempo y recursos
+económicos para los ciudadanos. Ello resulta particularmente oneroso cuando la
+reclamación tiene su origen en un error atribuible a la propia administración. Los
+ciudadanos no deben asumir cargas administrativas innecesarias para procurar la
+corrección de errores en los sistemas de información y cobro del gobierno.
+De igual manera, la efectividad de cualquier mecanismo de reclamación
+administrativa depende de que las entidades responsables atiendan y resuelvan
+oportunamente las solicitudes presentadas por los ciudadanos. La mera
+disponibilidad de un mecanismo para presentar reclamaciones no garantiza el
+ejercicio efectivo de sus derechos si no existe una obligación de resolverlas dentro de
+
+3
+un término razonable, ni consecuencias jurídicas ante el incumplimiento de dicha
+obligación.
+La propia Ley 22-2000, según enmendada, reconoce la importancia de
+establecer consecuencias ante la inacción gubernamental. El inciso (d) del Artículo
+23.08 dispone que, en el contexto de las solicitudes de revisión allí contempladas, el
+Departamento de Transportación y Obras Públicas, la Autoridad de Carreteras y
+Transportación o la entidad contratada para operar el sistema AutoExpreso contará
+con un término de sesenta (60) días para investigar, emitir y notificar su
+determinación. El incumplimiento con dicho término conlleva que la solicitud de
+revisión sea adjudicada a favor del ciudadano.
+Esta Asamblea Legislativa estima pertinente extender una garantía de
+naturaleza similar a las reclamaciones relacionadas con errores administrativos en el
+registro y cobro de multas administrativas de tránsito y cargos relacionados con el
+sistema AutoExpreso. De esta manera, se promueve una administración pública
+diligente y responsable, a la vez que se evita que los ciudadanos permanezcan
+indefinidamente sujetos a las consecuencias económicas de posibles errores
+administrativos.
+Asimismo, resulta contrario a los principios de razonabilidad y justicia
+administrativa que continúen acumulándose recargos, intereses u otras penalidades
+económicas sobre las cantidades objeto de una reclamación mientras el ciudadano
+aguarda por una determinación de la entidad gubernamental responsable. El
+ciudadano no debe resultar económicamente perjudicado por el tiempo que le tome al
+gobierno investigar y resolver una reclamación debidamente presentada.
+La presente Ley no tiene el propósito de modificar los procedimientos
+establecidos para impugnar la comisión o validez de las infracciones de tránsito. Su
+alcance se circunscribe a la presentación y resolución de reclamaciones relacionadas
+con errores administrativos, preservando los demás procedimientos y remedios
+reconocidos por nuestro ordenamiento jurídico.
+
+4
+Por todo lo anterior, esta Asamblea Legislativa estima necesario establecer un
+mecanismo electrónico, centralizado y libre de costo, mediante CESCO Digital, que
+permita a los ciudadanos presentar reclamaciones relacionadas con errores
+administrativos, aportar evidencia, dar seguimiento a sus solicitudes y recibir una
+determinación sin necesidad de acudir presencialmente a las oficinas de las entidades
+responsables. Asimismo, se establece un término para la resolución de dichas
+reclamaciones, se dispone una consecuencia jurídica ante el incumplimiento de dicho
+término y se paraliza la acumulación de recargos e intereses durante su tramitación.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. — Se enmienda el Artículo 3.13-A de la Ley 22-2000, según enmendada,
+2 para que lea como sigue:
+3 “Artículo 3.13-A. — Licencia de conducir virtual.
+4 A toda persona que se autorice a conducir un vehículo de motor, y de así
+5 solicitarlo, el Secretario le facilitará el acceso a una aplicación móvil (app) que
+6 contendrá la licencia de conducir virtual del solicitante.
+7 …
+8 Así mismo, la aplicación móvil incluirá toda multa expedida contra la persona. La
+9 multa deberá contener el nombre completo del infractor, fecha de la infracción,
+10 naturaleza y fundamento legal de la infracción, y cuantía a pagar. La aplicación móvil
+11 del Departamento permitirá a los ciudadanos presentar, tramitar y dar seguimiento a
+12 reclamaciones relacionadas con errores administrativos en el registro y cobro de multas
+13 administrativas de tránsito y cargos relacionados con el sistema AutoExpreso, así como recibir
+14 las determinaciones correspondientes, de conformidad con lo dispuesto en el Artículo 23.05-A
+15 de esta Ley. Dichos trámites estarán disponibles libre de costo.
+
+5
+1 ...”
+2 Sección 2. — Se añade un nuevo Artículo 23.05-A a la Ley 22-2000, según enmendada,
+3 para que lea como sigue:
+4 “Artículo 23.05-A. — Reclamaciones por errores administrativos mediante servicios
+5 electrónicos.
+6 A) Establecimiento del mecanismo.
+7 El Secretario establecerá y mantendrá, mediante la aplicación móvil del Departamento para
+8 las licencias virtuales, CESCO Digital, su portal electrónico o cualquier otro sistema digital
+9 sucesor, un mecanismo electrónico, centralizado y libre de costo para la presentación,
+10 tramitación y resolución de reclamaciones relacionadas con errores administrativos en el
+11 registro y cobro de multas administrativas de tránsito, recargos y cargos relacionados con el
+12 sistema AutoExpreso.
+13 El mecanismo deberá permitir la realización de la totalidad del trámite por medios
+14 electrónicos, sin que se requiera la comparecencia presencial del ciudadano a las oficinas del
+15 Departamento, de la Autoridad de Carreteras y Transportación, o de la entidad contratada para
+16 operar el sistema AutoExpreso.
+17 B) Alcance de las reclamaciones.
+18 Mediante el mecanismo establecido en este Artículo, toda persona podrá solicitar la revisión
+19 y corrección de errores administrativos, incluyendo, sin limitarse a, los siguientes:
+20 (1) La duplicidad de multas administrativas de tránsito o cargos relacionados con el sistema
+21 AutoExpreso;
+22 (2) La falta de acreditación o la acreditación incorrecta de pagos efectuados;
+
+6
+1 (3) La atribución incorrecta, por error administrativo, de multas o cargos a una persona,
+2 licencia de conducir, vehículo de motor o cuenta de AutoExpreso;
+3 (4) Los errores en la transcripción, incorporación o actualización de información en los
+4 registros de las entidades responsables;
+5 (5) La permanencia en los registros, o el cobro, de multas administrativas de tránsito
+6 prescritas, caducadas o no exigibles conforme a los incisos (h) e (i) del Artículo 23.05, los
+7 incisos (c), (d) y (e) del Artículo 3.02 y el Artículo 25.02 de esta Ley;
+8 (6) La imposición o el cómputo incorrecto de recargos, intereses u otras penalidades
+9 económicas;
+10 (7) Los errores administrativos relacionados con las fechas, los términos y los registros de
+11 notificación de multas administrativas de tránsito;
+12 (8) Los errores relacionados con la administración de planes de pago, incluyendo la
+13 acreditación de pagos, el cómputo de balances y la imposición de recargos;
+14 (9) Los errores relacionados con los cargos por concepto de peajes, pagos, recargas y balances
+15 correspondientes al sistema AutoExpreso; y
+16 (10) Cualquier otro error administrativo de naturaleza similar.
+17 El procedimiento establecido en este Artículo no podrá utilizarse para impugnar los méritos
+18 de la infracción de tránsito que se imputa, cuya revisión está sujeta a procedimientos
+19 establecidos en el inciso (l) del Artículo 23.05 y el inciso (d) del Artículo 23.08 de esta Ley.
+20 C) Presentación y tramitación de las reclamaciones.
+21 El mecanismo electrónico establecido en este Artículo deberá garantizar, como mínimo, lo
+22 siguiente:
+
+7
+1 (1) La presentación de reclamaciones libre de costo;
+2 (2) La exposición de los fundamentos en los cuales se basa la reclamación y la identificación
+3 de las multas, cargos o transacciones objeto de esta;
+4 (3) La presentación electrónica de documentos y cualquier otra evidencia pertinente a la
+5 reclamación;
+6 (4) La expedición automática de un acuse de recibo que contenga la fecha y hora de
+7 presentación de la reclamación y un número de identificación asignado a esta;
+8 (5) El acceso a información actualizada sobre el estado de la reclamación;
+9 (6) La presentación de información o documentación adicional durante la tramitación de la
+10 reclamación;
+11 (7) La notificación electrónica de la determinación correspondiente; y
+12 (8) La posibilidad de descargar, almacenar e imprimir la reclamación presentada, su acuse
+13 de recibo, las comunicaciones relacionadas con esta y la determinación emitida.
+14 La fecha de presentación electrónica de la reclamación constituirá la fecha oficial de su
+15 recibo, independientemente de la fecha en que esta sea referida a la entidad responsable de
+16 atenderla.
+17 D) Coordinación interagencial.
+18 El Secretario será responsable de garantizar el funcionamiento del mecanismo electrónico
+19 establecido en este Artículo y de canalizar oportunamente las reclamaciones recibidas a las
+20 entidades responsables de atenderlas.
+21 El Departamento, la Autoridad de Carreteras y Transportación, el Departamento de
+22 Hacienda y cualquier entidad pública o privada que intervenga en la administración, registro
+
+8
+1 o cobro de multas administrativas de tránsito o cargos relacionados con el sistema AutoExpreso
+2 vendrán obligados a colaborar en la investigación, tramitación y resolución de las
+3 reclamaciones, dentro del ámbito de sus respectivas competencias.
+4 En ningún caso se requerirá al ciudadano presentar nuevamente su reclamación ante otra
+5 entidad por razón de que la responsabilidad de atenderla corresponda a una entidad distinta de
+6 aquella que recibió inicialmente la reclamación.
+7 El referido de una reclamación a otra entidad no interrumpirá, suspenderá ni reiniciará el
+8 término establecido para su resolución.
+9 E) Término para la resolución de las reclamaciones.
+10 El Departamento o la Autoridad de Carreteras y Transportación, según corresponda,
+11 contará con un término de sesenta (60) días naturales, contados a partir de la fecha de
+12 presentación de la reclamación, para realizar la investigación correspondiente, emitir una
+13 determinación escrita y fundamentada y notificarla al ciudadano.
+14 La determinación deberá contener los fundamentos que la sustentan, identificar las
+15 correcciones efectuadas o las razones por las cuales estas no proceden e informar al ciudadano
+16 sobre los remedios disponibles, incluyendo la revisión judicial y los términos aplicables para
+17 ejercerlos.
+18 Cuando resulte necesario solicitar información o documentación adicional al ciudadano,
+19 dicha solicitud tendrá el efecto de extender por diez (10) días naturales adicionales el término
+20 reconocido en este inciso.
+
+9
+1 No se podrá requerir al ciudadano la presentación de información o documentación que obre
+2 en los registros de las entidades responsables de atender la reclamación o que estas puedan
+3 obtener mediante mecanismos de colaboración interagencial.
+4 F) Adjudicación favorable por incumplimiento del término.
+5 Si el Departamento o la Autoridad no emite y notifica su determinación dentro del término
+6 de sesenta (60) días naturales o de su extensión de diez (10) días naturales establecida en el
+7 inciso anterior, la reclamación se entenderá adjudicada a favor del ciudadano, sin necesidad de
+8 trámite, solicitud o determinación adicional.
+9 En tales circunstancias, el Secretario y las entidades responsables vendrán obligados a
+10 efectuar las correcciones correspondientes en sus registros y sistemas de información,
+11 incluyendo, según proceda, la eliminación de multas o cargos duplicados o incorrectamente
+12 atribuidos, la acreditación de pagos, la eliminación de recargos e intereses, la corrección de
+13 balances y la cancelación de los gravámenes o anotaciones que correspondan a las cantidades
+14 objeto de la reclamación adjudicada favorablemente.
+15 Las correcciones deberán efectuarse dentro del término dispuesto en el inciso (H) de este
+16 Artículo. El ciudadano recibirá una notificación electrónica que acredite la adjudicación
+17 favorable de su reclamación y las correcciones efectuadas en los registros correspondientes. La
+18 adjudicación favorable se circunscribirá al error administrativo identificado en la reclamación
+19 y al remedio solicitado que esté comprendido dentro del alcance de este Artículo.
+20 G) Paralización de recargos, intereses y penalidades económicas.
+21 Desde la fecha de presentación de una reclamación al amparo de este Artículo y hasta la
+22 fecha en que se notifique al ciudadano la determinación, quedará paralizada la imposición de
+
+10
+1 recargos, intereses y cualesquiera otras penalidades económicas por demora en el pago de las
+2 cantidades objeto de la reclamación.
+3 Durante dicho periodo quedarán igualmente suspendidos los términos correspondientes al
+4 pago y a la concesión de descuentos por pronto pago, cuando estos resulten aplicables a las
+5 cantidades objeto de la reclamación.
+6 En caso de que la reclamación sea adjudicada total o parcialmente en contra del ciudadano,
+7 los términos suspendidos continuarán decursando a partir de la fecha en que la determinación
+8 advenga final y firme, conservando el ciudadano el término que restaba al momento de presentar
+9 su reclamación.
+10 En ningún caso podrán imponerse retroactivamente recargos, intereses u otras penalidades
+11 económicas correspondientes al periodo durante el cual estuvo paralizada su acumulación.
+12 Cuando el ciudadano solicite oportunamente la revisión de una determinación administrativa
+13 adversa mediante los procedimientos aplicables, la paralización dispuesta en este inciso se
+14 mantendrá hasta que la determinación advenga final y firme.
+15 Las disposiciones de este inciso no se extenderán a multas, cargos o cantidades que no sean
+16 objeto de la reclamación. Tampoco se interpretarán como una autorización para imponer
+17 recargos, intereses o penalidades económicas que no estén expresamente autorizados por ley.
+18 H) Corrección de los registros administrativos.
+19 Cuando una reclamación sea adjudicada total o parcialmente a favor del ciudadano, la entidad
+20 responsable deberá efectuar las correcciones correspondientes en sus registros y sistemas de
+21 información dentro de un término no mayor de diez (10) días naturales, contados a partir de la
+22 adjudicación favorable.
+
+11
+1 El Secretario garantizará que las correcciones efectuadas se reflejen oportunamente en
+2 todos los registros gubernamentales y sistemas electrónicos pertinentes, incluyendo CESCO
+3 Digital y los sistemas de información correspondientes a AutoExpreso.
+4 Cuando de la adjudicación favorable resulte que el ciudadano efectuó un pago en exceso o
+5 indebido, la entidad responsable deberá iniciar el trámite correspondiente para su devolución o
+6 acreditación, de conformidad con las leyes y reglamentos aplicables, y notificar al ciudadano
+7 sobre dicho trámite.
+8 I) Preservación de otros procedimientos y remedios.
+9 Nada de lo dispuesto en este Artículo se interpretará como una modificación de los
+10 procedimientos establecidos en esta Ley para impugnar la comisión o validez de una infracción
+11 de tránsito, incluyendo los procedimientos establecidos en el inciso (l) del Artículo 23.05 y el
+12 inciso (d) del Artículo 23.08 de esta Ley.
+13 La presentación de una reclamación al amparo de este Artículo no constituirá, por sí sola,
+14 la presentación de un recurso de revisión de la infracción ni interrumpirá los términos
+15 establecidos para instar dicho recurso, salvo que se determine que hubo un error en la
+16 notificación, en cuyo caso el término del inciso (l) del Artículo 23.05 comenzará a partir de la
+17 notificación de dicha determinación. El mecanismo electrónico deberá advertir expresamente al
+18 ciudadano sobre esta circunstancia.
+19 Las determinaciones administrativas emitidas al amparo de este Artículo estarán sujetas a
+20 los procedimientos de revisión administrativa y judicial que resulten aplicables conforme a la
+21 Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento Administrativo
+
+12
+1 Uniforme del Gobierno de Puerto Rico”, y las demás disposiciones de nuestro ordenamiento
+2 jurídico.
+3 La entidad contratada para operar el sistema AutoExpreso, o cualquier otra entidad privada
+4 que intervenga en la administración, registro o cobro de multas o cargos, actuará como agente
+5 del Departamento o de la Autoridad, según corresponda, para fines de la investigación y
+6 tramitación de las reclamaciones presentadas al amparo de este Artículo. Toda determinación
+7 será emitida por el Secretario, el Director Ejecutivo de la Autoridad o el funcionario público en
+8 quien estos deleguen, y constituirá una determinación de la agencia para todos los fines de este
+9 Artículo y de la Ley 38-2017, según enmendada. La adjudicación favorable dispuesta en el
+10 inciso (F) obligará a dichas entidades. Nada de lo aquí dispuesto se interpretará como una
+11 extensión a la entidad privada de las inmunidades, limitaciones de responsabilidad o privilegios
+12 del Gobierno de Puerto Rico.
+13 El mecanismo electrónico establecido en este Artículo será adicional a los demás
+14 mecanismos disponibles para solicitar la corrección de errores administrativos y no podrá
+15 interpretarse como una limitación al acceso presencial, telefónico o por otros medios a los
+16 servicios gubernamentales.”
+17 Sección 3. — Implementación.
+18 El Secretario del Departamento de Transportación y Obras Públicas, en
+19 coordinación con el Puerto Rico Innovation and Technology Service (PRITS), la
+20 Autoridad de Carreteras y Transportación, el Departamento de Hacienda, y cualquier
+21 otra entidad pública o privada que intervenga en la administración, registro o cobro
+22 de multas administrativas de tránsito o cargos relacionados con el sistema
+
+13
+1 AutoExpreso, adoptará las medidas administrativas, reglamentarias y tecnológicas
+2 necesarias para dar fiel cumplimiento a las disposiciones de esta Ley.
+3 Las entidades concernidas establecerán los acuerdos de colaboración y
+4 mecanismos de interoperabilidad necesarios para garantizar la tramitación electrónica
+5 de las reclamaciones, el intercambio seguro de información, la protección de los datos
+6 personales de los ciudadanos y la actualización oportuna de los registros
+7 administrativos.
+8 El Secretario dispondrá de un término no mayor de ciento ochenta (180) días,
+9 contados a partir de la aprobación de esta Ley, para implementar el mecanismo
+10 electrónico de reclamaciones aquí dispuesto.
+11 Sección 4. — Separabilidad.
+12 Si cualquier disposición de esta Ley o su aplicación a cualquier persona o
+13 circunstancia fuese declarada nula o inconstitucional por un tribunal con jurisdicción,
+14 dicho dictamen no afectará ni invalidará las restantes disposiciones de esta Ley ni su
+15 aplicación a otras personas o circunstancias.
+16 Sección 5. — Vigencia.
+17 Esta Ley entrará en vigor inmediatamente después de su aprobación.
