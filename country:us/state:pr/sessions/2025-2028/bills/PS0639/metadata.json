@@ -282,19 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmelo  R\u00edos Santiago",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Rafael   Santos Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     },
     {
@@ -306,6 +298,14 @@
       "organization_id": null
     },
     {
+      "name": "Carmelo  R\u00edos Santiago",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
@@ -314,11 +314,11 @@
       "organization_id": null
     },
     {
-      "name": "Ada   \u00c1lvarez Conde",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

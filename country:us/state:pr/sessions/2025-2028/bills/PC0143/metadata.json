@@ -316,19 +316,19 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
-      "organization_id": null
-    },
-    {
       "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "\u00c1ngel  Morey Noble",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

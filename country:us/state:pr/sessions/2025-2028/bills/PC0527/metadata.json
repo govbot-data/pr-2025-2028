@@ -188,6 +188,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Edgar  Robles  Rivera",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "organization_id": null
+    },
+    {
       "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
@@ -217,14 +225,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Edgar  Robles  Rivera",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

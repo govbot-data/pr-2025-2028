@@ -72,6 +72,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Miembros   PNP",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Miembros   PNP\"}",
+      "organization_id": null
+    },
+    {
       "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
@@ -85,14 +93,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Miembros   PNP",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Miembros   PNP\"}",
       "organization_id": null
     }
   ],
