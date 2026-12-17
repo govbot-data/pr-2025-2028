@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
@@ -80,11 +80,11 @@
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],
