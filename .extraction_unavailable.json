@@ -1,47 +1,22 @@
 [
   {
-    "bill_id": "RC0872",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0872/metadata.json"
+    "bill_id": "RCC2905",
+    "reason": "no_text_layer",
+    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RCC2905/metadata.json"
   },
   {
-    "bill_id": "RC0844",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0844/metadata.json"
+    "bill_id": "RCC2904",
+    "reason": "no_text_layer",
+    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RCC2904/metadata.json"
   },
   {
-    "bill_id": "RC0847",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0847/metadata.json"
+    "bill_id": "RCC2901",
+    "reason": "no_text_layer",
+    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RCC2901/metadata.json"
   },
   {
-    "bill_id": "RC0323",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0323/metadata.json"
-  },
-  {
-    "bill_id": "RC0859",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0859/metadata.json"
-  },
-  {
-    "bill_id": "RC0838",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0838/metadata.json"
-  },
-  {
-    "bill_id": "RC0810",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0810/metadata.json"
-  },
-  {
-    "bill_id": "RC0097",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0097/metadata.json"
-  },
-  {
-    "bill_id": "RC0829",
-    "reason": "no_versions_found",
-    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0829/metadata.json"
+    "bill_id": "RCC2903",
+    "reason": "no_text_layer",
+    "metadata_file": "/home/runner/work/pr-2025-2028/pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RCC2903/metadata.json"
   }
 ]
