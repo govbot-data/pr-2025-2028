@@ -1,0 +1,164 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1666
+15 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para añadir un nuevo Artículo 22-A a la Ley 83-2025, conocida como “Ley de la Policía
+de Puerto Rico”, a fin de crear la Unidad Especializada de Maltrato contra los
+Animales en la Policía de Puerto Rico, con presencia en cada una de las áreas
+policiacas; disponer sus funciones; requerir el adiestramiento de su personal y de los
+cadetes de la Academia de la Policía; establecer la coordinación con el Departamento
+de Justicia, el Departamento de Salud, los municipios y las organizaciones de
+protección animal; requerir un registro estadístico y un informe anual; y para otros
+fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Puerto Rico enfrenta un problema serio y creciente de abandono y maltrato de
+animales. Estas conductas causan sufrimiento a los animales y afectan la salud pública,
+la seguridad y la convivencia en las comunidades. La literatura especializada y la
+experiencia de las agencias de ley y orden reconocen, además, su relación con otras
+formas de violencia. Ocurre, en particular, en la violencia doméstica, donde el agresor
+amenaza o lastima a los animales de la familia para intimidar a sus víctimas. Ocurre
+también en los ciclos de violencia en los que los menores repiten con los animales las
+conductas violentas que ven en los adultos. Esta Asamblea Legislativa ya reconoció ese
+vínculo con la Ley 57-2022, que incluyó el maltrato y la amenaza de maltrato a una
+
+2
+mascota entre las conductas de violencia doméstica de la Ley Núm. 54 de 15 de agosto de
+1989. Lo reconoció también con la Ley 79-2026, que dispuso lo mismo para la protección
+de los adultos mayores en la Carta de Derechos y la Política Pública del Gobierno a favor
+de los Adultos Mayores (Ley 121-2019).
+Las cifras de la propia Policía confirman la magnitud del problema. Las querellas
+e incidentes por presuntas violaciones a la Ley 154-2008 subieron de 254 en 2022 a 330 en
+2023, a 415 en 2024 y a 580 en 2025. Es un aumento de 128% en tres años. Sin embargo, de
+los 580 incidentes registrados en 2025, solo 60 llegaron a radicarse en el tribunal, es decir,
+aproximadamente uno de cada diez. La diferencia entre las querellas recibidas y los casos
+procesados muestra que el problema no está en cómo se tipifican los delitos, sino en la
+capacidad del Estado para investigarlos.
+La Ley 154-2008, según enmendada, conocida como "Ley para el Bienestar y la
+Protección de los Animales", tipifica los delitos de maltrato, abandono y negligencia
+contra los animales. Mediante la Ley 73-2026, esta Asamblea Legislativa ajustó esos
+delitos al sistema de penas del Código Penal de 2012. Ahora tienen penas fijas de
+reclusión que, en las modalidades más graves, llegan a quince años. No obstante, una ley
+penal solo es tan eficaz como la capacidad del Estado para investigar y procesar los
+delitos que tipifica. Investigar estos casos exige destrezas particulares: manejar y
+custodiar animales como evidencia, coordinar con veterinarios forenses y conocer a fondo
+la Ley 154-2008. Exige también la participación coordinada de varias entidades. Entre
+ellas están el Departamento de Justicia, los municipios y sus policías municipales, el
+Cuerpo de Vigilantes del Departamento de Recursos Naturales y Ambientales y las
+demás agencias con competencia sobre el control y el bienestar de los animales. Hoy esa
+coordinación depende de la voluntad de cada entidad, no de un mandato de ley.
+La Policía de Puerto Rico ha designado por vía administrativa coordinadores de
+la Ley 154-2008 en sus áreas policiacas. Según informó en 2023, había quince
+coordinadores en sus trece áreas. La Policía también certificó instructores e incorporó la
+materia al currículo de la Academia. Ese esfuerzo es valioso y merece reconocimiento. Sin
+embargo, descansa en una orden ejecutiva y en decisiones administrativas que pueden
+
+3
+cambiar con cada administración. Además, no cuenta con deberes, recursos ni
+mecanismos de rendición de cuentas establecidos por ley. Según se ha reportado, la
+Policía tampoco tiene el equipo ni una estructura formal para realizar investigaciones que
+se sostengan en los tribunales.
+Mediante la Ley 83-2025, conocida como "Ley de la Policía de Puerto Rico", esta
+Asamblea Legislativa separó la Policía del Departamento de Seguridad Pública y
+estableció su estructura administrativa. Esa misma Ley ordena establecer una unidad de
+violencia de género y adscribe a la Policía la Unidad de Códigos de Orden Público. Lo
+hace por disposición expresa, porque son materias que exigen continuidad y rendición
+de cuentas. La investigación de los delitos contra los animales amerita el mismo trato.
+Por ello, esta Ley establece la Unidad Especializada de Maltrato contra los
+Animales y los esfuerzos que la Policía ha realizado, y les da permanencia por disposición
+de ley. Además, establece como mandato legal la coordinación interagencial necesaria
+para que cada querella pueda convertirse en un caso sólido ante los tribunales.
+Consciente de las limitaciones fiscales del Gobierno, esta Ley dispone que la Unidad se
+integrará con personal existente de la Policía. Se implantará con los recursos disponibles,
+los fondos federales y los donativos que se obtengan para estos fines. Por último, requiere
+un registro estadístico uniforme y un informe anual, para que esta Asamblea Legislativa
+pueda evaluar los resultados y medir con datos confiables la incidencia de estos delitos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se añade un nuevo Artículo 22-A a la Ley 83-2025, para que lea como
+2 sigue:
+3 “Artículo 22-A – Unidad Especializada de Maltrato contra los Animales.
+4 (a) Política pública.- Es política pública del Gobierno de Puerto Rico investigar y procesar
+5 con diligencia los delitos contra los animales, reconocer su relación con otras formas de violencia
+6 y asegurar que la Policía de Puerto Rico cuente con personal especializado para atenderlos.
+
+4
+1 (b) Creación.- Se crea la Unidad Especializada de Maltrato contra los Animales, en adelante
+2 la “Unidad”, en la Policía de Puerto Rico. La Unidad estará ubicada en la estructura
+3 organizacional que determine el Superintendente y contará con una división en cada una de las
+4 Áreas Policiacas. La Unidad asumirá las funciones que, a la fecha de vigencia de este Artículo,
+5 atiendan por designación administrativa los coordinadores de casos bajo la Ley Núm. 154 de 4 de
+6 agosto de 2008, según enmendada.
+7 (c) Funciones.- La Unidad tendrá las siguientes funciones:
+8 (1) investigar las querellas y los delitos tipificados en la Ley 154-2008, según enmendada,
+9 y en cualquier otra ley especial que proteja a los animales;
+10 (2) asistir a los fiscales del Departamento de Justicia en la preparación y el procesamiento
+11 de estos casos;
+12 (3) diligenciar las órdenes judiciales relacionadas con animales, incluidas las órdenes de
+13 allanamiento, confiscación, protección o custodia provisional conforme a la Ley 154-
+14 2008, y cualquier otra ley especial;
+15 (4) coordinar con los municipios, el Departamento de Salud, el Cuerpo de Vigilantes de
+16 Recursos Naturales, los veterinarios y las organizaciones de protección animal el
+17 rescate, el transporte, el cuidado y la custodia de los animales que sean víctimas o
+18 evidencia de un delito;
+19 (5) colaborar con la unidad de violencia de género y las demás unidades de la Policía que
+20 investigan casos de violencia doméstica cuando haya indicios de maltrato de animales
+21 en el hogar;
+
+5
+1 (6) ofrecer orientación a la ciudadanía sobre la prevención del maltrato de animales y
+2 sobre cómo presentar querellas; y
+3 (7) cualquier otra función que le asigne el Superintendente para cumplir los propósitos
+4 de este Artículo.
+5 (d) Personal.- El Superintendente asignará a la Unidad funcionarios de la Policía que
+6 demuestren interés y aptitud para la investigación de delitos contra los animales, y designará, por
+7 lo menos, un (1) agente en cada Área Policiaca. El personal de la Unidad deberá completar el
+8 adiestramiento que dispone el inciso (e) de este Artículo antes de asumir sus funciones o dentro de
+9 los seis (6) meses siguientes a su asignación.
+10 (e) Adiestramiento.- La Superintendencia Auxiliar en Educación y Adiestramiento, en
+11 coordinación con el Departamento de Justicia, el Cuerpo de Vigilantes de Recursos Naturales y el
+12 Colegio de Médicos Veterinarios de Puerto Rico, desarrollará un currículo especializado sobre la
+13 investigación de delitos contra los animales, que incluirá, como mínimo, la Ley Núm. 154 de 4 de
+14 agosto de 2008, según enmendada, el manejo de la escena, la recopilación y custodia de evidencia,
+15 el manejo seguro de animales y la relación entre el maltrato de animales y la violencia doméstica.
+16 Todos los cadetes de la Academia de la Policía recibirán adiestramiento básico sobre estos temas
+17 como parte de su preparación.
+18 (f) Registro estadístico e informe anual.- La Unidad mantendrá un registro estadístico de las
+19 querellas recibidas, las investigaciones realizadas, los casos referidos al Departamento de Justicia
+20 y su resolución, desglosado por Área Policiaca. El Superintendente rendirá al Gobernador y a la
+21 Asamblea Legislativa, no más tarde del 31 de julio de cada año, un informe sobre las labores de la
+
+6
+1 Unidad durante el año fiscal anterior, la estadística actualizada de casos atendidos y la necesidad
+2 de asignación presupuestaria, que se publicará en la página electrónica de la Policía de Puerto Rico.
+3 (g) Acuerdos de colaboración. - El Superintendente podrá establecer acuerdos de colaboración
+4 con los municipios, el Departamento de Salud, el Departamento de Recursos Naturales y
+5 Ambientales, instituciones de educación superior, el Colegio de Médicos Veterinarios de Puerto
+6 Rico y organizaciones sin fines de lucro para cumplir los propósitos de este Artículo.
+7 (h) Recursos.- La Unidad se integrará con personal existente de la Policía y se implantará
+8 con los recursos asignados en su presupuesto. La Policía podrá solicitar y recibir fondos federales,
+9 donativos y aportaciones de otras fuentes para los fines de este Artículo.”
+10 Sección 2.- Reglamentación
+11 El Superintendente de la Policía de Puerto Rico adoptará la reglamentación y las
+12 órdenes administrativas necesarias para implantar el Artículo 22-A de la Ley 83-2025,
+13 según añadido por esta Ley, dentro de los ciento veinte (120) días siguientes a su vigencia.
+14 Sección 3.- Separabilidad
+15 Si alguna parte de esta Ley fuera anulada o declarada inconstitucional por un
+16 tribunal con jurisdicción, la resolución, dictamen o sentencia dictada al respecto no
+17 afectará, perjudicará ni invalidará el resto de la Ley. El efecto de dicha sentencia se
+18 limitará únicamente a la parte específica que haya sido anulada o declarada
+19 inconstitucional.
+20 Sección 4.- Vigencia
+21 Esta Ley entrará en vigor inmediatamente después de su aprobación.
