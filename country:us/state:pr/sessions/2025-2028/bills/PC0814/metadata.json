@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     },
     {
@@ -78,11 +78,11 @@
       "organization_id": null
     },
     {
-      "name": "Axel  Roque Gracia",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

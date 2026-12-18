@@ -294,19 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Gretchen M. Hau",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     },
     {
@@ -318,6 +310,22 @@
       "organization_id": null
     },
     {
+      "name": "Fernando   Sanabria  Col\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Edgar  Robles  Rivera",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
@@ -326,11 +334,11 @@
       "organization_id": null
     },
     {
-      "name": "Fernando   Sanabria  Col\u00f3n",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     },
     {
@@ -342,14 +350,6 @@
       "organization_id": null
     },
     {
-      "name": "Christian  Muriel S\u00e1nchez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
@@ -358,11 +358,11 @@
       "organization_id": null
     },
     {
-      "name": "Edgar  Robles  Rivera",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

@@ -320,6 +320,14 @@
       "organization_id": null
     },
     {
+      "name": "\u00c1ngel  Morey Noble",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
@@ -333,14 +341,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "\u00c1ngel  Morey Noble",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],
