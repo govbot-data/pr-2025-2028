@@ -166,19 +166,19 @@
   ],
   "sponsorships": [
     {
+      "name": "Carmelo  R\u00edos Santiago",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
+      "organization_id": null
+    },
+    {
       "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "\u00c1ngel   Toledo L\u00f3pez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
       "organization_id": null
     },
     {
@@ -190,14 +190,6 @@
       "organization_id": null
     },
     {
-      "name": "Jamie  Barlucea  Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Gregorio  Mat\u00edas  Rosario",
       "classification": "primary",
       "entity_type": "person",
@@ -206,19 +198,19 @@
       "organization_id": null
     },
     {
-      "name": "Wanda  Soto Tolentino",
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
-      "name": "Brenda   P\u00e9rez Soto",
+      "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
       "organization_id": null
     },
     {
@@ -230,19 +222,11 @@
       "organization_id": null
     },
     {
-      "name": "Carmelo  R\u00edos Santiago",
+      "name": "Wanda  Soto Tolentino",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Migdalia   Padilla Alvelo",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
       "organization_id": null
     },
     {
@@ -254,11 +238,27 @@
       "organization_id": null
     },
     {
-      "name": "Jeison  Rosa Ramos",
+      "name": "\u00c1ngel   Toledo L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brenda   P\u00e9rez Soto",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Migdalia   Padilla Alvelo",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
       "organization_id": null
     }
   ],

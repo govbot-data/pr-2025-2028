@@ -270,11 +270,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     },
     {
@@ -286,11 +286,11 @@
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

@@ -166,14 +166,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Gregorio  Mat\u00edas  Rosario",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
-      "organization_id": null
-    },
-    {
       "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
@@ -182,11 +174,19 @@
       "organization_id": null
     },
     {
-      "name": "Migdalia   Padilla Alvelo",
+      "name": "Gregorio  Mat\u00edas  Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
+      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
+      "organization_id": null
+    },
+    {
+      "name": "\u00c1ngel   Toledo L\u00f3pez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
       "organization_id": null
     },
     {
@@ -206,11 +206,11 @@
       "organization_id": null
     },
     {
-      "name": "\u00c1ngel   Toledo L\u00f3pez",
+      "name": "Migdalia   Padilla Alvelo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
+      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
       "organization_id": null
     }
   ],

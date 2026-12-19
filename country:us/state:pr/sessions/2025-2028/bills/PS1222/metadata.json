@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS1222",
-  "title": "Para enmendar los art\u00edculos 5.09 y 10.01 de la Ley 255-2002, seg\u00fan enmendada, conocida\ncomo \u201cLey de Sociedades Cooperativas de Ahorro y Cr\u00e9dito de 2002\u201d, con el\nprop\u00f3sito de eliminar el uso de lenguaje sexista y promover la igualdad de g\u00e9nero;\ny para otros fines relacionados.",
+  "title": "Para enmendar las Art\u00edculos 5.09 y10.01 de la Ley 255-2002, seg\u00fan enmendada, conocida coma \"Ley de Sociedades Cooperativas de Ahorro y Cr\u00e9dito de 2002\", con el prop\u00f3sito de eliminar el uso de lenguaje sexista y promover la igualdad de genera; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -246,6 +246,16 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:15Z"
       }
+    },
+    {
+      "description": "Ley 251-2026",
+      "date": "2026-12-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:38:34Z"
+      }
     }
   ],
   "sponsorships": [
@@ -347,6 +357,17 @@
       ],
       "date": "2026-11-09",
       "classification": ""
+    },
+    {
+      "note": "Ley 251-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161110/Ley 251-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -365,7 +386,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:15Z",
+    "logs_latest_update": "2026-12-19T10:38:34Z",
     "text_extraction_latest_update": "2026-12-12T20:49:32.045788Z",
     "text_extraction_from_logs_update": "2026-12-07T16:35:15Z"
   }

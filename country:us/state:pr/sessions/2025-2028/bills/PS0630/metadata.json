@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS0630",
-  "title": "Para enmendar el Art\u00edculo 2.004 de la Ley 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d a los fines de extender el t\u00e9rmino de los nombramientos interinos de Directores de Unidades Administrativas hasta un m\u00e1ximo de ciento ochenta (180) d\u00edas.; y para otros fines relacionados.",
+  "title": "Para enmendar el Art\u00edculo 2.004 de la Ley 107-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Municipal de Puerto Rico\", a los fines de extender el termino de los nombramientos interinos de Directores de  Unidades Administrativas hasta un m\u00e1ximo de ciento ochenta (180) d\u00edas; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -276,6 +276,16 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:14Z"
       }
+    },
+    {
+      "description": "Ley 253-2026",
+      "date": "2026-12-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:38:32Z"
+      }
     }
   ],
   "sponsorships": [
@@ -377,6 +387,17 @@
       ],
       "date": "2026-11-09",
       "classification": ""
+    },
+    {
+      "note": "Ley 253-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/155882/Ley 253-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -395,7 +416,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:14Z",
+    "logs_latest_update": "2026-12-19T10:38:32Z",
     "text_extraction_latest_update": "2026-12-12T21:38:20.814744Z",
     "text_extraction_from_logs_update": "2026-12-07T16:35:14Z"
   }

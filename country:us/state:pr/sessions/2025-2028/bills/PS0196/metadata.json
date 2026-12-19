@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS0196",
-  "title": "Para a\u00f1adir un nuevo Articulo 11.05 en la Ley 85-2018, seg\u00fan enmendada, conocida como\n\"Ley de Reforma Educativa de Puerto Rico\", a los fines de disponer para la creaci\u00f3n\nde un denominado \"Programa de Alianzas Universitarias\", el cual tendr\u00e1 el\nprop\u00f3sito de autorizar al Secretario del Departamento de Educaci\u00f3n a suscribir\ncualesquiera convenios o acuerdos de colaboraci\u00f3n que sean necesarios con la\nUniversidad de Puerto Rico, para que esta \u00faltima, a trav\u00e9s de sus estudiantes y\nprofesores de las distintas facultades de Educaci\u00f3n de los recintos del sistema, le\nbrinde labores de mentoria, tutorias y apoyo a estudiantes y al personal docente y no\ndocente, en tareas relacionadas a la atenci\u00f3n y ofrecimiento de servicios\nsuplementarios a la poblaci\u00f3n estudiantil, en las distintas escuelas del sistema\np\u00fablico de ense\u00f1anza, en aras de asegurar la obtenci\u00f3n de ayuda remediativa a los\nalumnos que presenten rezago acad\u00e9mico, siempre que dichos costos comparen\nrazonablemente con los precios corrientes en el mercado y que, en efecto, puedan ser\nprovistos por la referida instituci\u00f3n universitaria; derogar Ia Ley 47-2019, conocida\ncomo \"Ley de Apoyo a Estudiantes de Escuelas P\u00fablicas del Gobierno de Puerto\nRico\"; y para otros fines relacionados.",
+  "title": "Para a\u00f1adir un nuevo Art\u00edculo 11.05 a la Ley 85-2018, seg\u00fan enmendada, conocida coma \"Ley de Reforma Educativa de Puerto Rico\", a los fines de disponer para la creaci\u00f3n de un denominado \"Programa de Alianzas Universitarias\", el cual tendr\u00e1 el prop\u00f3sito de autorizar al Secretario del Departamento de Educaci\u00f3n a suscribir los convenios o acuerdos de colaboraci\u00f3n que sean necesarios con la Universidad de Puerto Rico, para que esta, a trav\u00e9s de sus estudiantes y profesores de las distintas facultades de Educaci\u00f3n de los recintos del sistema, brinde labores de mentor\u00eda, tutor\u00edas y apoyo a estudiantes y al personal docente y no docente, en tareas relacionadas a la atenci\u00f3n y ofrecimiento de servicios suplementarios a la poblaci\u00f3n estudiantil, en las distintas escuelas del sistema p\u00fablico de ense\u00f1anza, en aras de asegurar la obtenci\u00f3n de ayuda remediativa a los alumnos que presenten rezago acad\u00e9mico, siempre que dichos costos comparen razonablemente con los precios corrientes en el mercado y que, en efecto, puedan ser provistos por la referida instituci\u00f3n universitaria; derogar la Ley 47-2019, conocida como \"Ley de Apoyo a Estudiantes de Escuelas P\u00fablicas del Gobierno de Puerto Rico\"; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -290,33 +290,19 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:17Z"
       }
+    },
+    {
+      "description": "Ley 252-2026",
+      "date": "2026-12-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:38:33Z"
+      }
     }
   ],
   "sponsorships": [
-    {
-      "name": "Gregorio  Mat\u00edas  Rosario",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Brenda   P\u00e9rez Soto",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jeison  Rosa Ramos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
-      "organization_id": null
-    },
     {
       "name": "Luis  D. Col\u00f3n  La Santa",
       "classification": "primary",
@@ -334,14 +320,6 @@
       "organization_id": null
     },
     {
-      "name": "\u00c1ngel   Toledo L\u00f3pez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
@@ -350,11 +328,43 @@
       "organization_id": null
     },
     {
+      "name": "\u00c1ngel   Toledo L\u00f3pez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gregorio  Mat\u00edas  Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brenda   P\u00e9rez Soto",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeison  Rosa Ramos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
       "organization_id": null
     }
   ],
@@ -469,6 +479,17 @@
       ],
       "date": "2026-11-16",
       "classification": ""
+    },
+    {
+      "note": "Ley 252-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152834/Ley 252-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -487,7 +508,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:17Z",
+    "logs_latest_update": "2026-12-19T10:38:33Z",
     "text_extraction_latest_update": "2026-12-12T21:16:30.339215Z",
     "text_extraction_from_logs_update": "2026-12-07T16:35:17Z"
   }
