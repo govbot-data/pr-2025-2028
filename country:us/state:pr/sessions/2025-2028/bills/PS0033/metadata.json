@@ -260,14 +260,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Migdalia   Padilla Alvelo",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
-      "organization_id": null
-    },
-    {
       "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
@@ -284,11 +276,11 @@
       "organization_id": null
     },
     {
-      "name": "Gregorio  Mat\u00edas  Rosario",
+      "name": "Migdalia   Padilla Alvelo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
+      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
       "organization_id": null
     },
     {
@@ -305,6 +297,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gregorio  Mat\u00edas  Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
       "organization_id": null
     }
   ],
