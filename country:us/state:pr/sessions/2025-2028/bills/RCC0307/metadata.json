@@ -294,6 +294,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
@@ -307,14 +315,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],
