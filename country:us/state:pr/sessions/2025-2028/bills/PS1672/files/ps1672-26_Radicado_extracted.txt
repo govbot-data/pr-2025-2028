@@ -1,0 +1,227 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 5ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1672
+17 de diciembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a
+LEY
+Para crear la «Ley de Tarifa Mínima para Servicios Institucionales de Salud en
+Instalaciones Públicas de Puerto Rico»; exigir a los aseguradores y a las
+organizaciones de servicios de salud que paguen a las instituciones públicas
+participantes, por servicios cubiertos bajo planes comerciales, al menos la menor
+tarifa pactada con instituciones privadas de la misma red por servicios equivalentes;
+establecer el método de cálculo y pago; prohibir el cobro del ajuste al paciente; y
+facultar al Comisionado de Seguros para reglamentar y fiscalizar su cumplimiento,
+adjudicar querellas y ordenar el pago de diferencias.
+EXPOSICIÓN DE MOTIVOS
+Una persona asegurada que llega al Centro Médico de Puerto Rico con lesiones graves
+puede necesitar, en cuestión de minutos, estudios de radiología, pruebas de laboratorio
+y productos del Banco de Sangre. Para que esos servicios estén disponibles a cualquier
+hora, la institución tiene que mantener personal de turno, equipos en funcionamiento y
+suministros que deben reponerse aun cuando varíe el número de pacientes atendidos. La
+disponibilidad continua de estos recursos beneficia también a los aseguradores
+comerciales cuyos suscriptores reciben atención en instalaciones públicas.
+El Artículo 4 de la Ley Núm. 66 de 22 de junio de 1978, según enmendada, conocida
+como «Ley de la Administración de Servicios Médicos de Puerto Rico», encomienda a la
+Administración de Servicios Médicos de Puerto Rico (ASEM) la organización, operación
+y administración de servicios centralizados. El inciso (f) del Artículo 8 la faculta para
+
+2
+cobrar a las compañías de seguros comerciales por los servicios prestados. A su vez, el
+inciso (f) del Artículo 9A le impone el deber de implantar un plan de cobro y rendir
+informes anuales a ambos cuerpos legislativos sobre los recaudos obtenidos.
+La gestión de cobro tiene un límite concreto. Si una institución pública factura
+oportunamente y el asegurador satisface la totalidad de una tarifa contractual inferior a
+la que reconoce por el mismo servicio en todas las instalaciones privadas comparables de
+su red, la cuenta queda saldada. La diferencia no figura como deuda vencida. Por tanto,
+intensificar el cobro de las cuentas pendientes, por sí solo, no permite recuperar esa
+diferencia.
+Esa distinción también es pertinente al aplicar el Capítulo 30 de la Ley Núm. 77 de 19
+de junio de 1957, según enmendada, conocida como «Código de Seguros de Puerto Rico».
+Sus Artículos 30.030 y 30.070 regulan, respectivamente, el término para pagar las
+reclamaciones y los intereses por demora. Para determinar si el asegurador pagó a tiempo
+es necesario conocer primero cuánto debía pagar. Esta Ley establece esa base de cálculo
+para los servicios institucionales cubiertos que las entidades públicas prestan dentro de
+la red comercial del asegurador.
+La Asamblea Legislativa adopta como referencia la menor tarifa que el propio
+asegurador haya pactado con una instalación privada de la misma red por prestaciones
+equivalentes. Esta referencia permite que cada asegurador conserve sus acuerdos con los
+proveedores privados y que la institución pública negocie condiciones superiores al
+mínimo. Si la tarifa pública ya excede ese mínimo, el asegurador deberá respetarla. La
+regla protege por igual a ASEM y a las demás instituciones públicas estatales y
+municipales que tengan derecho a facturar el servicio.
+La equivalencia requiere examinar qué recibe el paciente y qué partidas remunera
+cada contrato. En un estudio de radiología, por ejemplo, el uso del equipo y la labor del
+personal técnico pueden facturarse por separado de la interpretación médica. Incluir el
+honorario del radiólogo en una sola de las tarifas elevaría artificialmente el resultado de
+la comparación. En una hospitalización, comparar un cargo diario con un precio global
+
+3
+sin considerar la duración de la estancia y los suministros incluidos produciría una
+distorsión similar.
+La institución pública conoce el importe que recibió, pero ordinariamente carece de
+acceso a los contratos que su asegurador negoció con otras instalaciones. Condicionar el
+ajuste a que la institución identifique una tarifa privada superior le exigiría producir
+información que está en poder de quien debe efectuar el pago. Por ello, el asegurador
+deberá calcular el mínimo al procesar cada reclamación, informar el resultado y conservar
+los documentos que permitan al Comisionado de Seguros reproducir el cálculo.
+En servicios altamente especializados puede ocurrir que ninguna instalación privada
+de la red ofrezca una prestación equivalente. En ese caso se conservará la tarifa pública
+contratada, sujeto a cualquier mínimo superior exigido por ley. El asegurador tendrá que
+documentar la razón concreta que impide la comparación. La simple diferencia entre los
+métodos de facturación no bastará para excluir un contrato.
+Finalmente, el ajuste corresponde a la relación económica entre el asegurador y la
+institución que prestó el servicio. Si el coaseguro del paciente se calcula como un
+porcentaje de la tarifa reconocida, elevar esa tarifa podría aumentar su desembolso aun
+cuando haya recibido exactamente la misma atención. Para evitar ese resultado, esta Ley
+asigna al asegurador la totalidad de la diferencia y prohíbe trasladarla al paciente.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como «Ley de Tarifa Mínima para Servicios Institucionales de Salud
+3 en Instalaciones Públicas de Puerto Rico».
+4 Artículo 2.- Ámbito de aplicación.
+
+4
+1 Esta Ley obliga a todo asegurador de salud u organización de servicios de salud
+2 que asuma el riesgo de un plan médico comercial individual o grupal emitido o renovado
+3 en Puerto Rico. En adelante, el término «asegurador» comprende a ambos.
+4 El asegurador responderá por el cumplimiento de esta Ley aunque delegue la
+5 contratación de proveedores o el trámite de las reclamaciones.
+6 La tarifa mínima beneficiará a las entidades del Gobierno de Puerto Rico, las
+7 corporaciones públicas, los municipios y sus dependencias, incluida la Administración
+8 de Servicios Médicos de Puerto Rico, cuando cumplan los siguientes requisitos:
+9 (a) Operar una instalación de salud autorizada en Puerto Rico.
+10 (b) Participar en la red del plan que cubre el servicio prestado.
+11 (c) Tener derecho a facturar el servicio institucional en cuestión.
+12 La tarifa mínima aplicará al uso de la instalación, su personal, equipo y
+13 suministros para prestar servicios cubiertos en Puerto Rico. Se excluyen los honorarios
+14 profesionales facturados por separado.
+15 Esta Ley no aplicará a los planes autofinanciados, al Plan de Salud del Gobierno
+16 de Puerto Rico, a Medicare ni a Medicare Advantage. Tampoco aplicará a las prestaciones
+17 a cargo de los sistemas públicos de compensación por accidentes del trabajo o de
+18 automóviles.
+19 Artículo 3.- Tarifa mínima obligatoria.
+20 Al procesar cada reclamación, el asegurador comparará la tarifa contratada con la
+21 institución pública y la menor tarifa que haya pactado con una institución privada de la
+
+5
+1 misma red por un servicio equivalente. Reconocerá de oficio la mayor de las dos
+2 cantidades.
+3 Para determinar la menor tarifa privada comparable, el asegurador seguirá este
+4 procedimiento:
+5 (a) Examinará todos sus contratos comerciales con instalaciones privadas
+6 autorizadas en Puerto Rico que participen en la red que cubre el servicio. Incluirá los
+7 contratos suscritos en su representación por intermediarios.
+8 (b) Usará las tarifas vigentes en la fecha del servicio. En una hospitalización,
+9 usará las vigentes en la fecha de admisión.
+10 (c) Comparará el mismo procedimiento o grupo diagnóstico en condiciones
+11 equivalentes de severidad, nivel de cuidado y modalidad ambulatoria u hospitalaria.
+12 (d) Aplicará a cada contrato la duración real de la estancia y los ajustes
+13 obligatorios por los servicios y suministros utilizados. Si un contrato establece un pago
+14 diario y otro un pago global, calculará ambos importes para el mismo episodio y contará
+15 cada componente una sola vez.
+16 (e) Comparará los importes antes de aplicar deducibles, copagos, coaseguros o
+17 la coordinación de beneficios. Excluirá los incentivos que no puedan atribuirse al servicio.
+18 El nombre del producto, la identidad del patrono, el copago, la clasificación
+19 general del hospital o el método de pago no bastarán, por sí solos, para excluir un
+20 contrato.
+21 El asegurador solo podrá descartar un contrato si la instalación privada no ofrece
+22 el servicio equivalente o si resulta imposible determinar el precio de las mismas
+
+6
+1 prestaciones. Identificará por escrito la prestación ausente o el componente cuyo precio
+2 no pueda separarse.
+3 Si ningún contrato permite la comparación, regirá la tarifa pactada con la
+4 institución pública. En todos los casos prevalecerá cualquier mínimo superior exigido por
+5 ley.
+6 Artículo 4.- Pago y documentación del ajuste.
+7 El asegurador pagará la diferencia junto con la reclamación original. No podrá
+8 exigir una factura adicional ni extender el plazo de pago para realizar la comparación.
+9 La explicación de pago indicará la tarifa pública contratada, la menor tarifa
+10 privada comparable y la diferencia reconocida. Si no existe una tarifa comparable,
+11 especificará el motivo conforme al Artículo 3.
+12 El asegurador asumirá la totalidad del ajuste. Ni el asegurador ni la institución
+13 podrán cobrarlo al paciente o aumentar por ese concepto su deducible, copago o
+14 coaseguro.
+15 Regirán los términos, intereses y exclusiones del Capítulo 30 de la Ley Núm. 77 de 19 de
+16 junio de 1957, según enmendada, conocida como «Código de Seguros de Puerto Rico».
+17 Para las reclamaciones excluidas de ese capítulo, el ajuste vencerá en la fecha en que el
+18 contrato exija pagar el servicio.
+19 El asegurador conservará por seis (6) años desde la adjudicación de cada
+20 reclamación los contratos, las tarifas, los cálculos y la justificación de las exclusiones.
+21 Podrá utilizar una tabla común para reclamaciones idénticas si esta permite reproducir
+22 cada cálculo.
+
+7
+1 Artículo 5.- Fiscalización y remedios.
+2 El Comisionado de Seguros tendrá jurisdicción original para adjudicar las
+3 controversias bajo esta Ley. Podrá intervenir de oficio o por querella de la institución
+4 pública.
+5 (a) La institución podrá presentar la querella directamente ante el
+6 Comisionado dentro de un (1) año desde el vencimiento del pago. Bastará identificar al
+7 asegurador, la reclamación y la discrepancia. No se exigirá revisión interna previa ni
+8 copia de contratos privados.
+9 (b) El asegurador acreditará el cálculo y las exclusiones dentro de veinte (20)
+10 días calendario desde la notificación del requerimiento del Comisionado. Este podrá
+11 solicitar los contratos directamente a los intermediarios y rechazará toda exclusión que el
+12 asegurador no justifique.
+13 (c) El Comisionado notificará los señalamientos y dará a las partes
+14 oportunidad de ser oídas y de controvertir el cálculo. Mantendrá bajo reserva la
+15 información comercial protegida por ley.
+16 (d) Si determina que el pago fue insuficiente, ordenará al asegurador pagar la
+17 diferencia y los intereses aplicables dentro de quince (15) días calendario desde la
+18 notificación de la orden, salvo que se suspenda su ejecución. Este plazo no alterará el
+19 vencimiento original. Se acreditará todo pago previo por el mismo concepto.
+20 El Comisionado podrá imponer por infracciones a esta Ley las sanciones
+21 administrativas autorizadas por el inciso (a) del Artículo 30.080 del Código de Seguros
+22 de Puerto Rico.
+
+8
+1 Será nula toda renuncia contractual a esta protección. El asegurador no podrá
+2 terminar el contrato de participación ni denegar su renovación en represalia por reclamar
+3 el cumplimiento de esta Ley. La institución podrá presentar querella dentro de un (1) año
+4 desde la notificación de la decisión.
+5 Artículo 6.- Reglamentación.
+6 El Comisionado de Seguros adoptará, dentro de ciento veinte (120) días desde la
+7 aprobación de esta Ley, el reglamento que uniformará la comparación de pagos diarios y
+8 globales, la justificación de exclusiones y el desglose del ajuste en la explicación de pago.
+9 La reglamentación y la adjudicación de querellas se regirán por la Ley 38-2017, según
+10 enmendada, conocida como «Ley de Procedimiento Administrativo Uniforme del
+11 Gobierno de Puerto Rico».
+12 Artículo 7.- Implantación.
+13 Dentro de ciento ochenta (180) días desde la aprobación de esta Ley, cada
+14 asegurador deberá:
+15 (a) Identificar, por red y servicio, los contratos y las tarifas que utilizará para
+16 efectuar las comparaciones requeridas por el Artículo 3.
+17 (b) Adaptar y probar sus sistemas de pago para calcular el ajuste
+18 automáticamente, reflejarlo en la explicación de pago y evitar que se traslade al paciente.
+19 (c) Notificar por escrito a las instituciones públicas participantes la fecha de
+20 aplicación de la tarifa mínima a su contrato y el procedimiento para presentar querellas
+21 ante el Comisionado.
+
+9
+1 El asegurador actualizará la información de la red y las tarifas cada vez que entre
+2 en vigor un cambio que afecte el cálculo. La ausencia de reglamentación no aplazará estas
+3 obligaciones ni el pago del ajuste.
+4 Artículo 8.- Separabilidad.
+5 Si un tribunal competente declara inválida alguna disposición de esta Ley o su
+6 aplicación a una persona o circunstancia, dicha determinación no afectará la validez de
+7 las demás disposiciones ni su aplicación a otras personas o circunstancias.
+8 Artículo 9.- Vigencia.
+9 Los Artículos 6, 7, 8 y 9 regirán inmediatamente después de la aprobación de esta
+10 Ley.
+11 Los Artículos 1 al 5 regirán a los ciento ochenta (180) días de la aprobación de esta
+12 Ley. Se aplicarán a los contratos de participación que se suscriban o renueven a partir de
+13 esa fecha, incluidas las renovaciones automáticas. El ajuste corresponderá a los servicios
+14 prestados desde el inicio del contrato o de su renovación.

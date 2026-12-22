@@ -1,0 +1,437 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 5ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1670
+17 de diciembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a
+LEY
+Para crear la «Ley de Pago Oportuno a la Administración de Servicios Médicos de Puerto
+Rico», a fin de exigir a la Administración de Compensaciones por Accidentes de
+Automóviles y a la Corporación del Fondo del Seguro del Estado el pago oportuno
+de los servicios médico-hospitalarios prestados por dicha Administración cuya
+responsabilidad de pago les corresponda; establecer términos de facturación,
+objeción, pago y recobro; disponer la conciliación de cuentas pendientes; enmendar
+el apartado (3) del inciso (G) del Artículo 4 de la Ley 111-2020, conocida como «Ley
+de Protección Social por Accidentes de Vehículos de Motor», y el inciso (1) del
+Artículo 2 de la Ley Núm. 80 de 3 de junio de 1980, según enmendada; y para otros
+fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Administración de Servicios Médicos de Puerto Rico (ASEM) sostiene servicios
+médico-hospitalarios de alta complejidad y servicios centralizados indispensables para el
+funcionamiento del Centro Médico. La atención de pacientes lesionados por accidentes
+de tránsito o del trabajo exige que la institución mantenga disponible personal
+especializado, medicamentos, materiales, equipos e infraestructura, aun cuando el pago
+por esos servicios no se reciba al momento de prestarlos. Cuando la responsabilidad de
+sufragar esos servicios recae sobre la Administración de Compensaciones por Accidentes
+de Automóviles (ACAA) o la Corporación del Fondo del Seguro del Estado (CFSE), la
+recuperación oportuna de las cantidades adeudadas es fundamental para sostener esa
+capacidad operacional.
+
+2
+Se han planteado preocupaciones sobre retrasos y cuentas pendientes de pago por
+servicios prestados en ASEM a pacientes referidos o cubiertos por la ACAA y la CFSE.
+La situación requiere un procedimiento que permita distinguir una factura pendiente de
+evaluación, una cuenta legítimamente objetada y una deuda reconocida y vencida.
+Mientras no se concilien las cuentas institucionales, no puede presumirse que toda
+cuantía reclamada es exigible. Sin embargo, tampoco resulta aceptable que una partida
+acreditada y pagadera permanezca sin desembolso por la falta de resolución de otras
+partidas o por trámites internos de las entidades.
+La Ley Núm. 66 de 22 de junio de 1978, según enmendada, conocida como «Ley de
+la Administración de Servicios Médicos de Puerto Rico», reconoce la personalidad
+jurídica separada de ASEM en su Artículo 3 y le confiere facultades para contratar y
+cobrar por servicios en su Artículo 8. Además, el inciso (f) del Artículo 9A ordena
+implantar un plan de recobro de cuentas por cobrar. Esta medida refuerza esa política
+legislativa al establecer obligaciones concretas para dos entidades responsables del pago
+de servicios prestados por ASEM y procedimientos verificables de facturación y recobro.
+Por su parte, la Ley 111-2020, conocida como «Ley de Protección Social por
+Accidentes de Vehículos de Motor», regula los servicios médico-hospitalarios que
+corresponden a la ACAA. El apartado (3) del inciso (G) de su Artículo 4 establece, entre
+otras cosas, las reglas para compensar servicios de proveedores no participantes y los
+términos de ciento veinte (120) días calendario para presentar facturas y de cuarenta y
+cinco (45) días calendario para reclamar contra devoluciones o pagos. A su vez, el
+apartado (5) del inciso (B) del mismo Artículo exige el agotamiento de remedios
+administrativos cuando el accidente pueda constituir un accidente del trabajo. La
+interacción de ambas disposiciones puede dificultar que ASEM facture oportunamente si
+todavía no se ha determinado cuál entidad debe responder. Se establece, por tanto, una
+regla excepcional y delimitada de facturación institucional, sin modificar los requisitos
+de elegibilidad del lesionado.
+La Ley Núm. 45 de 18 de abril de 1935, según enmendada, conocida como «Ley del
+Sistema de Compensaciones por Accidentes del Trabajo», reconoce en el inciso (a) de su
+
+3
+Artículo 3 el derecho del empleado cubierto a asistencia médica y hospitalaria. Cuando
+la CFSE autoriza o refiere a un paciente a ASEM para recibir servicios cuya
+responsabilidad de pago legalmente le corresponde, dichos servicios deben ser objeto de
+una facturación auditable y un pago dentro de términos ciertos. La medida también
+atiende los servicios de emergencia legalmente cubiertos, sin convertir un referido o la
+mera prestación de un servicio en una determinación automática de compensabilidad.
+La Ley Núm. 80 de 3 de junio de 1980, según enmendada, dispone un mecanismo
+especializado para resolver disputas de pagos y deudas entre entidades
+gubernamentales. Las excepciones contenidas en el inciso (1) de su Artículo 2 pueden
+generar controversias sobre el foro competente. Se incorpora una regla específica para las
+cuentas aquí reguladas, preservando los procedimientos de adjudicación de beneficios y
+los acuerdos contractuales válidos anteriores. Se exige, además, que ASEM agote las
+gestiones de recobro y acuda al foro correspondiente cuando persista un incumplimiento.
+El beneficio fiscal de la medida consiste en mejorar la recuperación de ingresos
+propios de ASEM por servicios ya prestados y reducir la acumulación de cuentas
+vencidas, no en crear otra cubierta de salud, elevar tarifas ni autorizar pagos por servicios
+no cubiertos. Aunque los desembolsos representan una salida de recursos de la entidad
+obligada, corresponden a obligaciones legalmente exigibles, no a una nueva obligación
+sustantiva de cubierta. La medida exige que se identifiquen los balances, se programen
+los desembolsos conforme a los presupuestos autorizados y se informe cualquier
+limitación fiscal concreta. De esta forma, se fortalece la administración responsable de los
+recursos públicos, la continuidad de los servicios y la rendición de cuentas sin imponer
+una asignación presupuestaria nueva.
+Esta Asamblea Legislativa considera indispensable que la ACAA y la CFSE evalúen
+y paguen oportunamente las cantidades que legalmente correspondan a ASEM, que las
+discrepancias se resuelvan mediante determinaciones fundamentadas y que la
+implantación de estas obligaciones no dependa de la aprobación de un reglamento o de
+la celebración de un acuerdo entre entidades.
+
+4
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como «Ley de Pago Oportuno a la Administración de
+3 Servicios Médicos de Puerto Rico».
+4 Artículo 2.- Alcance y obligación de pago.
+5 La Administración de Compensaciones por Accidentes de Automóviles (ACAA)
+6 y la Corporación del Fondo del Seguro del Estado (CFSE) pagarán directamente a la
+7 Administración de Servicios Médicos de Puerto Rico (ASEM) las cantidades legalmente
+8 exigibles por los servicios médico-hospitalarios que esta última preste y cuya
+9 responsabilidad de pago corresponda a la entidad respectiva.
+10 (a) La ACAA pagará los servicios cubiertos conforme a la Ley 111-2020 y sus
+11 reglamentos, según la tarifa contractual aplicable o, en ausencia de contrato, el manual
+12 de tarifas o el procedimiento de excepción que corresponda conforme al apartado (3) del
+13 inciso (G) de su Artículo 4.
+14 (b) La CFSE pagará los servicios referidos o autorizados cuya responsabilidad le
+15 corresponda conforme a la Ley Núm. 45 de 18 de abril de 1935, según enmendada, sus
+16 reglamentos y los contratos válidos aplicables. Pagará, asimismo, los servicios de
+17 emergencia que legalmente le corresponda sufragar aun cuando no haya sido posible
+18 obtener autorización previa. La cuantía se establecerá por la tarifa contractual o la tarifa
+19 legal o reglamentaria aplicable. En ausencia de tarifa aplicable, la CFSE y ASEM deberán
+20 acordar por escrito el precio antes del referido para servicios que no sean de emergencia;
+21 los servicios de emergencia legalmente cubiertos se adjudicarán conforme al
+
+5
+1 ordenamiento aplicable. Una controversia de cuantía se resolverá conforme al Artículo 8
+2 de esta Ley.
+3 Esta Ley no crea beneficios, altera los criterios de elegibilidad o compensabilidad,
+4 modifica las cubiertas o tarifas vigentes ni autoriza el doble cobro. Se limita a los servicios
+5 por los cuales ASEM tenga derecho a facturar y cobrar; no comprende las facturas de
+6 terceros que no sean exigibles por ASEM. Un referido, por sí solo, no constituirá
+7 reconocimiento de deuda.
+8 Artículo 3.- Autorizaciones y radicación de facturas.
+9 Al emitir un referido o autorización para servicios en ASEM, la ACAA o la CFSE,
+10 según corresponda, le informará por escrito el identificador del caso, los servicios
+11 autorizados, la vigencia de la autorización y la tarifa o fundamento de pago aplicable. La
+12 ausencia de autorización previa no impedirá la evaluación y pago de servicios de
+13 emergencia que legalmente deban sufragarse.
+14 ASEM radicará sus facturas dentro del término legal, reglamentario o contractual
+15 aplicable, mediante el canal oficial de la entidad obligada. En ausencia de un término
+16 aplicable a las facturas dirigidas a la CFSE, se radicarán dentro de ciento veinte (120) días
+17 calendario desde la prestación del servicio. Si la determinación de compensabilidad
+18 estuviera pendiente, ASEM notificará a la CFSE la existencia de la cuenta dentro de dicho
+19 término, identificando al paciente, el caso si se conoce y la fecha del servicio. En estos
+20 casos, el término supletorio de radicación vencerá a los ciento veinte (120) días calendario
+21 desde que ASEM reciba constancia escrita de la determinación que corresponda o al
+22 vencimiento del término ordinario, lo que ocurra después. Cada factura identificará el
+23 caso, las fechas y servicios prestados, las unidades, las tarifas, los importes y las
+
+6
+1 autorizaciones exigibles, con los documentos necesarios para acreditar las partidas
+2 reclamadas.
+3 La entidad receptora acusará recibo a más tardar el siguiente día laborable,
+4 indicando la fecha y el número de control de la radicación. Mantendrá un canal alterno
+5 seguro cuando el canal ordinario no esté disponible. El comprobante verificable de
+6 entrega al canal autorizado acreditará la fecha de radicación aun si la entidad omite emitir
+7 el acuse. No se exigirá nuevamente un documento accesible que obre en el expediente de
+8 la propia entidad. La delegación de funciones a un tercero no relevará a la entidad de sus
+9 obligaciones bajo esta Ley.
+10 Artículo 4.- Evaluación, objeciones y pago.
+11 La ACAA y la CFSE evaluarán las facturas y notificarán a ASEM, dentro de quince
+12 (15) días calendario desde su radicación, cualquier objeción. La notificación identificará
+13 cada partida objetada, el importe reconocido y el objetado, la razón concreta y su
+14 fundamento legal, reglamentario, tarifario o contractual, el documento necesario para
+15 subsanar la deficiencia, si alguno, y el término y medio para solicitar revisión.
+16 La entidad pagará las cantidades acreditadas, cubiertas y exigibles que no estén
+17 válidamente objetadas, incluida la porción reconocida de una partida objetada, dentro de
+18 treinta (30) días calendario desde la radicación original de la factura, o dentro del término
+19 menor que disponga la ley o un contrato válido. No podrá condicionar el pago al cierre
+20 de otras partidas, facturas o expedientes, ni suspenderlo por auditoría ordinaria, falta de
+21 personal, autorizaciones internas o conciliaciones pendientes.
+22 Si existe una determinación individual de elegibilidad, cubierta o
+23 compensabilidad pendiente ante el foro competente y de ella depende el pago, la entidad
+
+7
+1 identificará dicha circunstancia dentro del término de objeción, con el número de caso, la
+2 determinación pendiente, su fundamento y el estado del trámite. Informará a ASEM su
+3 estado cada treinta (30) días calendario hasta su resolución. Una vez notificada la
+4 determinación que haga exigible la partida, pagará dentro del término original de treinta
+5 (30) días o dentro de quince (15) días calendario desde la notificación, lo que venza
+6 después, sin perjuicio de un término menor aplicable. Esta disposición solo afectará las
+7 partidas dependientes de dicha determinación.
+8 Una anotación genérica de revisión no constituirá objeción válida. La falta de
+9 objeción oportuna impedirá devolver la factura por defectos formales razonablemente
+10 detectables al recibirla; no creará cubierta, reconocimiento automático de deuda ni
+11 obligación de pago indebido. La entidad podrá objetar posteriormente una partida por
+12 fraude, duplicidad, falta de cubierta o error material que no pudo detectar
+13 razonablemente dentro del término, mediante notificación específica y evidencia de su
+14 fundamento. Pagará las restantes cuantías exigibles sin demora.
+15 El pago se acreditará mediante el abono efectivo de los fondos a ASEM o el cobro
+16 efectivo del cheque entregado. La entidad identificará las facturas, partidas e importes
+17 que satisface cada desembolso. No retendrá pagos por deudas distintas a la factura,
+18 excepto mediante una compensación legal o contractual válida, notificada y
+19 documentada por partida dentro del término de pago.
+20 Artículo 5.- Correcciones y reclamaciones.
+21 Para las facturas dirigidas a la ACAA, se conservarán los términos del apartado
+22 (3) del inciso (G) del Artículo 4 de la Ley 111-2020: ciento veinte (120) días calendario para
+23 radicar desde la prestación del servicio, sujeto a la excepción añadida por esta Ley; y
+
+8
+1 cuarenta y cinco (45) días calendario para reclamar una devolución de factura o un pago,
+2 contados desde la notificación de la ACAA o la fecha del matasellos, la que sea posterior.
+3 Para las facturas dirigidas a la CFSE, ASEM corregirá o impugnará la
+4 determinación dentro del término establecido por ley, reglamento o contrato válido. En
+5 ausencia de un término específico, contará con treinta (30) días calendario desde la
+6 notificación de la determinación.
+7 La ACAA y la CFSE resolverán por escrito las correcciones o reclamaciones dentro
+8 de veinte (20) días calendario desde su recibo y, dentro de ese mismo término, pagarán
+9 toda cantidad adicional reconocida, salvo que aplique un término menor. Si subsiste una
+10 objeción, emitirán una determinación fundamentada conforme al Artículo 4.
+11 Solo podrán solicitar documentos adicionales que resulten indispensables por
+12 hechos nuevos o por una deficiencia específica no subsanada; la solicitud no reiniciará
+13 los términos relativos a las partidas que puedan resolverse con la información disponible.
+14 La ausencia de respuesta dentro del término obligará a ASEM a iniciar el recobro
+15 conforme al Artículo 8.
+16 La conciliación informal no sustituirá las reclamaciones requeridas por ley o
+17 contrato ni suspenderá los términos para presentarlas.
+18 Artículo 6.- Accidentes de tránsito que puedan constituir accidentes del trabajo.
+19 Cuando un accidente de tránsito pueda constituir un accidente del trabajo, ASEM
+20 notificará a la ACAA la existencia de una cuenta institucional pendiente dentro del
+21 término ordinario de facturación, conforme a la enmienda dispuesta en el Artículo 13 de
+22 esta Ley, y conservará evidencia de entrega del aviso.
+
+9
+1 La CFSE informará a ASEM, dentro de cinco (5) días laborables desde que advenga
+2 final y firme la determinación administrativa que resuelva el carácter ocupacional o la
+3 compensabilidad del accidente, el resultado y la fecha de dicha determinación. Si esta
+4 proviene de otro foro competente, el término comenzará desde que la CFSE reciba
+5 constancia oficial de que la determinación advino final y firme. ASEM podrá acreditar el
+6 agotamiento de remedios mediante la correspondiente determinación o constancia
+7 oficial.
+8 El aviso a la ACAA no constituirá la reclamación del lesionado ni obligará a
+9 aceptar una reclamación antes del agotamiento dispuesto en el apartado (5) del inciso (B)
+10 del Artículo 4 de la Ley 111-2020. ASEM facturará a la entidad que resulte responsable,
+11 identificará los pagos recibidos por el mismo servicio y acreditará o reintegrará los pagos
+12 duplicados comprobados dentro de treinta (30) días calendario desde que se documente
+13 la duplicidad.
+14 Artículo 7.- Protección del paciente y confidencialidad.
+15 La atención de emergencia no se condicionará a la determinación del pagador ni a
+16 la resolución de una controversia de facturación. ASEM no trasladará al paciente
+17 cantidades legalmente a cargo de la ACAA o de la CFSE ni diferencias tarifarias de
+18 servicios que aquellas deban sufragar. Mientras se determina la entidad responsable de
+19 una partida en disputa entre la ACAA y la CFSE, ASEM suspenderá el cobro de esa
+20 partida al paciente; ello no creará una cubierta para servicios no cubiertos ni alterará las
+21 obligaciones del paciente autorizadas por ley.
+
+10
+1 Las entidades compartirán únicamente la información necesaria para tramitar y
+2 resolver las cuentas, mediante canales seguros y conforme a las normas de privacidad
+3 aplicables. Los informes públicos no contendrán datos identificables de pacientes.
+4 Artículo 8.- Conciliación y recobro.
+5 ASEM conciliará mensualmente sus cuentas con cada entidad pagadora. Ambas
+6 partes conservarán un registro por factura que identifique las cantidades reclamadas,
+7 reconocidas, objetadas, pagadas y vencidas, así como las fechas y comprobantes
+8 correspondientes.
+9 Cuando venza un término de evaluación, pago o resolución de una reclamación
+10 bajo esta Ley sin que la entidad haya cumplido, ASEM remitirá un requerimiento escrito
+11 dentro de cinco (5) días laborables. La entidad deberá pagar las cantidades exigibles o
+12 emitir la determinación fundamentada pendiente dentro de diez (10) días calendario
+13 desde el recibo. Un reconocimiento de deuda sin desembolso no constituirá
+14 cumplimiento de la obligación de pago.
+15 De persistir el incumplimiento o la controversia sobre la factura, ASEM iniciará,
+16 dentro de treinta (30) días calendario desde que venza el requerimiento o concluya el
+17 trámite previo obligatorio, lo que ocurra después, el procedimiento ante la Comisión para
+18 Resolver Controversias sobre Pagos y Deudas entre Agencias Gubernamentales,
+19 conforme a la Ley Núm. 80 de 3 de junio de 1980, según enmendada por esta Ley. ASEM
+20 observará cualquier término menor de reclamación aplicable y agotará los trámites
+21 previos de impugnación que legalmente procedan. Si un contrato válido anterior a esta
+22 Ley exige un foro distinto para la cuenta reclamada, ASEM utilizará dicho foro.
+
+11
+1 La Comisión resolverá la petición dentro de ciento ochenta (180) días calendario
+2 desde su radicación, sin perjuicio de un término menor establecido en la Ley Núm. 80 de
+3 3 de junio de 1980, según enmendada. Por justa causa, mediante resolución
+4 fundamentada notificada a las partes antes del vencimiento, podrá prorrogar dicho
+5 término por treinta (30) días calendario adicionales. El término se suspenderá por el
+6 periodo que expresamente solicite ASEM y conceda la Comisión mediante orden escrita.
+7 Si la petición no se registra y se le asigna número de caso dentro de treinta (30)
+8 días calendario desde que se entregue fehacientemente al Departamento de Justicia,
+9 dirigida al Secretario de Justicia como presidente de la Comisión, o si vence el término
+10 para resolver sin que se notifique una resolución final, ASEM podrá presentar la
+11 reclamación de pago ante el Tribunal de Primera Instancia. Notificará su elección del foro
+12 judicial a la Comisión y a la entidad promovida; con la presentación de la demanda cesará
+13 la jurisdicción de la Comisión sobre esa reclamación. La Comisión y el Tribunal se
+14 limitarán a controversias de facturación y pago, sin sustituir las determinaciones de
+15 elegibilidad, compensabilidad o beneficios que correspondan a otros foros.
+16 Artículo 9.- Cuentas anteriores y transición.
+17 Dentro de treinta (30) días calendario desde la aprobación de esta Ley, ASEM
+18 remitirá por separado a la ACAA y a la CFSE un inventario de las cuentas pendientes
+19 atribuibles a cada una, con identificación, fecha de servicio y radicación, cuantía
+20 reclamada, pagos recibidos, saldo y evidencia disponible. Cada entidad, dentro de treinta
+21 (30) días calendario desde el recibo, identificará por partida las sumas reconocidas,
+22 pagadas o específicamente objetadas y su fundamento. La conciliación inicial se
+23 completará dentro de noventa (90) días calendario desde la aprobación de esta Ley.
+
+12
+1 Los balances reconocidos, vencidos y legalmente exigibles se pagarán dentro de
+2 treinta (30) días calendario desde el reconocimiento, o desde el recibo del inventario si ya
+3 estaban reconocidos. No se exigirá que se resuelvan las restantes cuentas para pagar una
+4 partida reconocida. Las facturas radicadas antes de que comiencen a aplicar los Artículos
+5 3 al 7 que no estén incluidas en el inventario inicial se evaluarán dentro de treinta (30)
+6 días calendario desde su recibo o desde la aprobación de esta Ley, lo que ocurra después.
+7 Las sumas reconocidas se pagarán dentro de treinta (30) días calendario desde el
+8 reconocimiento; si ya habían sido reconocidas, desde la aprobación de esta Ley o el recibo
+9 de la factura, lo que ocurra después. Estos términos de transición no prorrogarán un
+10 término de evaluación o pago que ya resultara exigible por ley, reglamento o contrato.
+11 La falta de respuesta no constituirá reconocimiento de deuda. Esta Ley no revivirá
+12 términos vencidos, validará obligaciones ilegales ni menoscabará sentencias, órdenes o
+13 acuerdos válidos anteriores. El incumplimiento de los plazos de este Artículo se tramitará
+14 conforme al Artículo 8, sin perjuicio de las defensas sustantivas que procedan.
+15 Artículo 10.- Reglamentación e implantación.
+16 El Director Ejecutivo de ASEM, el Director Ejecutivo de la ACAA y el
+17 Administrador de la CFSE designarán, dentro de diez (10) días calendario desde la
+18 aprobación de esta Ley, los funcionarios responsables de la facturación, evaluación, pago
+19 y conciliación, según corresponda. Dentro de sesenta (60) días calendario desde su
+20 aprobación, cada entidad habilitará y publicará los canales de radicación y corrección, los
+21 requisitos documentales por tipo de servicio y los datos de contacto de los funcionarios
+22 responsables; utilizará los sistemas existentes cuando permitan acreditar la radicación y
+
+13
+1 el pago. El Departamento de Justicia publicará, dentro del mismo término, el canal para
+2 presentar peticiones ante la Comisión.
+3 La ACAA y la CFSE adoptarán, dentro de noventa (90) días calendario desde la
+4 aprobación de esta Ley, las enmiendas reglamentarias necesarias, conforme a la Ley 38-
+5 2017, según enmendada, conocida como «Ley de Procedimiento Administrativo
+6 Uniforme del Gobierno de Puerto Rico». ASEM adoptará las normas internas necesarias.
+7 Ningún reglamento, protocolo, convenio o requisito administrativo podrá añadir
+8 exclusiones de cubierta, reducir los términos de reclamación establecidos por ley o
+9 extender los términos de pago aquí dispuestos.
+10 Las disposiciones de esta Ley serán de aplicación directa conforme a su vigencia.
+11 La ausencia de un reglamento, protocolo o convenio interagencial no será causa para
+12 incumplirlas. Los términos expresados en días calendario comenzarán el día siguiente al
+13 hecho que los activa; si su vencimiento coincide con un día no laborable de la entidad que
+14 deba recibir la gestión, vencerán el próximo día laborable, excepto cuando una
+15 disposición legal especial establezca otra regla. Los términos de desembolso no se
+16 prorrogarán por trámites internos.
+17 Artículo 11.- Administración fiscal.
+18 Las entidades cumplirán esta Ley utilizando sus recursos y presupuestos
+19 aprobados y programarán los desembolsos correspondientes a obligaciones legalmente
+20 exigibles. Esta Ley no autoriza desembolsos de fondos legalmente restringidos ni asigna
+21 fondos adicionales. Si una limitación legal de fondos impide satisfacer una cuenta
+22 reconocida y vencida, la entidad notificará a ASEM, dentro del término de pago, la
+
+14
+1 cuantía no satisfecha, la restricción específica, el balance disponible y las gestiones
+2 presupuestarias que efectuará, con su calendario.
+3 Informará dicha situación y sus gestiones a la Oficina de Gerencia y Presupuesto
+4 y a la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico dentro de diez
+5 (10) días laborables desde la notificación a ASEM; actualizará a ASEM el estado del pago
+6 cada treinta (30) días calendario hasta saldar la cuenta. La limitación no extinguirá la
+7 deuda ni impedirá las gestiones de recobro.
+8 Artículo 12.- Informes de cumplimiento.
+9 Dentro de ciento veinte (120) días calendario desde la aprobación de esta Ley,
+10 ASEM remitirá a las Secretarías de ambos Cuerpos Legislativos un informe sobre la
+11 conciliación inicial. A partir del primer año fiscal que concluya después de la aprobación
+12 de esta Ley, rendirá un informe anual no más tarde del 30 de septiembre siguiente al
+13 cierre de cada año fiscal.
+14 Los informes identificarán, separadamente para la ACAA y la CFSE, el número e
+15 importe de las facturas, las cantidades reconocidas, cobradas, objetadas y vencidas; la
+16 antigüedad de los balances pendientes; el tiempo promedio de pago; las causas de
+17 incumplimiento y las gestiones de recobro y corrección, incluidas las limitaciones fiscales
+18 notificadas.
+19 La ACAA y la CFSE suministrarán la información necesaria a ASEM dentro de
+20 quince (15) días calendario desde su requerimiento. ASEM identificará cualquier falta de
+21 respuesta.
+22 Artículo 13.- Enmienda a la Ley 111-2020.
+
+15
+1 Se añade un último párrafo al apartado (3) del inciso (G) del Artículo 4 de la Ley
+2 111-2020, conocida como «Ley de Protección Social por Accidentes de Vehículos de
+3 Motor», inmediatamente después del párrafo que termina «las excepciones en el trámite
+4 de pagos», para que lea como sigue:
+5 «Artículo 4. — Beneficios.
+6 A. …
+7 …
+8 G. Beneficios médico-hospitalarios y quiroprácticos.
+9 1. …
+10 2. …
+11 3. …
+12 Cuando los servicios médico-hospitalarios sean prestados por la Administración de
+13 Servicios Médicos de Puerto Rico (ASEM) y el accidente esté sujeto al agotamiento
+14 de remedios administrativos dispuesto en el apartado (5) del inciso (B) de este
+15 Artículo, el término para radicar la factura institucional vencerá a los ciento veinte
+16 (120) días calendario de que ASEM reciba constancia escrita del agotamiento de
+17 dichos remedios y de la determinación que corresponda, siempre que ASEM haya
+18 notificado a la Administración, dentro del término ordinario de ciento veinte (120)
+19 días calendario desde la prestación del servicio, la existencia de la cuenta pendiente,
+20 identificando al lesionado, el caso si se conoce y la fecha del servicio. Si el término
+21 ordinario venciera en fecha posterior, prevalecerá este último. El aviso no constituye
+22 una reclamación del lesionado ni altera los requisitos de cubierta, los términos para
+
+16
+1 reclamar contra la devolución de facturas o los pagos, o la obligación de evitar pagos
+2 duplicados.»
+3 Artículo 14.- Enmienda a la Ley Núm. 80 de 3 de junio de 1980.
+4 Se añade un párrafo al inciso (1) del Artículo 2 de la Ley Núm. 80 de 3 de junio de
+5 1980, según enmendada, inmediatamente después del párrafo que termina «la Comisión
+6 tendrá jurisdicción primaria exclusiva» y antes del párrafo que comienza «A fin de
+7 realizar dichas investigaciones», para que lea como sigue:
+8 «Artículo 2. — Funciones y Poderes de la Comisión.
+9 …
+10 (1) …
+11 No obstante lo dispuesto en el párrafo anterior, la Comisión tendrá jurisdicción
+12 primaria exclusiva sobre las controversias de facturación y pago entre la
+13 Administración de Servicios Médicos de Puerto Rico y la Administración de
+14 Compensaciones por Accidentes de Automóviles o la Corporación del Fondo del
+15 Seguro del Estado, conforme a la Ley de Pago Oportuno a la Administración de
+16 Servicios Médicos de Puerto Rico, aun cuando cualquiera de ellas tenga facultad
+17 para reglamentar sus procesos de cobro. Se respetarán los acuerdos contractuales
+18 válidos sobre el foro de adjudicación otorgados antes de la aprobación de dicha Ley
+19 y la excepción de jurisdicción judicial prevista en su Artículo 8. En estos
+20 procedimientos, la Comisión determinará las cantidades legalmente exigibles y
+21 ordenará su pago; no adjudicará la elegibilidad, compensabilidad o beneficios
+22 individuales que deban determinarse en otro foro. Cualquiera de las partes podrá
+
+17
+1 solicitar reconsideración y revisión judicial conforme al procedimiento y términos
+2 aplicables a las corporaciones públicas en los Artículos 4 y 6 de esta Ley.
+3 …
+4 (2) …
+5 (3) …»
+6 Artículo 15.- Separabilidad.
+7 Si cualquier artículo, inciso, párrafo, cláusula o parte de esta Ley fuere declarado
+8 inconstitucional o nulo por un tribunal competente, la sentencia a tal efecto no afectará
+9 las restantes disposiciones, las cuales continuarán en pleno vigor.
+10 Artículo 16.- Vigencia.
+11 Esta Ley comenzará a regir inmediatamente después de su aprobación, excepto los
+12 Artículos 3 al 7, que aplicarán a las facturas radicadas a partir de los ciento veinte (120)
+13 días calendario siguientes a su aprobación. Las facturas radicadas con anterioridad se
+14 regirán por el Artículo 9.
+15 La enmienda dispuesta en el Artículo 13 tendrá efecto inmediato respecto de las
+16 facturas cuyo término ordinario de radicación no haya expirado a la fecha de aprobación
+17 de esta Ley; no revivirá términos vencidos.
+18 Se preservarán los términos menores aplicables por ley y las obligaciones
+19 contractuales válidas anteriores cuya modificación constituya un menoscabo prohibido
+20 por el ordenamiento jurídico.

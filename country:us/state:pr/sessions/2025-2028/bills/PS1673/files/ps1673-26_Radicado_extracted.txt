@@ -1,0 +1,316 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 5ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1673
+17 de diciembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a
+LEY
+Para crear la «Ley de Garantías para el Registro Digital de Asistencia mediante
+Dispositivos Electrónicos Personales»; establecer condiciones para el uso voluntario
+de teléfonos, tabletas y otros dispositivos personales en sistemas patronales de
+registro de asistencia; garantizar un método alterno sin costo para el trabajador;
+delimitar la recopilación de datos de localización y los permisos de acceso de las
+aplicaciones; disponer sobre información, protección de datos, fallas tecnológicas,
+prohibición de represalias, fiscalización y reglamentación; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+La obligación de registrar correctamente las horas trabajadas forma parte de la
+administración ordinaria de las relaciones laborales. La Ley Núm. 379 de 15 de mayo de
+1948, según enmendada, y el Reglamento 9017 del Departamento del Trabajo y Recursos
+Humanos establecen deberes relacionados con los registros de jornada y la
+documentación patronal. Esas obligaciones no dependen de una tecnología particular: un
+patrono puede organizar sus operaciones utilizando mecanismos razonables de control
+de asistencia, siempre que produzcan registros confiables y observen las normas
+laborales aplicables. La generalización de las aplicaciones móviles ha facilitado los
+registros de entrada y salida en establecimientos y puestos de trabajo que no cuentan con
+un terminal fijo, pero también ha creado un asunto distinto del cómputo de horas: la
+utilización del equipo electrónico que pertenece al propio empleado.
+
+2
+En determinados sistemas, la aplicación requiere instalar un programa en el teléfono
+personal, habilitar acceso a la ubicación, permitir actualizaciones o mantener permisos
+activos para que se registre el comienzo y la terminación de la jornada. No todos los
+sistemas solicitan los mismos permisos ni almacenan la misma información. Una
+aplicación diseñada para constatar el lugar de una entrada puede funcionar mediante
+una verificación puntual; otras tecnologías permiten recopilar trayectorias, establecer
+localización continua o acceder a funciones del dispositivo que nada tienen que ver con
+la asistencia. Esa diversidad tecnológica exige distinguir la validación legítima de un
+turno de trabajo de la captación innecesaria de información relativa a la vida privada de
+la persona empleada.
+La Oficina del Procurador del Trabajo del Departamento del Trabajo y Recursos
+Humanos examinó directamente esta controversia en su Consulta 15843, de 17 de abril
+de 2026. La solicitud surgió de orientaciones relacionadas con empleados de seguridad a
+quienes se les requería utilizar sus teléfonos personales para registrar asistencia con
+geolocalización. La Oficina indicó que no existía entonces un estatuto laboral específico
+para esa modalidad de registro, aunque advirtió que la falta de legislación particular no
+autoriza accesos ilimitados ni elimina la protección constitucional de la intimidad.
+También señaló la importancia de ofrecer un medio alterno de registro, de que la negativa
+a utilizar el teléfono personal no constituya por sí sola una falta disciplinaria y de
+documentar el manejo de los datos recopilados. La consulta constituye orientación
+administrativa y no una ley de alcance general; precisamente por ello, puede servir como
+fundamento para una delimitación estatutaria clara.
+El Tribunal Supremo de Puerto Rico, en Vega Rodríguez v. Telefónica de Puerto Rico,
+156 DPR 584 (2002), examinó la videovigilancia de un área de trabajo y reconoció que la
+protección de la propiedad, del personal y de la continuidad de las operaciones puede
+justificar mecanismos de vigilancia razonables, siempre que se respete la dignidad y la
+intimidad del trabajador. Esa decisión no declara ilícito todo sistema de supervisión
+patronal, ni convierte el interés de seguridad en una autorización irrestricta para captar
+
+3
+información privada. La presente medida no pretende revisar ese balance jurisprudencial
+ni regular cámaras, sistemas de seguridad o equipos electrónicos suministrados por el
+patrono. Su objeto es más concreto: fijar reglas para cuando el método de registro de
+asistencia pretende depender de un dispositivo perteneciente al empleado.
+Una exigencia de instalar programas en un equipo personal plantea cuestiones que no
+se resuelven simplemente con entregar un aviso genérico. El trabajador puede carecer de
+un equipo compatible, no ser titular de la cuenta telefónica, utilizar un plan familiar, tener
+capacidad limitada de almacenamiento o encontrarse en un área sin servicio confiable.
+En Puerto Rico, las interrupciones de energía y telecomunicaciones durante huracanes y
+otras emergencias demuestran, además, que la continuidad del registro de asistencia no
+debe descansar exclusivamente en la disponibilidad de un teléfono particular. La
+responsabilidad patronal de llevar registros de jornada no debe convertirse en una
+obligación de adquirir equipos, contratar datos móviles o conceder permisos ajenos al
+propósito laboral.
+La Asamblea Legislativa reconoce que el uso voluntario de una aplicación en el equipo
+personal puede ser conveniente para trabajadores y patronos. Por esa razón, esta Ley no
+lo prohíbe. Dispone, sin embargo, que el patrono mantenga una alternativa de registro
+que no requiera instalar programas en el dispositivo del empleado; que el trabajador
+pueda aceptar o rechazar esa opción sin consecuencias disciplinarias; y que los datos y
+permisos técnicos se limiten a los estrictamente necesarios para registrar o corroborar la
+asistencia. Cuando se utilice la ubicación, la regla ordinaria será la verificación puntual
+vinculada al evento de entrada o salida, no el seguimiento continuo de movimientos.
+El proyecto también atiende situaciones operacionales concretas. Establece el
+contenido mínimo de la política escrita, dispone cómo tramitar una falla técnica sin
+alterar artificialmente el tiempo efectivamente trabajado, limita la conservación de datos
+de localización que no sean imprescindibles para mantener los registros exigidos por ley
+y reconoce el derecho a conocer la información utilizada para corregir una anotación de
+asistencia. Asimismo, preserva la facultad del patrono de verificar horarios, investigar
+
+4
+discrepancias con medios lícitos y utilizar equipos propios en el desempeño de tareas, sin
+convertir las garantías para un teléfono personal en una prohibición general de
+fiscalización laboral.
+El P. del S. 1320, relacionado con la desconexión digital fuera de la jornada, atiende
+una problemática distinta: la exigencia de comunicaciones y disponibilidad laboral en
+tiempo no trabajado. La presente medida no regula la obligación de contestar llamadas o
+mensajes fuera de horas, ni pretende imponer un derecho general nuevo a desconexión.
+En cambio, establece condiciones específicas para el uso de dispositivos personales como
+instrumentos de registro de asistencia en el empleo privado, respetando la legislación
+federal aplicable, las obligaciones de conservación de registros de jornada y las garantías
+constitucionales de intimidad y debido proceso de ley.
+Con estas disposiciones se procura ofrecer certeza tanto al empleado como al patrono.
+La digitalización del registro de asistencia debe facilitar una obligación ya existente, sin
+trasladar al trabajador el costo indispensable de su cumplimiento ni exponer datos
+personales que no guardan relación con las horas trabajadas. La protección propuesta es
+concreta, verificable y compatible con el desarrollo tecnológico: exige una alternativa,
+limita permisos y uso de datos, define responsabilidades y establece un mecanismo
+administrativo de cumplimiento, sin interferir con el ejercicio legítimo de las facultades
+patronales.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como «Ley de Garantías para el Registro Digital de Asistencia
+3 mediante Dispositivos Electrónicos Personales».
+4 Artículo 2.- Definiciones.
+5 Para propósitos de esta Ley, los siguientes términos tendrán el significado que se
+6 expresa a continuación:
+
+5
+1 (a) Aplicación de asistencia.- Programa o sistema digital utilizado por un patrono para
+2 registrar, transmitir o corroborar la hora de entrada, la hora de salida o los períodos de
+3 trabajo de una persona empleada.
+4 (b) Consentimiento voluntario.- Autorización expresa, específica y documentada que
+5 puede denegarse o retirarse sin sanción, pérdida de beneficios ni consecuencia adversa
+6 en el empleo, cuando se refiere a la instalación o utilización de una aplicación de
+7 asistencia en un dispositivo personal.
+8 (c) Dato de localización.- Información que identifica o permite inferir la ubicación
+9 geográfica de un dispositivo, incluida la obtenida mediante GPS, redes inalámbricas,
+10 redes celulares u otra tecnología análoga.
+11 (d) Dispositivo electrónico personal.- Teléfono móvil, tableta u otro equipo electrónico
+12 que no pertenece al patrono ni ha sido suministrado por este y que una persona empleada
+13 posee o utiliza legítimamente para fines personales.
+14 (e) Empleado.- Persona natural que presta servicios remunerados bajo una relación
+15 obrero-patronal en el sector privado de Puerto Rico; no incluye contratistas
+16 independientes.
+17 (f) Medio alterno de registro.- Procedimiento provisto y costeado por el patrono que
+18 permite registrar y verificar la asistencia sin exigir que el empleado instale una aplicación
+19 en un dispositivo electrónico personal.
+20 (g) Patrono.- Persona natural o jurídica que mantiene una relación obrero-patronal de
+21 carácter privado con un empleado en Puerto Rico, directamente o mediante personal que
+22 actúe en su representación.
+
+6
+1 (h) Registro de asistencia.- Anotación de la jornada efectivamente trabajada, incluidas
+2 las horas de entrada y salida y demás datos exigidos por la legislación laboral aplicable.
+3 Artículo 3.- Ámbito de aplicación y finalidad.
+4 Esta Ley aplicará a patronos privados que utilicen aplicaciones de asistencia en
+5 dispositivos personales de sus empleados, incluso mediante proveedores tecnológicos.
+6 No aplicará al empleo público ni regulará cámaras de seguridad, equipos suministrados
+7 por el patrono o comunicaciones fuera de jornada.
+8 Nada de lo dispuesto en esta Ley impedirá al patrono mantener registros exactos de
+9 horas, verificar la presencia del personal, investigar discrepancias de asistencia mediante
+10 procedimientos lícitos o establecer medidas razonables de seguridad en sus instalaciones.
+11 Artículo 4.- Disponibilidad de un medio alterno.
+12 El patrono que utilice una aplicación de asistencia ofrecerá y mantendrá, sin costo para
+13 el empleado, un medio alterno razonablemente accesible para registrar la jornada. Este
+14 podrá consistir en un terminal o equipo provisto por el patrono, una hoja de asistencia
+15 supervisada, una plataforma accesible desde equipos patronales u otro procedimiento
+16 verificable que no exija instalar una aplicación en un dispositivo personal.
+17 El método alterno estará disponible desde el primer día de implantación de la
+18 aplicación, incluidos los empleados que se integren posteriormente. El uso del medio
+19 alterno no alterará la tarifa salarial, la asignación de turnos ni los criterios ordinarios de
+20 evaluación del desempeño del empleado.
+
+7
+1 Artículo 5.- Uso voluntario del dispositivo personal.
+2 Ningún patrono exigirá al empleado instalar una aplicación de asistencia en un
+3 dispositivo electrónico personal como condición de empleo, permanencia, asignación de
+4 turnos o pago de salarios. El empleado podrá optar voluntariamente por ese método
+5 mediante autorización escrita o electrónica independiente del contrato general de
+6 empleo. La autorización identificará la aplicación, las clases de datos que recopila, los
+7 permisos técnicos solicitados y el medio alterno disponible.
+8 El empleado podrá retirar la autorización mediante comunicación escrita o electrónica.
+9 El patrono habilitará el medio alterno a más tardar el siguiente día laborable y cesará
+10 desde entonces la recopilación de nuevos datos mediante la aplicación personal, sin
+11 perjuicio de conservar los registros de asistencia que deban mantenerse por ley. La
+12 negativa a autorizar o la revocación no constituirá, por sí sola, falta laboral.
+13 Artículo 6.- Limitaciones a la recopilación de datos de localización.
+14 Cuando sea necesario corroborar la ubicación de un registro de entrada o salida, la
+15 aplicación utilizada en un dispositivo personal únicamente podrá obtener la localización
+16 necesaria durante el acto afirmativo de registrar la asistencia. Se prohíbe exigir, para ese
+17 propósito, el seguimiento continuo de la ubicación, la recopilación de rutas o trayectorias
+18 y la activación de servicios de localización en segundo plano fuera del acto de registro.
+19 La localización puntual no sustituirá la obligación de registrar el tiempo efectivamente
+20 trabajado. Cuando la ubicación no pueda obtenerse por razones técnicas, el patrono
+21 permitirá utilizar el medio alterno y podrá verificar la anotación conforme a los
+22 procedimientos ordinarios de asistencia.
+
+8
+1 Artículo 7.- Permisos técnicos y contenidos protegidos.
+2 Para registrar asistencia en un dispositivo personal no se podrá exigir acceso general
+3 a contactos, mensajes, registros de llamadas, fotografías, archivos privados, historial de
+4 navegación, micrófono o cámara, ni autorizar la administración remota o eliminación de
+5 contenido personal. El patrono podrá utilizar mecanismos de autenticación que requieran
+6 la interacción voluntaria del empleado, siempre que exista un medio alterno que no exija
+7 otorgar dichos accesos.
+8 La autorización no permitirá interceptar comunicaciones ni acceder a información
+9 protegida ajena al registro de asistencia.
+10 Artículo 8.- Política escrita y notificación.
+11 Antes de implantar la aplicación en dispositivos personales, el patrono entregará a los
+12 empleados una política escrita, en español o en el idioma ordinario de comunicación
+13 laboral utilizado con el empleado, que identifique:
+14 (a) el propósito y funcionamiento del sistema;
+15 (b) los datos que se recopilan y los permisos solicitados;
+16 (c) cuándo se activa y desactiva la obtención de localización;
+17 (d) los proveedores que tendrán acceso a los datos por cuenta del patrono;
+18 (e) los plazos de conservación y el procedimiento de corrección de registros;
+19 (f) el medio alterno disponible; y
+20 (g) la forma de denegar o revocar la autorización y presentar una reclamación.
+
+9
+1 Todo cambio que amplíe las clases de datos recopilados o los permisos técnicos
+2 requerirá una nueva notificación y autorización voluntaria antes de implantarse en el
+3 dispositivo personal.
+4 Artículo 9.- Uso, custodia y conservación de la información.
+5 Los datos obtenidos exclusivamente para corroborar asistencia no podrán utilizarse
+6 con fines de comercialización, publicidad dirigida, elaboración de perfiles ajenos a la
+7 relación de empleo ni seguimiento fuera de los eventos expresamente autorizados. El
+8 patrono limitará el acceso al personal y a los proveedores cuyas funciones requieran esa
+9 información y exigirá medidas razonables de seguridad y confidencialidad.
+10 Las horas y los registros salariales se conservarán por el término dispuesto en la
+11 legislación laboral aplicable. Los datos geográficos complementarios que no sean
+12 indispensables para dichos registros se eliminarán dentro de los noventa (90) días
+13 siguientes a su recopilación, salvo que una querella, investigación o procedimiento
+14 pendiente requiera su preservación; en ese caso, se documentará la razón y duración de
+15 la conservación adicional. Este artículo no modifica obligaciones de notificación de
+16 incidentes de seguridad dispuestas por otras leyes.
+17 Artículo 10.- Gastos asociados al uso voluntario.
+18 El patrono no podrá obligar al empleado a adquirir un teléfono, modificar su plan de
+19 servicio o incurrir en gastos de instalación, licenciamiento o conexión para cumplir con
+20 el registro de asistencia. Cuando el empleado haya optado voluntariamente por utilizar
+21 su dispositivo y el patrono requiera una descarga o consumo adicional facturable que no
+22 esté incluido en los servicios ordinarios del empleado, el patrono reintegrará el gasto
+
+10
+1 incremental razonable y documentado dentro de los treinta (30) días siguientes a la
+2 presentación de evidencia. Ningún reintegro dará al patrono derecho a acceder a otras
+3 funciones del dispositivo.
+4 Artículo 11.- Fallas tecnológicas y corrección de asistencia.
+5 La ausencia de conexión, pérdida de señal, incompatibilidad del dispositivo o falla de
+6 la aplicación no constituirá por sí sola ausencia injustificada ni autorizará a excluir horas
+7 efectivamente trabajadas. El empleado comunicará la incidencia al patrono tan pronto
+8 como razonablemente le sea posible y utilizará el medio alterno disponible. El patrono
+9 verificará la información conforme a sus controles ordinarios, corregirá el registro cuando
+10 corresponda y documentará la incidencia. Esta disposición no crea una presunción
+11 irrebatible de horas trabajadas ni modifica las normas aplicables a reclamaciones
+12 salariales.
+13 Artículo 12.- Acceso a registros de asistencia.
+14 A solicitud escrita del empleado, el patrono suministrará, dentro de quince (15) días
+15 laborables, copia de sus anotaciones de entrada y salida y de los datos de localización
+16 puntuales que el patrono conserve y haya utilizado para corregir o controvertir dichas
+17 anotaciones. El patrono podrá proteger información de terceros y secretos comerciales no
+18 necesarios para comprender el registro. El empleado podrá solicitar la corrección de
+19 errores, y el patrono informará por escrito su determinación dentro de quince (15) días
+20 laborables adicionales.
+
+11
+1 Artículo 13.- Prohibición de represalias.
+2 Se prohíbe despedir, suspender, reducir horas, discriminar en condiciones de empleo
+3 o adoptar otra acción adversa contra un empleado por negarse a utilizar un dispositivo
+4 personal, retirar su autorización, solicitar un medio alterno o presentar de buena fe una
+5 reclamación al amparo de esta Ley. Esta prohibición no impedirá adoptar medidas
+6 disciplinarias fundadas en incumplimientos laborales independientes y debidamente
+7 documentados.
+8 Artículo 14.- Fiscalización y procedimiento.
+9 El Departamento del Trabajo y Recursos Humanos fiscalizará el cumplimiento de esta
+10 Ley respecto de los patronos privados y podrá recibir querellas dentro del año siguiente
+11 a la fecha en que el empleado conoció o debió conocer la conducta alegada. El
+12 Departamento notificará los señalamientos al patrono y ofrecerá oportunidad de
+13 respuesta y de subsanación cuando el incumplimiento sea corregible, sin menoscabo de
+14 las medidas preventivas pertinentes para detener una recopilación indebida de datos.
+15 Conforme a la Ley 38-2017 y después de un procedimiento adjudicativo con
+16 notificación y oportunidad de ser oído, el Departamento podrá imponer una multa
+17 administrativa de doscientos cincuenta dólares ($250) a mil quinientos dólares ($1,500)
+18 por infracción; en caso de reincidencia dentro de tres (3) años de una determinación final,
+19 de quinientos dólares ($500) a tres mil dólares ($3,000). Al fijar la cuantía considerará la
+20 gravedad, duración, número de empleados afectados, diligencia correctiva y
+21 antecedentes. No se impondrán multas duplicadas por el mismo hecho bajo esta Ley; ello
+22 no impedirá otros remedios independientes reconocidos por el ordenamiento jurídico.
+
+12
+1 Artículo 15.- Reglamentación e implantación.
+2 El Secretario del Trabajo y Recursos Humanos adoptará, dentro de los noventa (90)
+3 días siguientes a la aprobación de esta Ley, la reglamentación necesaria para implantar
+4 el trámite de querellas, los modelos de autorización y las medidas de conservación de
+5 datos, conforme a la Ley 38-2017. Dicha reglamentación no podrá eliminar el medio
+6 alterno de registro, transformar la autorización voluntaria en obligatoria ni ampliar las
+7 categorías de datos permitidas por esta Ley. La ausencia o tardanza en la adopción de la
+8 reglamentación no suspenderá la exigibilidad de los derechos y las obligaciones
+9 establecidos en esta Ley a partir de su fecha de vigencia.
+10 Artículo 16.- Relación con otros derechos y disposiciones legales.
+11 Esta Ley complementará la Ley Núm. 379 de 15 de mayo de 1948 y su reglamentación,
+12 las garantías constitucionales de intimidad, la legislación de protección de datos y las
+13 normas federales aplicables. No autorizará videovigilancia, interceptación de
+14 comunicaciones ni acceso general a dispositivos personales. Se respetarán las condiciones
+15 más favorables al empleado reconocidas en ley o convenio colectivo aplicable.
+16 Artículo 17.- Separabilidad.
+17 Si cualquier disposición de esta Ley o su aplicación a determinada persona o
+18 circunstancia fuere declarada inválida por un tribunal con jurisdicción, las demás
+19 disposiciones permanecerán vigentes en la medida en que puedan aplicarse de forma
+20 independiente y compatible con el propósito legislativo.
+
+13
+1 Artículo 18.- Vigencia.
+2 Esta Ley comenzará a regir a los ciento ochenta (180) días siguientes a su aprobación.
+3 No obstante, las disposiciones del Artículo 15 relativas a reglamentación y gestiones
+4 preparatorias comenzarán a regir inmediatamente después de su aprobación.

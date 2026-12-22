@@ -1,0 +1,560 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 5ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1671
+17 de diciembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a
+LEY
+Para crear el Programa «Cubierta a tu Alcance» y ofrecer, mediante una prima mensual,
+un plan médico voluntario a residentes sin cubierta médica integral cuyos ingresos
+excedan el límite del Plan de Salud del Gobierno de Puerto Rico (Plan Vital);
+establecer los requisitos de participación, contratación y financiamiento; y disponer
+las garantías de acceso, fiscalización y cumplimiento.
+EXPOSICIÓN DE MOTIVOS
+Un aumento de sueldo puede dejar a una familia con menos dinero disponible para
+atender su salud. Si el nuevo ingreso excede el límite del Plan de Salud del Gobierno de
+Puerto Rico, conocido como Plan Vital, y el patrono no ofrece seguro médico, la familia
+tendrá que asumir el costo de una póliza individual o familiar. Ese costo mensual puede
+superar el aumento que recibió.
+El problema también surge en hogares donde solo algunos integrantes pierden la
+cubierta. Una madre puede dejar de cualificar por razón de ingresos mientras sus hijos
+conservan sus beneficios. Exigir que toda la familia contrate una póliza para que ella
+pueda asegurarse añadiría un gasto innecesario. Por ello, la elegibilidad bajo esta Ley se
+determinará para cada integrante y se permitirá asegurar únicamente a quienes carezcan
+de protección.
+
+2
+«Cubierta a tu Alcance» ofrecerá a quienes se encuentren en esa situación la opción de
+pagar una prima mensual por un plan médico independiente del Plan Vital. La propuesta
+aprovecha la capacidad disponible en clínicas y hospitales públicos y permite contratar
+proveedores privados para completar la red. Antes de inscribirse, cada persona podrá
+conocer cuánto pagará, dónde podrá atenderse y cuánto le corresponderá desembolsar si
+necesita tratamiento.
+La Oficina del Censo de los Estados Unidos informa en QuickFacts para Puerto Rico,
+consultado el 16 de diciembre de 2026, que el 7.7 % de las personas menores de sesenta y
+cinco años carece de seguro de salud. Ese indicador incluye personas con distintas
+circunstancias de ingreso y elegibilidad. Para estimar la matrícula potencial se requiere
+distinguir a quienes exceden los límites de ingreso del Plan Vital, descontar a quienes
+obtuvieron otra cubierta y evaluar cuántos podrían sostener la prima durante el año.
+La Ley 72-1993, según enmendada, conocida como «Ley de la Administración de
+Seguros de Salud de Puerto Rico», ofrece una base para atender esta situación. El inciso
+(h) de la Sección 3 de su Artículo VI contempla a personas independientemente de su
+situación laboral, incluidos quienes trabajan por cuenta propia, empleados sin plan
+médico patronal y sus dependientes. También encarga a la Administración reglamentar
+los beneficios, la elegibilidad y el pago de primas. Esta Ley concreta esas facultades para
+la población que queda fuera del Plan Vital por razón de ingresos.
+La Sección 1 del mismo Artículo VI permite organizar la contratación por áreas
+geográficas y exige considerar el acceso, la competencia y el costo de la prima. Esa
+facultad resulta particularmente importante al diseñar una red que aproveche la
+capacidad de las instalaciones públicas. La proximidad de una clínica de atención
+primaria puede determinar si un paciente completa el seguimiento después del alta o
+tiene que regresar a una sala de emergencias para atender una complicación.
+Una cubierta limitada a la visita de emergencia dejaría sin resolver una parte
+sustancial del riesgo económico. Una persona que llega con dolor abdominal puede
+requerir estudios de diagnóstico, cirugía, hospitalización y una consulta posterior. Si la
+
+3
+protección termina al ingresar al hospital, el paciente queda expuesto precisamente a los
+gastos que más difícilmente podría sufragar. Por ello, el Programa integra la atención
+primaria, el tratamiento hospitalario y el seguimiento, con acceso a servicios fuera de la
+red cuando la urgencia o la falta de capacidad lo exijan.
+La Administración de Servicios Médicos de Puerto Rico (ASEM) desempeña una
+función particular dentro de esta red. El Artículo 4 de la Ley Núm. 66 de 22 de junio de
+1978, según enmendada, le encomienda la operación de servicios centralizados y el inciso
+(f) de su Artículo 8 le permite cobrar por los servicios prestados. La contratación debe
+distinguir las prestaciones que factura ASEM de aquellas que corresponden a otras
+instituciones del Centro Médico. Así se podrá identificar quién presta cada servicio,
+cuánto debe recibir y a quién corresponde el pago.
+Una prima reducida pierde utilidad si el asegurado tiene que satisfacer un deducible
+elevado antes de recibir atención primaria. La Oficina del Comisionado de Seguros
+publica las cubiertas individuales disponibles en Puerto Rico. Esta información, junto con
+las tarifas autorizadas, permite comparar las ofertas del Programa con alternativas reales
+y descartar las que reduzcan la prima a costa de aumentar la exposición económica del
+paciente.
+Para que una diferencia nominal en la prima no baste para adjudicar el contrato, esta
+Ley establece como ahorro mínimo anual el equivalente a una mensualidad del plan de
+referencia. Este criterio permite a cada familia comprobar el ahorro multiplicando por
+doce la diferencia entre ambas primas. Se trata de una condición de contratación que
+deberá validarse con ofertas reales. El estudio actuarial evaluará también qué proporción
+del ingreso familiar consumirían la prima y los gastos de bolsillo.
+El Artículo VI de la Ley 72-1993, supra, distribuye responsabilidades que este
+Programa conserva. La Sección 1 asigna al Departamento de Salud la identificación y
+certificación de los beneficiarios y establece el aviso previo para nuevas normas de
+elegibilidad. La Sección 2 regula la contratación y encomienda a ASES la fiscalización de
+los contratos. La Sección 5 requiere la validación actuarial de la prima, la contabilidad
+
+4
+separada del grupo y la protección de los demás asegurados contra el traslado de
+pérdidas. La Sección 6 establece beneficios mínimos. Esas disposiciones sirven de base
+para contratar una cubierta cuyo costo se conozca antes de abrir la inscripción.
+El ingreso público comienza cuando el asegurador paga a la instalación por la atención
+prestada. La prima que recauda el asegurador financia el riesgo de todos sus suscriptores.
+Contabilizar esa prima como ingreso del Gobierno y volver a contar el pago al hospital
+duplicaría artificialmente el beneficio económico. De igual manera, una factura emitida
+puede ser objetada o pagada parcialmente. Por ello, el resultado se medirá con recaudos
+efectivos, conciliados con las reclamaciones y los depósitos de cada institución.
+Para determinar si el Programa aporta recursos adicionales hay que comparar esos
+recaudos con lo que la instalación habría cobrado sin el contrato. Si una sala ya opera a
+capacidad, incorporar nuevos pacientes puede desplazar servicios que generaban
+ingresos o exigir turnos adicionales. Por el contrario, cuando existe capacidad disponible,
+el pago por servicios antes prestados sin compensación suficiente puede contribuir a
+sostener esa operación. La evaluación deberá cuantificar ambas posibilidades y proteger
+el acceso de los pacientes que ya reciben atención.
+La decisión de contratar quedará sujeta a dos pruebas simultáneas. La cubierta deberá
+ofrecer al participante un ahorro verificable frente al mercado y producir un resultado
+neto positivo para la red pública después de reconocer los costos adicionales. Cada
+institución conservará la responsabilidad de facturar y cobrar sus servicios. La
+publicación de resultados permitirá identificar dónde corresponde corregir problemas de
+cobro, renegociar condiciones o suspender nuevas inscripciones sin interrumpir
+tratamientos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como «Ley Cubierta a tu Alcance».
+
+5
+1 Artículo 2.- Creación y propósito del Programa.
+2 Se crea el Programa «Cubierta a tu Alcance», en adelante «Programa», adscrito a la
+3 Administración de Seguros de Salud de Puerto Rico (ASES). Su propósito es ofrecer un
+4 plan médico voluntario con prima mensual a residentes sin cubierta médica integral que
+5 excedan el límite de ingresos del Plan de Salud del Gobierno de Puerto Rico (Plan Vital).
+6 La Junta de Directores de ASES aprobará los criterios de selección. ASES contratará
+7 mediante competencia pública a uno o más aseguradores u organizaciones de servicios
+8 de salud autorizados en Puerto Rico, en adelante «aseguradores», conforme a las
+9 Secciones 1 y 2 del Artículo VI de la Ley 72-1993, según enmendada, conocida como «Ley
+10 de la Administración de Seguros de Salud de Puerto Rico».
+11 El Programa instrumenta la modalidad de pago de primas prevista en el inciso (h) de
+12 la Sección 3 del Artículo VI de la Ley 72-1993, supra para la población delimitada en el
+13 Artículo 3 de esta Ley. No modifica la elegibilidad de otros grupos ni confiere derechos
+14 a fondos de Medicaid. Tampoco incorpora participantes a los contratos del Plan Vital.
+15 El asegurador asumirá el riesgo de las reclamaciones. Se prohíben las garantías
+16 públicas de matrícula, los pagos gubernamentales por persona inscrita, la compensación
+17 de pérdidas con fondos públicos y las cláusulas que obliguen a las instituciones públicas
+18 a cubrir déficits del asegurador.
+19 Artículo 3.- Elegibilidad, solicitud e inscripción.
+20 El Departamento de Salud, en adelante «Departamento», determinará la elegibilidad
+21 individual de quienes cumplan los siguientes requisitos:
+
+6
+1 (a) Residir en Puerto Rico.
+2 (b) Haber recibido del Departamento una notificación que deniegue o termine
+3 su participación en el Plan Vital por exceder el límite de ingresos aplicable a su hogar.
+4 (c) Carecer, al comenzar la póliza y en cada renovación, de otra cubierta
+5 pública o privada que incluya atención ambulatoria y hospitalización por enfermedad y
+6 accidente. No impedirán la inscripción las pólizas que cubran exclusivamente accidentes,
+7 enfermedades específicas o indemnizaciones fijas.
+8 El Departamento, por conducto de su Programa Medicaid, conservará la
+9 determinación de elegibilidad para el Plan Vital. Para este Programa aceptará la
+10 notificación más reciente que no haya sido revocada o sustituida. Si cambiaron los
+11 ingresos o la composición del hogar, el Departamento actualizará la evaluación antes de
+12 certificar la elegibilidad. ASES y el asegurador no podrán alterar esa determinación.
+13 El solicitante presentará en las oficinas locales del Departamento habilitadas para este
+14 trámite o en su portal la notificación de denegación o cese y una declaración sobre
+15 residencia, composición del hogar y otras cubiertas. Podrá sustituir la notificación por
+16 una verificación electrónica si presta consentimiento escrito y la divulgación está
+17 permitida por ley.
+18 El Departamento mantendrá separado el expediente del Programa. Solo transmitirá la
+19 identificación del participante, el resultado de la evaluación y las fechas necesarias para
+20 la inscripción. No utilizará expedientes de Medicaid para mercadeo ni condicionará la
+21 solicitud al consentimiento para transferir información. Los datos destinados a estudios
+22 se utilizarán de forma agregada y sin identificadores personales.
+
+7
+1 Dentro de cinco (5) días laborables del recibo, el Departamento notificará los
+2 documentos faltantes y concederá quince (15) días para subsanar. Si no notifica
+3 deficiencias, el término para resolver correrá desde el recibo original. Resolverá por
+4 escrito dentro de quince (15) días de completarse la solicitud. Todo archivo o denegación
+5 indicará sus fundamentos y los remedios del Artículo 12.
+6 Cada integrante del hogar podrá solicitar la cubierta sin que los demás tengan que
+7 inscribirse o renunciar a sus beneficios. Los familiares elegibles podrán inscribirse juntos
+8 o por separado.
+9 ASES abrirá un periodo ordinario anual de inscripción de por lo menos treinta (30)
+10 días en cada área disponible, sin reducir los términos exigidos por ley. Publicará las
+11 fechas y los medios para solicitar con treinta (30) días de antelación. La primera
+12 inscripción de cada área estará abierta a toda persona elegible, aunque su denegación sea
+13 anterior al inicio del Programa.
+14 En un área activa, quien pierda el Plan Vital por ingresos podrá solicitar desde sesenta
+15 (60) días antes del cese hasta sesenta (60) días después de la fecha del cese o de su
+16 notificación, la que sea posterior. Quien reciba una primera denegación por ingresos
+17 podrá solicitar en los sesenta (60) días siguientes a la notificación. El Departamento
+18 informará estos derechos al notificar su decisión.
+19 La solicitud oportuna conservará el derecho de inscripción mientras se resuelve,
+20 incluida la impugnación. Una vez notificada la aprobación, el solicitante tendrá al menos
+21 quince (15) días para seleccionar la póliza y pagar la prima inicial. Regirá cualquier plazo
+22 más favorable.
+
+8
+1 Si se completan ambos trámites antes del cese del Plan Vital, la nueva cubierta
+2 comenzará al día siguiente del cese. En los demás casos comenzará el primer día del mes
+3 siguiente al pago, salvo fecha anterior exigida por ley. El Departamento iniciará la
+4 revisión de elegibilidad sesenta (60) días antes de cada renovación y coordinará la
+5 transición al Plan Vital cuando proceda.
+6 Artículo 4.- Beneficios y acceso a servicios.
+7 La cubierta cumplirá con la Sección 6 del Artículo VI de la Ley 72-1993, supra, y las
+8 disposiciones aplicables de la Ley 194-2011, según enmendada, conocida como «Código
+9 de Seguros de Salud de Puerto Rico». Se prohíben los periodos de espera, las exclusiones
+10 por condiciones preexistentes y el rechazo o aumento de prima por estado de salud.
+11 La cubierta incluirá, como mínimo, atención primaria y preventiva, especialistas,
+12 medicamentos recetados, salud dental, salud mental, laboratorios, estudios diagnósticos,
+13 urgencias, emergencias por enfermedad o accidente, cirugía, hospitalización, cuidado
+14 intensivo y seguimiento posterior al alta. Las consultas de atención primaria estarán
+15 exentas de deducible.
+16 El participante escogerá entre los proveedores de la red para su atención ordinaria. El
+17 asegurador cubrirá los servicios fuera de la red en las siguientes circunstancias:
+18 (a) Cubrirá la evaluación y estabilización de emergencias en cualquier
+19 instalación capacitada, sin referido ni autorización previa. Coordinará la continuación del
+20 tratamiento y solo podrá gestionar un traslado clínicamente seguro a una institución que
+21 haya aceptado al paciente.
+
+9
+1 (b) Cuando la red no ofrezca el servicio cubierto o ningún proveedor pueda
+2 prestarlo dentro del plazo que el profesional tratante justifique por escrito, el asegurador
+3 coordinará y pagará el servicio fuera de la red. Desde el recibo de la solicitud, tendrá
+4 como máximo veinticuatro (24) horas si la demora pone en riesgo la vida, la salud o la
+5 recuperación funcional, y tres (3) días laborables en los demás casos. Prevalecerá el plazo
+6 clínico o legal más breve.
+7 (c) En los supuestos de los incisos (a) y (b), el participante pagará como
+8 máximo lo que le habría correspondido dentro de la red. El asegurador asumirá cualquier
+9 diferencia y no podrá exigir al participante que adelante el costo total del servicio.
+10 Vencido el plazo del inciso (b) sin decisión, el servicio cubierto se tendrá por
+11 autorizado y el asegurador coordinará su prestación inmediata. Ningún trámite de
+12 revisión condicionará la atención de emergencia.
+13 Artículo 5.- Participación y cobro de las instituciones públicas.
+14 ASES delimitará cada área de servicio mediante la lista de municipios incluida en la
+15 convocatoria. Antes de contratar, documentará el cumplimiento de las Secciones 1, 8 y 9
+16 del Artículo VI de la Ley 72-1993, supra, en cuanto a competencia, relaciones económicas
+17 entre aseguradores e instalaciones, prestación de servicios y regionalización.
+18 La red de cada área incluirá al menos una instalación pública de atención primaria u
+19 hospitalaria y las instalaciones cuya inclusión exija la ley. La participación de cada
+20 entidad pública requerirá contrato. El asegurador completará la red con proveedores
+21 privados en los casos permitidos por ley. Si no acredita la red exigida, ASES no adjudicará
+22 el contrato.
+
+10
+1 Antes de la adjudicación, el asegurador acreditará acuerdos condicionados a la
+2 selección e identificará las instalaciones, servicios, horarios, citas disponibles y tarifas. No
+3 se computarán como capacidad disponible espacios comprometidos con otros pacientes.
+4 Se prohíbe dar prioridad por fuente de pago sobre la necesidad clínica.
+5 El asegurador ofrecerá contratación directa a la Administración de Servicios Médicos
+6 de Puerto Rico y a las demás entidades del Centro Médico para los servicios que cada
+7 una facture. Identificará por escrito las ofertas aceptadas, las rechazadas y sus motivos.
+8 Cada contrato establecerá:
+9 (a) La entidad autorizada a facturar cada servicio, su tarifa y los componentes
+10 incluidos para impedir facturación duplicada.
+11 (b) El canal de facturación, el acuse electrónico con fecha y número de control
+12 y el procedimiento para corregir objeciones y reclamar diferencias.
+13 (c) El pago directo a la institución acreedora y la identificación de cada factura,
+14 ajuste, retención y depósito. Las partidas sin controversia se pagarán sin aguardar la
+15 resolución de las objetadas.
+16 Se aplicarán los términos, intereses y remedios del Capítulo 30 de la Ley Núm. 77 de
+17 19 de junio de 1957, según enmendada, conocida como «Código de Seguros de Puerto
+18 Rico», cuando corresponda. Para las facturas excluidas de ese capítulo, el contrato fijará
+19 un vencimiento de hasta treinta (30) días calendario desde el recibo de la factura
+20 completa, salvo término legal distinto.
+21 El asegurador y cada institución conciliarán mensualmente las facturas con los
+22 depósitos. La institución reclamará las diferencias dentro de los términos aplicables. La
+
+11
+1 conciliación no suspenderá esos términos ni autorizará el cobro al paciente de cantidades
+2 a cargo del asegurador.
+3 Artículo 6.- Prima y protección económica del participante.
+4 Los actuarios cualificados de ASES validarán antes de adjudicar y renovar la
+5 suficiencia y razonabilidad de las primas conforme a la Sección 5 del Artículo VI de la
+6 Ley 72-1993, supra. Incluirán el costo de administración, el riesgo de utilización, la
+7 morosidad y los gastos de acceso fuera de la red. El asegurador mantendrá contabilidad
+8 separada y no podrá trasladar pérdidas a otras pólizas.
+9 Cada perfil tarifario corresponderá a una combinación de los factores de clasificación
+10 permitidos por ley indicados en la convocatoria. ASES establecerá en el contrato los
+11 deducibles y coaseguros conforme al ingreso y la capacidad de pago de los beneficiarios.
+12 Publicará antes de recibir ofertas los tramos y límites aplicables, sustentados en el estudio
+13 del Artículo 8. El asegurador recibirá solo el código de participación económica que deba
+14 aplicar.
+15 ASES comparará cada oferta con el plan de menor prima del mercado individual
+16 disponible en la misma área y para el mismo año, composición familiar, edades,
+17 condición de uso de tabaco y nivel actuarial. Utilizará las tarifas vigentes publicadas o
+18 certificadas por la Oficina del Comisionado de Seguros. Si hay empate, seleccionará el
+19 menor máximo anual de gastos de bolsillo y, de persistir, el menor deducible.
+20 Si no existe un plan de referencia comparable, los actuarios de ASES establecerán una
+21 referencia equivalente con tarifas autorizadas y documentarán los ajustes por beneficios
+22 y riesgo. ASES publicará la metodología y las fuentes antes de solicitar propuestas. Si no
+
+12
+1 puede establecer una referencia verificable, excluirá el área mediante determinación
+2 escrita y aplicará el procedimiento de reformulación del Artículo 11.
+3 Para cada perfil tarifario, el total de doce (12) primas mensuales del Programa, con
+4 todos los cargos obligatorios y antes de aportaciones de terceros, no excederá el importe
+5 de once (11) primas mensuales de referencia. El límite mensual se redondeará hacia abajo
+6 al centavo. El ahorro se verificará al adjudicar y en cada renovación.
+7 El deducible y el máximo anual de gastos de bolsillo no excederán los de referencia.
+8 Antes de adjudicar, ASES verificará que la suma anual de primas y pagos del participante
+9 tampoco exceda la de referencia en cada uno de tres escenarios uniformes de uso bajo,
+10 intermedio y alto. Publicará en la convocatoria los servicios, las frecuencias y el método
+11 de comparación. Incluirá atención primaria, medicamentos, emergencias y
+12 hospitalización en el conjunto de escenarios y publicará los resultados por perfil.
+13 Antes de aceptar el primer pago, el asegurador entregará al solicitante un resumen de
+14 una página en lenguaje sencillo. Indicará la prima mensual, el deducible, los copagos, el
+15 coaseguro, el máximo anual de gastos de bolsillo, las exclusiones principales y cómo
+16 obtener atención fuera de la red. Incluirá un número de orientación y acceso al directorio
+17 actualizado por municipio, disponible también en papel sin costo.
+18 Artículo 7.- Recaudación de primas y continuidad.
+19 El asegurador cobrará directamente la prima mensual y acreditará las aportaciones
+20 voluntarias de patronos privados o terceros privados. Entregará un comprobante por
+21 cada pago y ofrecerá al menos un medio electrónico y uno presencial sin cargo adicional.
+22 Los descuentos automáticos requerirán autorización revocable.
+
+13
+1 El asegurador notificará el atraso dentro de cinco (5) días laborables desde el
+2 vencimiento. Indicará el saldo, los pagos acreditados, el término para subsanar, la fecha
+3 de posible terminación y cómo impugnar el balance.
+4 Después de la primera prima, el asegurador mantendrá la cubierta por un periodo de
+5 gracia de treinta (30) días desde la notificación del atraso o por el plazo más favorable
+6 aplicable. Resolverá toda impugnación documentada dentro de diez (10) días laborables.
+7 No podrá cancelar por la suma impugnada mientras dure la revisión, siempre que el
+8 participante pague a tiempo las cantidades no controvertidas.
+9 La terminación por falta de pago será prospectiva y requerirá notificación escrita. El
+10 asegurador responderá por los servicios cubiertos prestados durante la vigencia de la
+11 póliza. El Gobierno no responderá por las primas vencidas.
+12 Artículo 8.- Viabilidad actuarial y fiscal.
+13 Antes de solicitar ofertas, ASES publicará un estudio actuarial por región para los
+14 primeros tres (3) años. Actualizará el estudio con los datos de las ofertas antes de
+15 adjudicar y con la experiencia real antes de renovar. El estudio incluirá:
+16 (a) Denegaciones y terminaciones por ingresos de los últimos veinticuatro (24)
+17 meses, depuradas de duplicados, estimados de personas sin otra cubierta y demanda
+18 probable por edad, región e ingreso. Para cada grupo de ingresos se estimará qué por
+19 ciento del ingreso familiar representan la prima y el gasto anual del participante en los
+20 tres escenarios del Artículo 6.
+
+14
+1 (b) Escenarios de matrícula baja, esperada y alta, selección adversa, frecuencia
+2 y costo de servicios, cancelaciones, primas incobrables y punto de equilibrio del
+3 asegurador.
+4 Antes de recibir ofertas, ASES publicará para cada área el número de participantes, la
+5 utilización, los costos unitarios y la morosidad que sustentan cada escenario. El escenario
+6 adverso combinará la menor matrícula y los mayores costos de los escenarios estudiados.
+7 Los mismos supuestos regirán para todos los proponentes de esa convocatoria.
+8 (c) Capacidad clínica disponible y efectos sobre tiempos de espera, personal y
+9 servicios a pacientes actuales. El Departamento validará la capacidad clínica. ASES
+10 verificará la solvencia y los recursos operacionales de cada proponente y exigirá
+11 evidencia de las licencias y autorizaciones que le sean aplicables.
+12 (d) Costo público inicial y recurrente de personal, sistemas, reglamentación,
+13 contratación, supervisión y auditoría, con las fuentes autorizadas para sufragarlos. Se
+14 incluirá el tiempo del personal existente asignado al Programa.
+15 Dentro de treinta (30) días de la aprobación de esta Ley, cada entidad identificará la
+16 fuente legal de financiamiento, la partida disponible y el límite de sus gastos
+17 preparatorios. Antes de comprometer recursos, obtendrá la validación presupuestaria de
+18 la Oficina de Gerencia y Presupuesto. Se incluirán los costos de estudios, avisos, sistemas
+19 y convocatorias fallidas. No se contabilizarán como fondos disponibles los reembolsos
+20 futuros.
+21 Esta Ley no asigna fondos ni autoriza utilizar recursos reservados para Medicaid, el
+22 Programa de Seguro Médico para Niños o el Plan Vital. Si la Oficina de Gerencia y
+
+15
+1 Presupuesto certifica una insuficiencia, identificará la tarea afectada, el saldo pendiente
+2 y el término que resta. La entidad lo notificará a ASES dentro de cinco (5) días. Solo se
+3 suspenderá ese término y se reanudará por el tiempo restante al acreditarse la
+4 disponibilidad. La suspensión no afectará derechos ni servicios de los participantes
+5 inscritos.
+6 La convocatoria precisará el límite de costos administrativos reembolsables y su
+7 distribución por contrato. Los contratos dispondrán la recuperación de los costos iniciales
+8 documentados durante el primer ciclo, hasta el límite publicado. Los costos comunes se
+9 distribuirán en proporción a los meses de cubierta efectivamente provistos por cada
+10 asegurador. ASES conciliará trimestralmente los costos y descontará los pagos previos.
+11 El asegurador pagará a cada entidad dentro de treinta (30) días desde la liquidación.
+12 No procederán cargos separados al participante, doble recobro ni renovación con
+13 balances vencidos. Los costos que excedan el límite o queden sin recuperar, incluso si no
+14 se adjudica contrato, se reconocerán como gasto público en el resultado fiscal del
+15 Programa.
+16 Artículo 9.- Resultado neto y condiciones de adjudicación.
+17 Cada institución certificará los recaudos que espera recibir del asegurador y de la
+18 participación autorizada del paciente. Restará los cobros que habría obtenido sin el
+19 Programa, los ingresos desplazados y los costos adicionales de personal, materiales,
+20 servicios y facturación. Las partidas se reconocerán una sola vez.
+21 La base de comparación serán los doce (12) meses previos, ajustados por volumen,
+22 complejidad y cambios tarifarios documentados. Se divulgarán las fuentes y supuestos.
+
+16
+1 No se contarán como recaudos las primas del asegurador, los importes facturados
+2 pendientes de cobro, las transferencias entre entidades públicas ni las deudas castigadas.
+3 ASES consolidará los resultados por región, añadirá los reembolsos administrativos
+4 externos y deducirá los gastos públicos de implantación y operación que no se hayan
+5 computado. La Oficina de Gerencia y Presupuesto verificará la disponibilidad
+6 presupuestaria y certificará el impacto fiscal proyectado y su compatibilidad con el
+7 presupuesto y el plan fiscal vigentes.
+8 ASES solo adjudicará o renovará cuando se cumplan simultáneamente las siguientes
+9 condiciones:
+10 (a) En el escenario esperado, el sector público deberá obtener un resultado neto
+11 positivo tanto en el primer año como en el acumulado de tres (3) años. En el escenario de
+12 menor matrícula y mayores costos, ninguno de esos resultados podrá reflejar pérdidas.
+13 (b) Ninguna institución participante proyectará pérdidas acumuladas en el
+14 escenario esperado. No se reducirá la capacidad necesaria para atender a los pacientes
+15 actuales.
+16 (c) Se habrán obtenido las certificaciones actuariales, presupuestarias y
+17 regulatorias exigibles a la etapa de contratación y se habrá acreditado el cumplimiento
+18 del Artículo 6.
+19 Cada entidad depositará los recaudos en la cuenta oficial autorizada por su régimen
+20 fiscal. Podrá proponer el uso del excedente verificado para equipo, mantenimiento o
+21 ampliación de servicios, sujeto al presupuesto certificado y a las autorizaciones
+22 aplicables. Esta Ley no autoriza gastos automáticos ni altera el destino legal de los fondos.
+
+17
+1 Artículo 10.- Reglamentación.
+2 La Junta de Directores de ASES adoptará, dentro de ciento veinte (120) días desde la
+3 aprobación de esta Ley, el reglamento de contratación, red, primas, comparación de
+4 costos, cobros, revisión de servicios y fiscalización. El Secretario de Salud adoptará en
+5 igual término las normas de solicitud, certificación, notificación y revisión de
+6 elegibilidad. Ambas entidades coordinarán el trámite de inscripción y consultarán a la
+7 Oficina del Comisionado de Seguros en las materias de su competencia.
+8 Los reglamentos no podrán crear requisitos de elegibilidad, reducir beneficios,
+9 dispensar el ahorro mínimo, alterar los plazos legales ni autorizar el uso de fondos
+10 prohibidos. ASES no convocará hasta que estén vigentes las normas necesarias para
+11 comparar ofertas. Si vence el plazo reglamentario sin su aprobación, deberá publicar las
+12 razones y las gestiones pendientes, sin que ello prorrogue los términos de esta Ley.
+13 El Departamento notificará individualmente a los beneficiarios afectados cualquier
+14 nueva norma de elegibilidad con al menos seis (6) meses de antelación a su efectividad,
+15 salvo que una regulación federal requiera cumplimiento inmediato, conforme a la Sección
+16 1 del Artículo VI de la Ley 72-1993, supra. Conservará evidencia de la fecha y del
+17 contenido del aviso. La publicación del reglamento no sustituirá la notificación
+18 individual.
+19 La reglamentación y los procedimientos administrativos se regirán por la Ley 38-2017,
+20 según enmendada, conocida como «Ley de Procedimiento Administrativo Uniforme del
+21 Gobierno de Puerto Rico». Los términos de esta Ley se contarán en días calendario, salvo
+22 indicación expresa de horas, días laborables, meses o años. El cómputo en días comenzará
+
+18
+1 al día siguiente del hecho que lo active. Los términos en horas correrán de forma
+2 continua.
+3 Artículo 11.- Implantación.
+4 ASES publicará el estudio inicial y la evaluación de capacidad dentro de noventa (90)
+5 días desde la aprobación de esta Ley. Dentro de ciento ochenta (180) días desde la
+6 aprobación, convocará para las áreas con capacidad, referencia económica y recursos
+7 acreditados. Dentro de ese mismo plazo, identificará por escrito cada área excluida y la
+8 razón que impide convocar.
+9 El plazo para presentar propuestas será de cuarenta y cinco (45) días desde la
+10 publicación de la convocatoria, salvo término mayor exigido por ley. ASES publicará los
+11 criterios y su ponderación antes de recibir ofertas. Dentro de noventa (90) días del cierre,
+12 notificará y publicará su decisión fundamentada por área, con los términos y mecanismos
+13 de impugnación. Si ninguna oferta cumple, declarará desierta la convocatoria.
+14 Dentro de treinta (30) días de excluir un área o declarar desierta su primera
+15 convocatoria, ASES publicará las causas y las correcciones necesarias. En los sesenta (60)
+16 días siguientes al diagnóstico, convocará o volverá a convocar, según proceda. Podrá
+17 reagrupar municipios y modificar la red conforme al Artículo 5, sin relajar los requisitos
+18 de adjudicación.
+19 Si al vencer el plazo de reformulación persiste el impedimento documentado o si la
+20 segunda convocatoria queda desierta, ASES emitirá una resolución fundamentada,
+21 cumplirá con el Artículo 14 y reevaluará el área cada seis (6) meses. Convocará dentro de
+22 treinta (30) días desde que acredite la viabilidad del área.
+
+19
+1 Dentro de treinta (30) días desde que la adjudicación advenga final y firme, ASES
+2 formalizará el contrato, previa obtención de las autorizaciones exigidas por ley. Si falta
+3 una autorización, documentará la gestión pendiente y formalizará dentro de los diez (10)
+4 días siguientes a su obtención. La denegación final activará la reformulación prevista
+5 para un área excluida.
+6 Dentro de treinta (30) días desde la firma, ASES comprobará la red, las autorizaciones,
+7 la facturación y la divulgación de precios y beneficios. Certificará el cumplimiento o
+8 notificará las deficiencias. El asegurador tendrá treinta (30) días para corregirlas. ASES
+9 resolverá en diez (10) días desde la corrección o el vencimiento del plazo. Si persisten las
+10 deficiencias, no abrirá la inscripción y aplicará los remedios contractuales y la
+11 reformulación del área.
+12 ASES abrirá la inscripción dentro de sesenta (60) días desde la certificación de
+13 cumplimiento o desde que venza el aviso del Artículo 10, lo que ocurra más tarde. El
+14 primer ciclo de cada área durará doce (12) meses desde el inicio de la primera póliza. Las
+15 renovaciones serán anuales. La primera convocatoria podrá incluir varias áreas. La
+16 expansión posterior exigirá un primer ciclo con resultado neto positivo verificado y el
+17 análisis del Artículo 9 para el área adicional.
+18 ASES publicará las áreas donde haya comenzado la inscripción, los plazos y los
+19 medios para solicitar. Toda comunicación del Programa identificará la cubierta como
+20 voluntaria y de pago, y distinguirá sus beneficios de los del Plan Vital. No se anunciará
+21 disponibilidad en un municipio hasta que su red esté verificada.
+22 Artículo 12.- Querellas y revisión de determinaciones.
+
+20
+1 Las controversias sobre la elegibilidad para el Programa se presentarán ante el
+2 Departamento. Este notificará por escrito el derecho a solicitar una vista adjudicativa
+3 dentro de treinta (30) días desde la notificación, sin perjuicio de un término mayor
+4 dispuesto por ley. La revisión de la elegibilidad para Medicaid o el Plan Vital seguirá su
+5 procedimiento propio.
+6 ASES incorporará al contrato, en coordinación con la Oficina del Procurador del
+7 Paciente, el procedimiento de querellas y apelaciones para beneficiarios y proveedores
+8 de la Sección 11 del Artículo VI de la Ley 72-1993, supra. Las decisiones finales de ese
+9 procedimiento serán apelables ante ASES. Se preservarán las revisiones clínicas urgentes
+10 y externas que disponga la Ley 194-2011, supra.
+11 Las controversias de pago puntual sujetas al Artículo 30.080 del Código de Seguros de
+12 Puerto Rico seguirán el trámite ante el Comisionado de Seguros. Las impugnaciones de
+13 adjudicaciones de contratos seguirán el procedimiento especial de contratación aplicable.
+14 Ninguno de estos trámites será requisito para solicitar la revisión de elegibilidad.
+15 Toda resolución final del Departamento o de ASES indicará los fundamentos, los
+16 remedios, sus términos y el foro competente. La reconsideración y la revisión judicial ante
+17 el Tribunal de Apelaciones se regirán por la Ley 38-2017, supra, salvo disposición especial
+18 aplicable.
+19 Artículo 13.- Fiscalización y continuidad de servicios.
+20 ASES publicará dentro de cuarenta y cinco (45) días del cierre de cada trimestre la
+21 matrícula, las primas cobradas por el asegurador, las bajas por impago, el acceso a citas
+
+21
+1 y los pagos recibidos por cada institución. Separará las cuentas pendientes por
+2 antigüedad, los gastos, los reembolsos y el resultado neto real frente al proyectado.
+3 Ante una falla de acceso, ASES exigirá que el asegurador coordine la atención dentro
+4 del término clínico aplicable y notifique la solución al paciente. Si el resultado neto
+5 acumulado es inferior al proyectado por dos trimestres consecutivos, ASES identificará
+6 las causas y la entidad responsable. No imputará al asegurador desviaciones ajenas a sus
+7 obligaciones contractuales.
+8 ASES notificará cada incumplimiento contractual y requerirá al asegurador un plan
+9 correctivo dentro de quince (15) días desde la notificación. Verificará su ejecución dentro
+10 de sesenta (60) días desde el recibo. Si no se presenta el plan o persiste el incumplimiento,
+11 suspenderá nuevas inscripciones y aplicará los remedios del contrato, previa notificación
+12 y oportunidad de ser oído. Estos plazos no aplazarán la atención médica.
+13 El contrato garantizará acceso a los registros de cobro y pago, restitución de cobros
+14 indebidos y terminación por incumplimiento material no subsanado. ASES fiscalizará los
+15 contratos conforme a la Sección 2 del Artículo VI de la Ley 72-1993, supra, y referirá a la
+16 Oficina del Comisionado de Seguros únicamente los asuntos bajo su jurisdicción. Esta
+17 Ley no amplía dicha jurisdicción.
+18 ASES iniciará la evaluación de renovación ciento cincuenta (150) días antes de finalizar
+19 cada ciclo. Actualizará las proyecciones con los recaudos, gastos y reclamaciones
+20 pendientes. Notificará su decisión al menos cien (100) días antes del vencimiento. La
+21 renovación anual quedará sujeta al cumplimiento del Artículo 9 hasta su efectividad. No
+22 renovará si proyecta pérdidas al cierre o persisten incumplimientos materiales.
+
+22
+1 El asegurador notificará su retiro ordinario a ASES con al menos ciento veinte (120)
+2 días de antelación. En caso de retiro ordinario o de no renovación, ASES y el asegurador
+3 notificarán individualmente a los participantes al menos noventa (90) días antes del cese.
+4 Si una causa sobrevenida impide ese aviso, notificarán de inmediato y activarán el plan
+5 contractual de continuidad, sin reducir los derechos de la póliza vigente.
+6 El contrato exigirá identificar tratamientos en curso, coordinar referidos y transferir
+7 expedientes con las autorizaciones correspondientes. La suspensión de inscripciones no
+8 cancelará pólizas vigentes ni liberará al asegurador de reclamaciones devengadas.
+9 ASES publicará los informes dispuestos en el Artículo 14 sin divulgar información que
+10 permita identificar a solicitantes o pacientes.
+11 Artículo 14.- Cláusula de cumplimiento.
+12 ASES remitirá a las Secretarías del Senado y de la Cámara de Representantes los
+13 siguientes informes:
+14 (a) Dentro de diez (10) días de recibir el aviso del Artículo 8, la insuficiencia
+15 presupuestaria, sus efectos y alternativas. Actualizará el informe cada sesenta (60) días
+16 hasta que se acredite la disponibilidad.
+17 (b) Dentro de treinta (30) días de la resolución del Artículo 11 que documente
+18 un impedimento persistente o una segunda convocatoria desierta, las causas, costos,
+19 alternativas y acciones necesarias por área.
+
+23
+1 (c) Dentro de noventa (90) días del cierre de cada año fiscal, comenzando con
+2 el año de aprobación, una conciliación validada por un contador público autorizado
+3 independiente. Detallará costos preparatorios aun sin adjudicación, cobros efectivos,
+4 reembolsos, gastos, resultado neto y razones para renovar, suspender o ampliar la
+5 operación.
+6 Artículo 15.- Separabilidad.
+7 Si un tribunal competente declara inválida alguna disposición de esta Ley o su
+8 aplicación a una persona o circunstancia, las demás disposiciones y sus restantes
+9 aplicaciones conservarán su vigencia.
+10 Artículo 16.- Vigencia.
+11 Esta Ley comenzará a regir inmediatamente después de su aprobación.

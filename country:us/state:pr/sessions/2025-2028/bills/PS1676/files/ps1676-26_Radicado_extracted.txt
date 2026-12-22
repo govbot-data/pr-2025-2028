@@ -1,0 +1,365 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1676
+18 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para establecer la “Ley de Mediación Compulsoria y Acceso Efectivo a la Justicia en
+los Procedimientos Civiles de Puerto Rico” para garantizar el acceso efectivo a una
+justicia justa, rápida, económica y accesible; y disponer el referido a mediación
+desde la contestación de la demanda en los casos civiles ante el Tribunal de
+Primera Instancia, el período de mediación y la suspensión del litigio, las
+excepciones y garantías procesales, la selección de mediadores, el arbitraje
+voluntario y la distribución de sus gastos, la implantación de la Ley y la
+publicación de estadísticas; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El acceso efectivo a la justicia constituye un pilar fundamental del Estado
+democrático de derecho. No basta reconocer formalmente los derechos si su
+vindicación resulta económicamente inaccesible, excesivamente onerosa o
+irrazonablemente tardía. La justicia tardía o inaccesible puede convertirse, en la
+práctica, en una denegación de justicia. La Asamblea Legislativa reconoce la necesidad
+urgente de adoptar medidas que garanticen una justicia justa, rápida, económica,
+efectiva y, sobre todo, accesible para todas las personas. Los costos de representación
+legal, peritaje y descubrimiento de prueba, así como la prolongación de los litigios,
+pueden constituir barreras materiales, particularmente para las personas de recursos
+limitados. La justicia no puede convertirse en un privilegio reservado a quienes
+pueden sostener litigios prolongados.
+
+2
+La Regla 1 de Procedimiento Civil, 32 LPRA Ap. V, R. 1, establece como criterio
+interpretativo facilitar el acceso a los tribunales y procurar una solución justa, rápida
+y económica. En Dávila v. Hosp. San Miguel, Inc., 117 DPR 807, 816 (1986), el Tribunal
+Supremo explicó el carácter instrumental de las reglas procesales respecto de los
+derechos sustantivos. Vélez Rosario v. Class Sánchez, 198 DPR 870, 896–897 (2017),
+reafirmó ese principio. Asimismo, Mercado Figueroa v. Municipio de San Juan, 192
+DPR 279, 287–288, reconoce la política de favorecer la adjudicación en los méritos.
+Estos principios orientan la presente medida, sin que tales precedentes establezcan
+por sí mismos un deber general de mediación compulsoria. Esta medida procura
+democratizar el acceso a la justicia mediante una oportunidad temprana de diálogo y
+negociación, sin sacrificar el debido proceso de ley reconocido en el Artículo II, Sección
+7 de la Constitución de Puerto Rico ni el derecho a obtener adjudicación judicial. La
+comparecencia obligatoria no equivale a una transacción obligatoria. La mediación
+será un instrumento de acceso y nunca una barrera adicional para tener el día en corte.
+La Asamblea Legislativa establece una etapa temprana de mediación para que,
+una vez delimitada la controversia por la demanda y su contestación, las partes tengan
+tiempo para explorar acuerdos antes de incurrir en las etapas más costosas del litigio.
+Incluso cuando subsista una controversia para adjudicación, las partes pueden
+convenir un pago parcial, acordar un calendario de cumplimiento o reducir los
+asuntos que requieran prueba. Durante ese período el Tribunal conservará facultades
+para proteger a las personas, los bienes y la prueba. La Ley 184-2012, según
+enmendada, estableció la mediación compulsoria en determinados procedimientos de
+ejecución de hipoteca sobre la vivienda principal. En Banco Santander de Puerto Rico
+v. Correa García, 196 DPR 452 (2016), 2016 TSPR 201, el Tribunal Supremo resolvió
+que el señalamiento de la vista de mediación en los casos cubiertos por esa ley
+constituye un requisito jurisdiccional previo a dictar sentencia o autorizar la venta
+judicial. En Scotiabank de Puerto Rico v. SLG Rosario-Castro (Rosario Ramos y otros),
+205 DPR 537 (2020), 2020 TSPR 123, el Tribunal explicó el deber de buena fe en ese
+régimen especial, incluida la preparación para la sesión, la autoridad del
+representante del acreedor y la presentación de las alternativas disponibles para evitar
+la pérdida de la vivienda.
+
+3
+Los datos del Negociado de Métodos Alternos para la Solución de Conflictos,
+reproducidos en la Tabla 1 del estudio de Mónica Tabales Maldonado y Alberto
+Tabales Maldonado, registran 1,348 mediaciones hipotecarias con acuerdo y 1,093 sin
+acuerdo entre los años fiscales 2013–2014 y 2016–2017. Los acuerdos representaron el
+55.2 % de las 2,441 mediaciones con uno de esos dos resultados. La tabla clasifica por
+separado 3,371 casos archivados, que quedan fuera de ese denominador. El registro
+de acuerdos mide el resultado de la mediación y carece de seguimiento sobre la
+conservación definitiva de la vivienda. La Ley 162 de 13 de agosto de 2024 añadió el
+Artículo 8 a la Ley 184-2012 para que la Oficina de Administración de los Tribunales
+publique en sus anuarios estadísticas detalladas sobre la implantación de ese régimen,
+incluidos los tipos de acuerdo.
+Esta medida dispone un seguimiento análogo para los casos civiles, con
+categorías que permitan examinar cuántos referidos llegan a sesión, cómo concluyen
+y qué tiempo transcurre antes de que se reanude el litigio. La obligación procesal
+consiste en comparecer y participar de buena fe. Cualquier transacción requiere
+consentimiento. El proyecto preserva la mediación hipotecaria residencial bajo su ley
+especial y dispone un mecanismo de selección de mediadores de los Centros de
+Mediación de Conflictos, con acceso gratuito al servicio ordinario. Para las
+controversias complejas, las partes podrán acordar por escrito el arbitraje y dividir sus
+gastos comunes.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1. —Título corto
+2 Esta Ley se conocerá como “Ley de Mediación Compulsoria y Acceso Efectivo
+3 a la Justicia en los Procedimientos Civiles de Puerto Rico”.
+4 Artículo 2. —Política pública y definiciones
+5 Se declara política pública prioritaria y urgente del Gobierno de Puerto Rico
+6 garantizar el acceso efectivo a una justicia justa, rápida, económica y accesible,
+7 mediante la solución temprana de las controversias civiles, la reducción de barreras
+
+4
+1 económicas y procesales, la participación informada y la autodeterminación de las
+2 partes. Esta Ley se interpretará de conformidad con la Regla 1 de Procedimiento Civil
+3 y el debido proceso de ley. Ninguna disposición se interpretará para imponer una
+4 transacción o impedir injustificadamente la adjudicación judicial.
+5 Para fines de esta Ley, “mediación” significa el procedimiento confidencial en que
+6 una persona neutral facilita la comunicación y negociación entre las partes. La persona
+7 mediadora carece de facultad para adjudicar la controversia o imponer un acuerdo.
+8 “Centro” significa un Centro de Mediación de Conflictos del Poder Judicial.
+9 “Tribunal” significa el Tribunal de Primera Instancia de Puerto Rico. “Días” significa
+10 días naturales, computados conforme a las Reglas de Procedimiento Civil en lo
+11 pertinente.
+12 Artículo 3. — Ámbito y coordinación con leyes especiales
+13 La mediación será obligatoria en las acciones civiles contenciosas ante el Tribunal,
+14 incluidas las reclamaciones por daños y perjuicios de toda índole, el cobro de dinero
+15 que exceda de quince mil dólares ($15,000), la ejecución de hipotecas comerciales, las
+16 controversias sobre financiamiento, arrendamiento, recuperación o ejecución de
+17 garantías sobre equipos y el cobro de deudas con o sin garantía. El importe de $15,000
+18 identifica una categoría expresamente incluida y el deber general se extiende a
+19 reclamaciones de menor cuantía.
+20 En las reclamaciones regidas por la Ley 184-2012, según enmendada, se aplicará
+21 ese régimen, incluidas sus garantías, términos y consecuencias. El Tribunal coordinará
+22 cualquier referido de reclamaciones acumuladas para evitar duplicidad y preservar
+23 las protecciones de la vivienda principal.
+
+5
+1 Quedan exceptuados los procedimientos no contenciosos, la revisión judicial de
+2 decisiones administrativas, procedimientos legales especiales tales como injunction,
+3 mandamus, quo warranto, asuntos de naturaleza electoral y los asuntos cuya
+4 mediación o transacción esté prohibida por ley. Las órdenes de protección, los
+5 procedimientos de hábeas corpus y los trámites con términos perentorios
+6 incompatibles con la suspensión se regirán por sus normas especiales. Se preservarán
+7 los deberes de protección y revisión judicial en asuntos de menores y otras personas
+8 sujetas a protección judicial, así como las obligaciones bajo el derecho federal y el
+9 trámite de solicitudes de arbitraje fundadas en convenios exigibles.
+10 Artículo 4. — Inicio, referido y selección de la persona mediadora
+11 La etapa de mediación y la suspensión dispuesta en el Artículo 6 comenzarán en
+12 la fecha de presentación de la primera contestación a la demanda por una parte
+13 demandada debidamente emplazada. Dentro de los diez (10) días siguientes, el
+14 Tribunal notificará una orden que identifique las reclamaciones referidas, el Centro
+15 correspondiente y las fechas de inicio y vencimiento. La demora en notificar la orden
+16 deja intacta la fecha de inicio.
+17 Las partes tendrán diez (10) días desde la notificación de la orden para elegir de
+18 común acuerdo a una persona mediadora entre las que el Centro identifique como
+19 disponibles y cualificadas. Si no hay acuerdo o la persona elegida tiene un conflicto o
+20 no está disponible, el Centro designará a otra persona cualificada e imparcial sin
+21 demora. El Centro procurará celebrar la primera sesión dentro de treinta (30) días
+22 desde la orden de referido. El servicio ordinario del Centro será gratuito para las
+23 partes.
+
+6
+1 El Centro notificará la fecha, modalidad y requisitos de comparecencia a todas las
+2 partes incluidas en el referido. El Tribunal podrá incorporar a partes que contesten
+3 después, ordenar referidos parciales o coordinar sesiones en casos acumulados. Estos
+4 ajustes se harán dentro del período original o de la prórroga autorizada y no
+5 reiniciarán el cómputo. Una parte sin contestación quedará sujeta a las reglas
+6 ordinarias de emplazamiento y rebeldía, con las salvaguardas del Artículo 6.
+7 El Centro ofrecerá orientación comprensible sobre el procedimiento y los servicios
+8 disponibles, sin sustituir el asesoramiento jurídico. La falta de recursos, acceso
+9 tecnológico o acomodos no será motivo para denegar la participación.
+10 Artículo 5. – Duración y prórroga
+11 El período ordinario de mediación será de sesenta (60) días desde la
+12 presentación de la contestación que active el referido. El período de negociación
+13 permanecerá disponible durante ese término. Las partes podrán presentar antes un
+14 acuerdo total o parcial, y el Tribunal podrá tramitarlo conforme al Artículo 9. El
+15 Tribunal podrá dispensar o levantar antes la suspensión en los supuestos del Artículo
+16 6.
+17 En los asuntos complejos, el Tribunal podrá prorrogar por orden fundamentada,
+18 de oficio o a solicitud de parte, previa notificación y oportunidad de ser oída. La orden
+19 se dictará antes del vencimiento del período vigente y fijará la fecha de revisión y de
+20 terminación. El total de las prórrogas y el período ordinario no excederá de un (1) año
+21 contado desde la contestación que activó el referido.
+22 Al evaluar la complejidad, el Tribunal considerará la multiplicidad de partes,
+23 pólizas, garantías o reclamaciones, la necesidad de peritaje, valoración de daños,
+
+7
+1 bienes o equipos, y la disponibilidad de documentos o aprobaciones. También
+2 ponderará la probabilidad razonable de que el tiempo adicional facilite un acuerdo o
+3 reduzca cuestiones litigiosas, la disponibilidad del Centro y el perjuicio por demora.
+4 La cuantía o la naturaleza de la acción por sí solas serán insuficientes para prorrogar.
+5 El Tribunal revisará toda prórroga al menos cada noventa (90) días y la levantará
+6 cuando desaparezca su justificación.
+7 La mediación no podrá utilizarse como mecanismo dilatorio. Cuando continuar
+8 la suspensión resulte incompatible con el acceso efectivo a la justicia, el Tribunal
+9 aplicará las salvaguardas del Artículo 6.
+10 Artículo 6.- Suspensión del litigio y facultades reservadas
+11 Durante el período aplicable se suspenderán el descubrimiento ordinario de
+12 prueba, la adjudicación en los méritos, el juicio y los términos procesales pendientes
+13 controlados por el Tribunal que correspondan a actuaciones suspendidas. Al
+14 reanudarse el litigio correrá el saldo de esos términos desde la notificación de la orden
+15 de reanudación, sujeto a las Reglas de Procedimiento Civil y a cualquier calendario
+16 que el Tribunal emita conforme a derecho. La suspensión alcanza al trámite de
+17 instancia. Quedan a salvo los términos jurisdiccionales, los de revisión, prescripción y
+18 caducidad y los derivados de leyes especiales o federales.
+19 El Tribunal conservará jurisdicción y podrá atender emplazamientos y
+20 contestaciones, su propia jurisdicción, la integración o representación de partes, la
+21 exigibilidad de convenios arbitrales, la aprobación o ejecución de acuerdos, y el
+22 cumplimiento de mandatos federales y términos improrrogables. Podrá recibir
+23 escritos protectores para preservar una reclamación o defensa. En cuanto a una parte
+
+8
+1 que no haya contestado, podrá anotar su rebeldía cuando proceda, con sujeción a las
+2 reglas aplicables y a la suspensión de la adjudicación de las reclamaciones referidas.
+3 Podrá asimismo expedir, revisar o hacer cumplir órdenes de protección,
+4 entredichos, interdictos y demás remedios provisionales, ordenar el aseguramiento de
+5 bienes, autorizar descubrimiento estrictamente indispensable para preservar prueba
+6 o atender una urgencia y tomar otras medidas necesarias para evitar un daño
+7 irreparable. Regirán los requisitos de aviso, audiencia, prueba y fianza aplicables al
+8 remedio solicitado.
+9 Mediante resolución motivada y previa oportunidad de ser oída, salvo el trámite
+10 urgente permitido por ley, el Tribunal podrá limitar, aplazar o dispensar el referido o
+11 levantar total o parcialmente la suspensión por riesgo de violencia, coacción o
+12 represalias, perjuicio grave al acceso a la justicia, incompatibilidad con un trámite
+13 especial o imposibilidad de ofrecer oportunamente un servicio accesible. Cuando sea
+14 seguro y adecuado, podrá disponer sesiones separadas, comparecencia remota u otras
+15 adaptaciones. La determinación se limitará a lo necesario para proteger los derechos
+16 afectados.
+17 El Tribunal atenderá con prioridad las solicitudes de levantamiento de suspensión
+18 fundadas en perjuicio grave, barreras económicas o falta de disponibilidad de
+19 servicios accesibles.
+20 Artículo 7. – Comparecencia, buena fe y acceso
+21 Las partes comparecerán a la primera sesión y a las sesiones adicionales
+22 razonablemente necesarias que se señalen durante el período aplicable. Podrán
+23 comparecer con asistencia letrada y contar con intérprete, acomodos razonables y
+
+9
+1 acceso a una modalidad presencial cuando la participación remota resulte inaccesible
+2 o inadecuada. Podrán solicitar tiempo razonable para consultar a su representación
+3 legal antes de firmar.
+4 Las personas jurídicas y las aseguradoras que controlen la transacción por una
+5 parte comparecerán mediante representante con información suficiente y autoridad
+6 para negociar y decidir dentro de los límites legales aplicables. Cuando una
+7 aprobación esté reservada por ley a otra autoridad, se identificará el trámite de
+8 aprobación con antelación y se asegurará acceso oportuno al funcionario autorizado,
+9 en cuanto lo permita el ordenamiento.
+10 La buena fe procesal requiere comparecer, facilitar la coordinación, identificar
+11 oportunamente las autorizaciones necesarias y cumplir órdenes válidas sobre el
+12 intercambio de información imprescindible, con respeto a los privilegios y
+13 protecciones legales. No se podrá exigir que una parte formule una oferta, haga
+14 concesiones, revele su posición de negociación, acepte un acuerdo o se someta a
+15 arbitraje.
+16 Ante un incumplimiento procesal verificable y sin justa causa, el Tribunal, previa
+17 notificación y oportunidad de ser oído, podrá ordenar medidas correctivas, una nueva
+18 comparecencia dentro del plazo aplicable o sanciones proporcionales autorizadas por
+19 las Reglas de Procedimiento Civil. El Tribunal considerará las barreras de acceso y la
+20 conducta objetivamente demostrada, sin indagar en las negociaciones. El desacuerdo
+21 o la negativa a transigir carecerán de valor adverso.
+22 No se impondrán sanciones por impedimentos económicos, de salud,
+23 discapacidad o tecnológicos debidamente acreditados que constituyan justa causa. El
+
+10
+1 Tribunal considerará primero medidas correctivas menos gravosas y evitará que una
+2 sanción desproporcionada prive a una parte de su día en corte.
+3 Artículo 8 – Confidencialidad e imparcialidad
+4 La persona mediadora revelará oportunamente toda circunstancia que pueda
+5 afectar su imparcialidad y se abstendrá de intervenir cuando exista un conflicto
+6 incompatible con las normas aplicables. El Centro tramitará la sustitución sin trasladar
+7 al expediente información sustantiva de la mediación.
+8 Las comunicaciones, propuestas, notas y admisiones preparadas para la
+9 mediación serán confidenciales y quedarán protegidas frente a divulgación,
+10 descubrimiento y uso probatorio, sujeto a las excepciones que establezcan la ley y las
+11 reglas aplicables. Queda prohibido grabar las sesiones. La prueba obtenible por fuente
+12 independiente conserva su tratamiento ordinario. La persona mediadora no podrá ser
+13 compelida a declarar sobre el contenido de las sesiones, salvo excepción legal
+14 aplicable.
+15 La comunicación al Tribunal se limitará a fechas, comparecencias, impedimentos
+16 procesales verificables y categoría de cierre. Cuando se solicite aprobación, ejecución
+17 o impugnación de un acuerdo, el Tribunal podrá considerar la información
+18 estrictamente necesaria y utilizar las medidas de protección que autorice el
+19 ordenamiento. Las obligaciones legales de informar o actuar frente a amenazas o
+20 maltrato conservarán su vigencia.
+21 Artículo 9. – Acuerdos, cierre y reanudación
+22 Un acuerdo total o parcial deberá constar por escrito, identificar las reclamaciones
+23 comprendidas y llevar la firma libre e informada de quienes quedarán obligados. Las
+
+11
+1 partes podrán solicitar su aprobación, homologación o ejecución cuando proceda,
+2 mediante la presentación de los términos necesarios para esa actuación. Quedan a
+3 salvo las aprobaciones judiciales exigidas por ley y los derechos de terceros.
+4 Al concluir la intervención, el Centro certificará prontamente si hubo acuerdo
+5 total, acuerdo parcial, cierre sin acuerdo, incomparecencia u otra razón de cierre
+6 permitida. Si concluyen las sesiones antes del vencimiento sin acuerdo total, el Centro
+7 podrá reactivarlas a solicitud conjunta dentro del plazo vigente. El Tribunal podrá
+8 disponer de las reclamaciones resueltas conforme a derecho.
+9 Vencido el término aplicable, la suspensión cesará por ministerio de esta Ley. El
+10 Tribunal notificará prontamente la reanudación y el calendario de las reclamaciones
+11 subsistentes, aun si el Centro todavía no ha presentado su certificación. La falta de
+12 referido o certificación bajo esta Ley constituye un asunto de trámite corregible por
+13 orden judicial. El requisito jurisdiccional del régimen especial de la Ley 184-2012 se
+14 regirá por su propio ordenamiento.
+15 Artículo 10. – Arbitraje voluntario y gastos
+16 En un caso complejo, las partes podrán someter al arbitraje las controversias
+17 legalmente arbitrables mediante un acuerdo escrito, expreso y voluntario que
+18 identifique las cuestiones sometidas, el mecanismo para seleccionar a la persona
+19 árbitra y las normas aplicables. El Tribunal tramitará la solicitud que corresponda bajo
+20 el derecho de arbitraje aplicable y dispondrá según proceda de las reclamaciones
+21 restantes. Cualquier suspensión por razón del arbitraje se regirá por ese derecho.
+22 Las partes signatarias dividirán por partes iguales los gastos comunes del
+23 arbitraje, incluidos los honorarios de la persona árbitra, los cargos administrativos y
+
+12
+1 los costos comunes autorizados, sujeto a las normas imperativas aplicables y a las
+2 exenciones que correspondan. Cada parte sufragará su representación y sus peritos,
+3 sujeto a las reglas de imposición de costas y honorarios aplicables. La persona
+4 mediadora solo podrá fungir como árbitra si todas las partes prestan consentimiento
+5 informado y escrito después de concluida su intervención y las normas aplicables lo
+6 permiten.
+7 Antes de consentir al arbitraje, las partes recibirán información sobre sus costos
+8 previsibles. La falta de capacidad económica para sufragarlos no obligará a aceptar un
+9 acuerdo ni impedirá continuar el trámite judicial, sin perjuicio de los convenios
+10 arbitrales exigibles conforme al derecho aplicable.
+11 Artículo 11. – Implantación y recursos
+12 La Oficina de Administración de los Tribunales, en coordinación con el Negociado
+13 de Métodos Alternos para la Solución de Conflictos, establecerá formularios
+14 uniformes de referido, selección, acomodación, cierre y reanudación. Adoptará
+15 protocolos de seguridad, accesibilidad, adiestramiento, manejo de conflictos y
+16 protección de datos, y evaluará la capacidad de los Centros por región judicial.
+17 El Tribunal Supremo podrá adoptar las reglas necesarias para la implantación en
+18 el ejercicio de su autoridad constitucional. La Oficina de Administración de los
+19 Tribunales someterá a las presidencias de ambos Cuerpos, dentro de los ciento veinte
+20 (120) días siguientes a la aprobación de esta Ley, un plan operativo con estimado de
+21 carga de trabajo, necesidades de personal y presupuesto. Utilizará los recursos
+22 legalmente disponibles e identificará en su petición presupuestaria los recursos
+23 adicionales necesarios.
+
+13
+1 El plan operativo identificará medidas para asegurar cobertura regional,
+2 gratuidad, accesibilidad para personas con discapacidad y disponibilidad de
+3 intérpretes, así como los recursos presupuestarios necesarios para evitar que la
+4 implantación produzca demoras adicionales.
+5 Artículo 12. – Informe estadístico anual
+6 La Oficina de Administración de los Tribunales incluirá en su Anuario Estadístico
+7 un informe de implantación por año fiscal y lo remitirá a las presidencias de ambos
+8 Cuerpos dentro de ciento ochenta (180) días después de su cierre, comenzando con el
+9 primer año fiscal en que se efectúen referidos. Desglosará, cuando sea posible, por
+10 región judicial y tipo de reclamación, los casos elegibles, referidos, dispensados,
+11 celebrados, prorrogados y cerrados. Informará acuerdos totales y parciales, cierres sin
+12 acuerdo, incomparecencias, cierres por otras causas y casos pendientes, además de los
+13 tiempos entre contestación, referido, primera sesión, cierre y reanudación.
+14 El informe expondrá los denominadores y criterios de conteo de cada tasa y
+15 diferenciará casos, sesiones y resultados. La publicación será agregada y omitirá
+16 identificadores, datos confidenciales y celdas cuya divulgación facilite la
+17 identificación de personas. Las estadísticas de esta Ley se presentarán de modo que
+18 puedan distinguirse de las requeridas por el Artículo 8 de la Ley 184-2012. La Oficina
+19 informará las limitaciones de los datos y las necesidades operativas observadas.
+20 El informe incluirá, cuando sea viable, indicadores de costos directos para las
+21 partes, duración total de los procedimientos, barreras de acceso, solicitudes de
+22 acomodo y satisfacción de las personas usuarias. Identificará la metodología y las
+
+14
+1 limitaciones de cualquier estimación de ahorro, sin presumir causalidad a partir de la
+2 mera existencia de acuerdos.
+3 Artículo 13. — Separabilidad.
+4 Si alguna parte de esta Ley fuera anulada o declarada inconstitucional, la
+5 resolución, dictamen o sentencia dictada al respecto no afectará, perjudicará ni
+6 invalidará el resto de la Ley. El efecto de dicha sentencia se limitará únicamente a la
+7 parte específica que haya sido anulada o declarada inconstitucional.
+8 Artículo 14. — Vigencia y transición
+9 Esta Ley entrará en vigor a los ciento ochenta (180) días de su aprobación y se
+10 aplicará a las demandas presentadas a partir de esa fecha. El Artículo 11 regirá
+11 inmediatamente desde su aprobación para permitir los trabajos de implantación. Los
+12 casos pendientes continuarán sujetos al régimen aplicable al momento de su
+13 presentación, incluidos los referidos facultativos que procedan.

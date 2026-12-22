@@ -1,0 +1,170 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1668
+16 de diciembre de 2026
+Presentado por la señora Pérez Soto
+Referido a
+LEY
+Para añadir un nuevo Artículo 23-A, y enmendar el Artículo 27 de la Ley Núm. 163-2024,
+según enmendada, conocida como “Ley para la Protección, Seguridad,
+Integración, Bienestar y Desarrollo Integral de las Personas con el Trastorno del
+Espectro Autista” los fines de establecer expresamente el derecho de las personas
+con el trastorno del espectro autista a recibir turnos prioritarios en las oficinas
+médicas públicas y privadas de Puerto Rico; disponer las obligaciones de los
+proveedores de servicios médicos; establecer los mecanismos de fiscalización y las
+penalidades aplicables por incumplimiento; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Gobierno de Puerto Rico reconoce la importancia de garantizar la protección,
+integración, bienestar y desarrollo integral de las personas con el trastorno del espectro
+autista (TEA). Como parte de esta política pública, se aprobó la Ley Núm. 163-2024, según
+enmendada, conocida como “Ley para la Protección, Seguridad, Integración, Bienestar y
+Desarrollo Integral de las Personas con el Trastorno del Espectro Autista”, mediante la
+cual se establece un marco jurídico dirigido a garantizar los derechos y la prestación de
+servicios necesarios para atender las necesidades particulares de esta población durante
+todas las etapas de su vida.
+Las personas con el trastorno del espectro autista pueden experimentar
+dificultades relacionadas con el procesamiento de estímulos sensoriales, la adaptación a
+cambios en sus rutinas y el manejo de situaciones que generan ansiedad. Estas
+
+2
+dificultades pueden manifestarse particularmente en ambientes concurridos, ante
+períodos prolongados de espera o en circunstancias en las que existe incertidumbre
+respecto al momento en que recibirán un servicio.
+En el contexto de los servicios médicos, las condiciones que caracterizan las salas
+de espera de las oficinas médicas, incluyendo la presencia de numerosas personas, los
+ruidos, la iluminación y los períodos prolongados de espera, pueden representar una
+dificultad significativa para algunas personas con el trastorno del espectro autista. Tales
+circunstancias pueden afectar su bienestar emocional, dificultar la prestación de los
+servicios médicos y representar un obstáculo para el acceso efectivo y oportuno a estos.
+La Ley Núm. 163-2024, reconoce en sus artículos 22 y 23 el turno prioritario como
+parte de los acomodos que pueden requerir las personas con el trastorno del espectro
+autista al recibir servicios de salud. No obstante, dicho reconocimiento se encuentra
+incorporado en las disposiciones relacionadas con las cubiertas de servicios de salud, sin
+establecer expresamente una obligación de carácter general para las oficinas médicas
+públicas y privadas de conceder este acomodo, independientemente de la cubierta
+médica del paciente o de la condición de salud por la cual solicita atención médica.
+Las necesidades de atención médica de las personas con el trastorno del espectro
+autista no se limitan a los servicios dirigidos al diagnóstico, tratamiento o intervención
+de dicha condición. Estas personas requieren, al igual que el resto de la población,
+servicios médicos preventivos, consultas de medicina general y especializada, así como
+atención médica para otras condiciones de salud. Por consiguiente, resulta necesario
+extender expresamente el reconocimiento del turno prioritario a los servicios que reciban
+en las oficinas médicas públicas y privadas, independientemente de la naturaleza del
+servicio solicitado.
+El establecimiento de turnos prioritarios constituye un acomodo dirigido a reducir
+los períodos de espera y facilitar el acceso a los servicios médicos de las personas con el
+trastorno del espectro autista. Su implementación debe realizarse independientemente
+del sistema de citas o turnos utilizado por cada oficina médica, sin menoscabar los
+
+3
+criterios de urgencia y prioridad clínica ni comprometer la salud y seguridad de otros
+pacientes.
+Asimismo, resulta necesario establecer mecanismos que garanticen el
+cumplimiento efectivo de este derecho. A tales efectos, la Ley Núm. 163-2024, supra, ya
+contempla disposiciones relativas a la fiscalización y la imposición de multas
+administrativas por el incumplimiento de determinadas obligaciones relacionadas con
+los servicios de salud. Por consiguiente, procede extender la aplicación de dichos
+mecanismos al incumplimiento de las obligaciones establecidas mediante esta Ley.
+Por todo lo anterior, esta Asamblea Legislativa entiende necesario ampliar y
+precisar el alcance del turno prioritario reconocido en la Ley Núm. 163-2024, supra,
+mediante la incorporación de una disposición que establezca expresamente el derecho de
+las personas con el trastorno del espectro autista a recibir turnos prioritarios en las
+oficinas médicas públicas y privadas de Puerto Rico, disponga las obligaciones de los
+proveedores de servicios médicos y extienda los mecanismos de fiscalización y
+penalidades existentes para garantizar su cumplimiento. De esta manera, se fortalece la
+política pública vigente y se promueve el acceso oportuno, digno y equitativo a los
+servicios médicos de esta población.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. – Se añade un nuevo Artículo 23-A a la Ley Núm. 163-2024, según
+2 enmendada, conocida como “Ley para la Protección, Seguridad, Integración, Bienestar y
+3 Desarrollo Integral de las Personas con el Trastorno del Espectro Autista”, para que lea
+4 como sigue:
+5 “Artículo 23-A.- Derecho al turno prioritario en oficinas médicas públicas y privadas.
+
+4
+1 (a) Toda persona diagnosticada con el trastorno del espectro autista (TEA),
+2 independientemente de su edad, tendrá derecho a recibir un turno prioritario en las oficinas
+3 médicas públicas y privadas de Puerto Rico.
+4 Este derecho será aplicable independientemente de la especialidad médica, la cubierta de
+5 servicios de salud, la forma de pago o la condición de salud por la cual la persona solicite atención
+6 médica.
+7 (b) Toda oficina médica pública o privada vendrá obligada a adoptar los mecanismos
+8 necesarios para garantizar el ejercicio del derecho reconocido en este Artículo, conforme a las
+9 siguientes disposiciones:
+10 (1) Cuando la prestación de servicios médicos se realice mediante un sistema de citas
+11 previamente coordinadas, se ofrecerán prioritariamente a las personas con el trastorno del espectro
+12 autista los primeros horarios disponibles de la jornada de servicios médicos, cuando así lo soliciten.
+13 (2) Cuando la prestación de servicios médicos se realice mediante un sistema de turnos por
+14 orden de llegada, se concederá a las personas con el trastorno del espectro autista el próximo turno
+15 disponible, sin interrumpir la atención médica que se encuentre en curso.
+16 (3) Cuando una oficina médica utilice una combinación de los sistemas anteriormente
+17 descritos, deberá adoptar los mecanismos necesarios para garantizar la atención prioritaria de las
+18 personas con el trastorno del espectro autista y reducir su tiempo de espera.
+19 (c) El derecho establecido en este Artículo podrá ser ejercido por la persona diagnosticada
+20 con el trastorno del espectro autista o, según corresponda, por su padre, madre, tutor, custodio,
+21 encargado o representante autorizado.
+
+5
+1 Para acreditar el derecho al turno prioritario, la oficina médica podrá requerir una
+2 certificación expedida por un profesional de la salud autorizado para diagnosticar el trastorno del
+3 espectro autista, o cualquier otro documento oficial que acredite dicho diagnóstico.
+4 Cuando el diagnóstico conste en el expediente médico del paciente, no podrá requerirse la
+5 presentación de documentación adicional. Tampoco podrá exigirse la renovación periódica de la
+6 certificación diagnóstica para el ejercicio de este derecho.
+7 (d) El turno prioritario reconocido en este Artículo estará sujeto a los criterios de urgencia
+8 y prioridad clínica establecidos por el profesional de la salud. En ningún caso podrá interpretarse
+9 este derecho como una obligación de interrumpir un procedimiento médico en curso, posponer la
+10 atención de un paciente cuya condición requiera atención prioritaria por razones clínicas o
+11 comprometer la salud y seguridad de otros pacientes.
+12 (e) Ninguna oficina médica pública o privada podrá imponer cargos adicionales, exigir
+13 pagos especiales o condicionar la prestación de servicios médicos al pago de cantidad alguna por
+14 concepto de la concesión del turno prioritario establecido en este Artículo.
+15 (f) Las oficinas médicas públicas y privadas deberán garantizar la confidencialidad de la
+16 información relacionada con el diagnóstico del paciente y adoptar los mecanismos necesarios para
+17 que el ejercicio de este derecho no requiera la divulgación pública de su condición.
+18 (g) La Oficina del Procurador del Paciente tendrá la responsabilidad de velar por el
+19 cumplimiento de las disposiciones de este Artículo, recibir, investigar y adjudicar las querellas
+20 relacionadas con su incumplimiento e imponer las penalidades correspondientes, conforme a lo
+21 dispuesto en el Artículo 27 de esta Ley.
+
+6
+1 (h) Nada de lo dispuesto en este Artículo se interpretará como una limitación de los demás
+2 derechos, beneficios y acomodos reconocidos a las personas con el trastorno del espectro autista
+3 mediante esta Ley u otras disposiciones legales aplicables.”
+4 Sección 2.- Se enmienda el Artículo 27 de la Ley Núm. 163-2024, según enmendada,
+5 conocida como “Ley para la Protección, Seguridad, Integración, Bienestar y Desarrollo
+6 Integral de las Personas con el Trastorno del Espectro Autista”, para que lea como sigue:
+7 “Artículo 27. – Penalidades o Multas.
+8 Se faculta a la persona que ocupe el cargo de Procurador del Ciudadano del Estado
+9 Libre Asociado de Puerto Rico, a imponer penalidades o multas administrativas por
+10 violación a las disposiciones de esta Ley, previa notificación y vista, conforme y hasta las
+11 cantidades establecidas en la Ley 38-2017, según enmendada.
+12 No obstante, el incumplimiento de las disposiciones contenidas en el Artículo 22,
+13 [y] 23 y 23-A de esta Ley, constituirá en una falta administrativa y será sancionada con
+14 pena de multa hasta un máximo de veinte mil dólares ($20,000) por cada incidente o
+15 violación de ley. En este caso se faculta a la persona que ocupe el cargo de Procurador del
+16 Paciente del Estado Libre Asociado de Puerto Rico, que de conformidad al Artículo 19 de
+17 la Ley 194-2000, según enmendada haga valer lo establecido
+18 Sección 3. – El Secretario del Departamento de Salud, en coordinación con el
+19 Procurador del Paciente, adoptará o atemperará la reglamentación y establecerá las
+20 normas, guías y procedimientos administrativos necesarios para garantizar el
+21 cumplimiento de las disposiciones de esta Ley, dentro de un término no mayor de
+22 noventa (90) días, contado a partir de su aprobación.
+
+7
+1 Sección 4. – Si cualquier cláusula, párrafo, subpárrafo, inciso, subinciso, artículo,
+2 sección o parte de esta Ley fuese declarada nula o inconstitucional por un tribunal con
+3 jurisdicción, la sentencia dictada no afectará ni invalidará las restantes disposiciones de
+4 esta Ley.
+5 Sección 5. – Esta Ley entrará en vigor inmediatamente después de su aprobación.

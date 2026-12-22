@@ -1,0 +1,390 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 5ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1669
+17 de diciembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a
+LEY
+Para crear la «Ley Apadrina a Centro Médico» y establecer aportaciones voluntarias
+mediante la renovación del marbete, el reintegro contributivo y un portal de
+donativos; crear un fondo especial para equipos, suministros y mejoras de las
+instalaciones que administra u opera la Administración de Servicios Médicos de
+Puerto Rico (ASEM); regular el apadrinamiento de proyectos, la aceptación de
+bienes y la administración, implantación y fiscalización del Programa; y para otros
+fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Centro Médico de Puerto Rico constituye una pieza indispensable de la
+infraestructura de salud pública de la isla. La Administración de Servicios Médicos de
+Puerto Rico (ASEM) presta servicios especializados de alta complejidad, entre ellos los
+de emergencia, trauma, cirugía, medicina hiperbárica, radiología, laboratorio y otros
+servicios de apoyo indispensables para la atención de pacientes. Su funcionamiento exige
+la conservación y modernización continua de instalaciones, equipos y sistemas que
+inciden directamente en la calidad, seguridad y oportunidad de los servicios.
+La Ley Núm. 66 de 22 de junio de 1978, según enmendada, conocida como «Ley de
+la Administración de Servicios Médicos de Puerto Rico», reconoce en los incisos (m) y (n)
+de su Artículo 8 la facultad de ASEM de recibir y administrar donaciones y otros recursos
+que promuevan sus fines institucionales. La Ley Núm. 57 de 19 de junio de 1958, según
+enmendada, establece, además, el marco jurídico general para la aceptación y
+administración de donaciones por entidades públicas. No obstante, estas facultades no
+1
+
+establecen un mecanismo permanente y accesible que facilite las aportaciones voluntarias
+de la ciudadanía a ASEM mediante los sistemas de recaudación del Gobierno de Puerto
+Rico.
+La experiencia de Puerto Rico demuestra que es posible aprovechar las
+transacciones gubernamentales ordinarias para canalizar recursos hacia propósitos de
+interés público. El proceso de renovación del marbete mediante CESCO Digital ya
+permite efectuar donativos voluntarios a la Universidad de Puerto Rico. Asimismo, la
+Ley 48-2009 creó un mecanismo para que los contribuyentes aporten parte de su reintegro
+contributivo al Fondo Especial para el Estuario de la Bahía de San Juan. La planilla de
+contribución sobre ingresos de individuos contempla, además, la opción de aportar al
+Fondo Especial para la Universidad de Puerto Rico. Ambos precedentes evidencian la
+existencia de procedimientos de recaudación que pueden servir de base para facilitar
+aportaciones a Centro Médico.
+La experiencia con el cargo especial de dos dólares ($2) para los centros de trauma,
+establecido en el Artículo 23.02 de la Ley 22-2000, según enmendada, conocida como «Ley
+de Vehículos y Tránsito de Puerto Rico», demuestra la importancia de contar con
+mecanismos efectivos de recaudo y transferencia. Según el planteamiento presupuestario
+2026-13785 de la Oficina de Gerencia y Presupuesto, durante el año fiscal 2024-2025
+ingresaron $8,231,773 por ese concepto, superando el presupuesto asignado en
+$1,030,773. Aunque se trata de un cargo obligatorio y su recaudo no constituye una
+proyección de los donativos que generará esta Ley, evidencia la necesidad de anticipar la
+incorporación presupuestaria de los ingresos efectivamente recaudados, evitar retrasos
+en su transferencia y preservar su destino.
+Mediante esta Ley se establecen vías complementarias de aportación voluntaria a
+Centro Médico: la renovación del marbete, la designación de una parte del reintegro
+contributivo, la donación directa mediante un portal institucional y el apadrinamiento de
+proyectos concretos. Estos mecanismos facilitan tanto las pequeñas aportaciones de la
+ciudadanía como las contribuciones de mayor cuantía de fundaciones, organizaciones,
+empresas y personas residentes dentro o fuera de Puerto Rico. La aceptación de
+2
+
+aportaciones estará sujeta a los controles de ética gubernamental, contratación pública y
+administración de fondos aplicables.
+La iniciativa no impone un cargo obligatorio, no aumenta el costo de los derechos
+de licencia de vehículos, no altera la obligación contributiva de persona alguna ni desvía
+recursos destinados por ley a otros programas. Su objetivo es generar ingresos
+adicionales para ASEM y ampliar su capacidad de inversión mediante los sistemas
+tecnológicos y administrativos existentes. Se establece un fondo especial con controles de
+aceptación, custodia, transferencia, presupuesto, desembolso y divulgación pública; se
+delimita el uso de los donativos sin menoscabar obligaciones válidamente contraídas ni
+alterar las prioridades de acreedores protegidas por ley.
+Esta Asamblea Legislativa reconoce que la responsabilidad del Gobierno de Puerto
+Rico de sostener sus servicios médico-hospitalarios no puede descansar en la generosidad
+de los ciudadanos. Por ello, los recursos captados serán complementarios a los fondos
+ordinarios de ASEM y no sustituirán las obligaciones de pago de otras entidades por
+servicios prestados. Con esta Ley se crea una oportunidad permanente para que la
+ciudadanía y el sector privado contribuyan, de forma libre, fiscalizable y concreta, al
+fortalecimiento de Centro Médico.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título corto.
+2 Esta Ley se conocerá como «Ley Apadrina a Centro Médico».
+3 Artículo 2.- Programa Apadrina a Centro Médico.
+4 Se crea el Programa Apadrina a Centro Médico, adscrito a la Administración de
+5 Servicios Médicos de Puerto Rico (ASEM), para captar recursos adicionales destinados a
+6 los servicios, equipos e instalaciones que administra u opera en Centro Médico.
+7 El Director Ejecutivo será responsable de implantarlo y administrarlo, bajo la
+8 dirección y supervisión del Secretario de Salud y con la intervención de la Junta de
+3
+
+1 Entidades Participantes del Centro Médico conforme a los Artículos 3 y 5 de la Ley Núm.
+2 66 de 22 de junio de 1978, según enmendada. Se utilizarán el personal y la estructura
+3 existentes, sin crear puestos ni organismos nuevos por virtud de esta Ley.
+4 Las aportaciones serán exclusivamente voluntarias. Ninguna persona que
+5 intervenga en la implantación del Programa podrá exigirlas como condición para recibir
+6 servicios, obtener un documento, completar una transacción gubernamental o acceder a
+7 un beneficio. Se prohíbe solicitar individualmente donativos a pacientes durante su
+8 atención médica y ofrecer o conceder trato preferencial en los servicios por razón de una
+9 aportación.
+10 Artículo 3.- Fondo Especial Apadrina a Centro Médico.
+11 Se crea el Fondo Especial Apadrina a Centro Médico, en adelante el Fondo, bajo la
+12 custodia y administración de ASEM, en una cuenta separada a su nombre en un
+13 depositario autorizado, conforme al Artículo 12 de la Ley Núm. 66 de 22 de junio de 1978,
+14 según enmendada. Ingresarán en el Fondo exclusivamente los donativos monetarios
+15 privados aceptados para este Programa, incluidos los recaudados conforme a los
+16 Artículos 4, 5 y 6 de esta Ley. No ingresarán en él facturaciones por servicios de salud,
+17 asignaciones ordinarias ni recursos comprometidos por ley para otros fines.
+18 El Fondo se destinará exclusivamente a adquirir, instalar, reparar, mantener o
+19 sustituir equipos médicos y de apoyo clínico; reparar, modernizar o mejorar las
+20 instalaciones; y adquirir materiales y suministros médicos para los servicios e
+21 instalaciones bajo la administración u operación de ASEM en Centro Médico. Solo podrán
+22 descontarse los costos directos de procesamiento dispuestos en el Artículo 9.
+4
+
+1 Se prohíbe utilizar el Fondo para gastos de representación, actividades sociales,
+2 publicidad comercial, actividades políticas, bonificaciones, nómina ordinaria, pago de
+3 deuda general o transferencias ajenas a los fines de esta Ley. Los donativos serán
+4 adicionales a las asignaciones ordinarias de ASEM y no sustituirán los pagos que le
+5 correspondan por servicios prestados ni otras fuentes de financiamiento comprometidas.
+6 Para fines del inciso (g) del Artículo 8 y de los incisos (a) y (b) del Artículo 10 de
+7 la Ley Núm. 66 de 22 de junio de 1978, según enmendada, las aportaciones nuevas y
+8 expresamente restringidas al Fondo no constituirán fondos recobrados por servicios ni
+9 recursos disponibles para el pago o la reserva de obligaciones generales de ASEM. Esta
+10 regla será exclusivamente prospectiva y no menoscabará derechos de acreedores,
+11 gravámenes, obligaciones válidamente contraídas ni disposiciones de un plan fiscal o de
+12 ajuste aplicable. Antes de iniciar el recaudo, el Secretario de Salud, con el Director
+13 Ejecutivo de ASEM y en consulta con Hacienda, documentará la compatibilidad de la
+14 cuenta y sus restricciones con dichas obligaciones; de identificar un impedimento
+15 jurídico, adoptará las medidas permitidas por ley para resolverlo antes de aceptar las
+16 aportaciones afectadas y dará cuenta conforme al Artículo 11.
+17 Artículo 4.- Aportaciones voluntarias mediante la renovación del marbete.
+18 El Secretario del Departamento de Transportación y Obras Públicas (DTOP), con
+19 la asistencia técnica de la Puerto Rico Innovation and Technology Service (PRITS),
+20 incorporará al proceso de renovación del marbete mediante CESCO Digital una opción
+21 independiente, visible y accesible de aportación al Fondo.
+5
+
+1 Se ofrecerán alternativas de un dólar ($1), cinco dólares ($5), diez dólares ($10),
+2 otra cantidad elegida por el ciudadano o no aportar, sujetas a los límites de procesamiento
+3 establecidos en el Artículo 9.
+4 No habrá una cantidad seleccionada por defecto. Antes del cobro, el sistema
+5 permitirá modificar o cancelar la aportación, informará los importes dispuestos en el
+6 Artículo 9 y requerirá la certificación del Artículo 8 y la aceptación expresa del ciudadano.
+7 El recibo identificará por separado el donativo. La decisión de no aportar o la falta de
+8 selección no impedirá ni demorará la renovación.
+9 El donativo no constituirá un derecho, arbitrio, cargo ni prima de seguro. No
+10 modificará ni reducirá los cargos legales ni los mecanismos de aportación destinados a
+11 otros fondos, incluidos los de los centros de trauma y de la Universidad de Puerto Rico.
+12 DTOP identificará y remitirá a Hacienda únicamente el recaudo correspondiente al
+13 Fondo, conforme al Artículo 9.
+14 Artículo 5.- Aportaciones voluntarias mediante el reintegro contributivo.
+15 El Secretario de Hacienda incorporará en la planilla de contribución sobre ingresos
+16 de individuos, sus versiones oficiales y las especificaciones de los programas autorizados
+17 de radicación electrónica, un espacio separado identificado como «Aportación voluntaria
+18 al Fondo Especial Apadrina a Centro Médico».
+19 El contribuyente podrá designar expresamente la cantidad que desea donar de su
+20 reintegro, prestar la certificación del Artículo 8 y confirmar la aportación al firmar la
+21 planilla conforme a los requisitos de radicación aplicables, incluso en el caso de planillas
+22 conjuntas.
+6
+
+1 La aportación se efectuará únicamente del reintegro líquido autorizado por
+2 Hacienda conforme a la Sección 6021.02 de la Ley 1-2011, según enmendada, conocida
+3 como «Código de Rentas Internas para un Nuevo Puerto Rico», una vez satisfechas las
+4 compensaciones, retenciones y demás descuentos exigidos por ley, y las restantes
+5 designaciones válidas del contribuyente. Si el reintegro disponible es menor que la
+6 aportación designada, se transferirá solamente el importe disponible y se notificará al
+7 contribuyente. Si no existe reintegro disponible, no se efectuará aportación alguna.
+8 La selección será opcional, no generará deuda y Hacienda identificará el importe
+9 aportado en la constancia de liquidación. Antes de la liquidación, el contribuyente podrá
+10 corregir su selección conforme a los procedimientos de corrección de planillas. Una vez
+11 liquidada, será definitiva, salvo error, improcedencia o ajuste contributivo que obligue a
+12 rectificarla.
+13 Hacienda atenderá las correcciones y devoluciones sin dilatar el reintegro del
+14 contribuyente y ajustará la próxima conciliación y transferencia al Fondo. Esta
+15 disposición no alterará el cálculo de la contribución, no creará créditos, exenciones ni
+16 deducciones adicionales ni afectará las aportaciones existentes. Hacienda custodiará los
+17 datos contributivos y remitirá a ASEM únicamente información agregada y contable no
+18 confidencial.
+19 Artículo 6.- Portal permanente de aportaciones y divulgación.
+20 El Director Ejecutivo de ASEM, con la asistencia técnica de PRITS, habilitará en el
+21 portal institucional un medio seguro y accesible para efectuar donativos individuales o
+22 recurrentes mediante medios de pago electrónicos autorizados. Las aportaciones
+23 recurrentes requerirán consentimiento expreso sobre la cuantía y frecuencia, y podrán ser
+7
+
+1 canceladas para los periodos futuros por el mismo medio y sin penalidad. No se recibirán
+2 pagos a través de cuentas personales de funcionarios, empleados o intermediarios no
+3 autorizados.
+4 El portal permitirá aportar al Fondo o a un proyecto del catálogo del Artículo 7.
+5 Antes del pago mostrará el importe bruto, el costo de procesamiento y el importe neto,
+6 requerirá la certificación del Artículo 8 y la confirmación expresa. El comprobante
+7 consignará dichos importes, destino, fecha e identificador de la transacción.
+8 ASEM divulgará los mecanismos del Programa mediante sus canales
+9 institucionales, en coordinación con DTOP y Hacienda. La divulgación se dirigirá al
+10 público en general, no será una solicitud individual a personas cuya aportación esté
+11 prohibida y no exigirá contratación de campañas publicitarias. Se prohíbe utilizar el
+12 Programa para promover partidos, candidatos o intereses comerciales.
+13 Artículo 7.- Apadrinamiento de proyectos y equipos.
+14 El Director Ejecutivo publicará y actualizará un catálogo de proyectos y
+15 necesidades de ASEM con su descripción, costo estimado, beneficio, cantidad recaudada,
+16 fecha estimada de ejecución y estado. Los priorizará según criterios documentados de
+17 seguridad del paciente, continuidad de servicios, urgencia clínica, condición de equipos
+18 e instalaciones y viabilidad técnica y presupuestaria.
+19 Certificará su viabilidad antes de ofrecerlo, fijará un término de captación y
+20 revisará su ejecución trimestralmente. Si al concluir ese término el proyecto no puede
+21 ejecutarse, determinará su cancelación dentro de treinta (30) días calendario y procederá
+22 conforme a este Artículo.
+8
+
+1 ASEM podrá aceptar equipos, materiales y otros bienes muebles para los usos del
+2 Artículo 3, conforme a su ley orgánica y a la Ley Núm. 57 de 19 de junio de 1958, según
+3 enmendada. El Secretario de Salud, con la intervención de la Junta de Entidades
+4 Participantes cuando corresponda, aprobará o delegará por escrito su aceptación
+5 conforme a derecho. Se documentarán la procedencia, idoneidad técnica, seguridad,
+6 cumplimiento sanitario, valoración y costos de instalación, operación y mantenimiento.
+7 Se prohíbe aceptar bienes que generen obligaciones sin financiamiento. Los bienes
+8 aceptados se registrarán en el inventario patrimonial.
+9 Las aportaciones para proyectos específicos se registrarán separadamente. Antes
+10 de aceptar el pago, ASEM informará sus condiciones y solicitará al donante que elija
+11 expresamente la reasignación al Fondo o devolución del balance neto no utilizado si se
+12 cancela el proyecto o si existe un excedente al liquidarlo. ASEM cumplirá la elección
+13 dentro de treinta (30) días calendario desde la cancelación o liquidación. Sin autorización
+14 de reasignación, devolverá el balance por el medio de pago original u otro medio
+15 verificable autorizado. No destinará a otros fines recursos sujetos a devolución.
+16 El apadrinamiento no otorgará titularidad, control administrativo, exclusividad,
+17 publicidad comercial, preferencia en servicios o contratos, ni facultad para seleccionar
+18 suplidores. Toda adquisición, obra o contratación se efectuará conforme a las leyes y
+19 reglamentos aplicables a ASEM. La aceptación de una aportación no constituirá
+20 autorización para contratar o desembolsar fondos sin cumplir los requisitos
+21 presupuestarios y de contratación.
+22 Artículo 8.- Controles sobre la aceptación de aportaciones.
+9
+
+1 La aceptación de aportaciones se ajustará al Artículo 4.2 de la Ley 1-2012, según
+2 enmendada, conocida como «Ley Orgánica de la Oficina de Ética Gubernamental de
+3 Puerto Rico», y a su reglamentación. Se prohíbe solicitar o aceptar, para el Programa y
+4 aun mediante intermediarios, donativos de personas o entidades contratadas o
+5 reglamentadas por ASEM o que realicen gestiones conducentes a contratar con esta, así
+6 como aportaciones condicionadas a la obtención de beneficios comerciales, contractuales
+7 o gubernamentales. No se menoscabarán otras prohibiciones éticas aplicables.
+8 Cada canal requerirá que el donante declare expresamente que ni él ni la persona
+9 por cuya cuenta actúa, si aplica, incurren en las prohibiciones de este Artículo. ASEM
+10 proveerá a las entidades recaudadoras un mecanismo seguro y actualizado de
+11 verificación de los impedimentos conocidos, basado en sus registros de contratación y de
+12 procedimientos de adjudicación.
+13 Los recaudadores confrontarán la identidad disponible con dicho registro sin
+14 divulgar datos contributivos confidenciales a ASEM. Esta verificará individualmente las
+15 donaciones de personas jurídicas, bienes y aportaciones sujetas a condiciones particulares
+16 antes de aceptarlas. Se rechazará toda aportación incompatible con las prohibiciones de
+17 este Artículo.
+18 El Secretario de Salud, con ASEM y Hacienda, establecerá procedimientos
+19 uniformes para autorizar, documentar y registrar donativos electrónicos conforme a la
+20 Ley Núm. 57 de 19 de junio de 1958, según enmendada, y las normas contables aplicables.
+21 Las condiciones particulares requerirán aceptación escrita. La entidad recaudadora que
+22 detecte una aportación improcedente la inmovilizará y, en coordinación con ASEM
+23 cuando corresponda, efectuará el ajuste y devolución dentro de treinta (30) días
+10
+
+1 calendario desde su identificación, salvo impedimento documentado ajeno a su control,
+2 en cuyo caso notificará al donante la causa y fecha prevista de devolución. Se conservarán
+3 los comprobantes de todas las operaciones conforme a las normas de auditoría.
+4 Las aportaciones solo podrán acogerse al tratamiento contributivo que
+5 corresponda conforme a la Ley 1-2011, según enmendada, conocida como «Código de
+6 Rentas Internas para un Nuevo Puerto Rico». La constancia de aportación no constituirá
+7 una determinación de elegibilidad para deducción contributiva.
+8 Artículo 9.- Recaudación, transferencias y administración presupuestaria.
+9 Hacienda designará una cuenta de custodia y un registro contable separado para
+10 los donativos recaudados mediante Hacienda y DTOP. DTOP depositará en dicha cuenta
+11 los donativos de CESCO Digital dentro de los primeros cinco (5) días calendario del mes
+12 siguiente a su liquidación, salvo los depositados directamente, y remitirá a Hacienda el
+13 detalle contable en igual término.
+14 Hacienda conciliará estos donativos y las aportaciones de reintegros dentro de los
+15 primeros diez (10) días calendario del mes y transferirá al Fondo el recaudo neto no más
+16 tarde del día quince (15). Los recaudos permanecerán identificados a favor de ASEM, sin
+17 incorporarse a los ingresos de libre disposición del Fondo General.
+18 ASEM dispondrá que los recaudos monetarios de su portal se depositen
+19 directamente en la cuenta del Fondo dentro de dos (2) días laborables de su liquidación
+20 por el procesador autorizado. Hacienda y ASEM conservarán registros separados por
+21 canal de recaudación y no contabilizarán como nuevo donativo una transferencia de
+22 fondos previamente recaudados.
+11
+
+1 El estado de cada transferencia desglosará las aportaciones brutas, devoluciones,
+2 ajustes, costos de procesamiento e importe neto. Solo se descontarán costos marginales
+3 de procesamiento electrónico efectivamente incurridos, documentados y atribuibles al
+4 donativo, previamente informados al ciudadano junto con el importe neto. No se
+5 procesará una aportación cuyo costo iguale o supere su importe; se presentará una
+6 alternativa de menor costo si está disponible. Se prohíben cargos administrativos
+7 generales, comisiones de captación y costos de operación. Los donativos de reintegros se
+8 transferirán sin deducción por procesamiento.
+9 ASEM conciliará los recaudos, depósitos, transferencias y ajustes de todos los
+10 canales dentro de los veinte (20) días calendario posteriores al cierre del mes. Reclamará
+11 por escrito diferencias o transferencias vencidas dentro de diez (10) días laborables de
+12 identificarlas. La entidad requerida corregirá la diferencia dentro de diez (10) días
+13 laborables de recibir la reclamación o documentará la controversia y la fecha cierta de
+14 corrección. No se retendrán cantidades no controvertidas. Las discrepancias que
+15 subsistan se informarán conforme al Artículo 10.
+16 El Director Ejecutivo incorporará al presupuesto anual de ASEM un estimado
+17 separado de ingresos y desembolsos del Fondo conforme al Artículo 13 de su ley
+18 orgánica. ASEM solicitará ajustes presupuestarios a la Oficina de Gerencia y Presupuesto
+19 (OGP) dentro de treinta (30) días calendario desde que identifique recaudos en exceso del
+20 presupuesto aprobado o la necesidad de otra autorización. OGP notificará su
+21 determinación o el trámite adicional requerido dentro de treinta (30) días calendario del
+22 recibo de la solicitud completa. Los balances no utilizados permanecerán identificados
+12
+
+1 para los fines del Fondo en los siguientes ejercicios fiscales, sujetos a las normas
+2 presupuestarias y fiscales.
+3 La custodia y administración del Fondo se sujetarán a los Artículos 12 y 13 de la
+4 ley orgánica de ASEM, al Artículo 3 de esta Ley, a la Ley Núm. 230 de 23 de julio de 1974,
+5 según enmendada, y a los presupuestos y planes fiscales aplicables. Antes de
+6 comprometer o desembolsar fondos, el funcionario fiscal autorizado certificará la
+7 existencia de recursos efectivamente recaudados y disponibles, descontadas las
+8 obligaciones y devoluciones pendientes, y la autorización presupuestaria. Esta Ley no
+9 dispone una nueva asignación del Fondo General. Los costos iniciales de implantación se
+10 cubrirán con los recursos legalmente disponibles de los presupuestos aprobados.
+11 Artículo 10.- Transparencia y fiscalización.
+12 ASEM publicará en su portal institucional, dentro de treinta (30) días calendario
+13 después del cierre de cada trimestre fiscal, el estado de ingresos y desembolsos del Fondo,
+14 desglosado por canal, con los recaudos brutos y netos, costos, devoluciones, balances,
+15 transferencias vencidas, proyectos beneficiados, adquisiciones y estado de ejecución. Se
+16 protegerá la información personal, financiera y contributiva confidencial de los donantes.
+17 No más tarde del 30 de septiembre siguiente al cierre de cada año fiscal,
+18 comenzando por el primero que concluya tras la aprobación de esta Ley, el Director
+19 Ejecutivo remitirá a las Secretarías del Senado y de la Cámara de Representantes, al
+20 Secretario de Salud y a OGP un informe consolidado con los datos trimestrales, inventario
+21 de bienes donados, costos de implantación y operación, ajustes presupuestarios y
+22 acciones ante incumplimientos o hallazgos de auditoría. El Fondo estará sujeto a
+23 fiscalización conforme a la legislación aplicable.
+13
+
+1 Artículo 11.- Implantación y reglamentación.
+2 Dentro de treinta (30) días calendario desde la aprobación, el Director Ejecutivo de
+3 ASEM, los secretarios de Hacienda y DTOP y el Principal Ejecutivo de Innovación e
+4 Información del Gobierno de Puerto Rico designarán los responsables y formalizarán un
+5 plan de trabajo sobre cobro, custodia, conciliación, transferencias, seguridad, verificación
+6 y devoluciones. Cada entidad identificará los costos iniciales y recurrentes y los recursos
+7 disponibles y los remitirá a OGP en igual término. El Director Ejecutivo coordinará y
+8 documentará el cumplimiento interagencial.
+9 ASEM establecerá la cuenta del Fondo dentro de sesenta (60) días calendario y
+10 habilitará el portal y el catálogo dentro de ciento veinte (120) días calendario desde la
+11 aprobación. PRITS brindará la asistencia técnica y coordinación interagencial que le
+12 corresponda conforme a la Ley 75-2019, según enmendada. Cada titular certificará, antes
+13 de activar su canal, las pruebas de cobro, registro, conciliación, seguridad de los datos y
+14 devolución, sin extender los términos de esta Ley.
+15 DTOP habilitará la aportación en CESCO Digital dentro de ciento ochenta (180)
+16 días calendario desde la aprobación. Hacienda incorporará la opción en la planilla de
+17 individuos para el primer año contributivo que concluya al menos ciento ochenta (180)
+18 días calendario después de la aprobación de esta Ley, y en los años subsiguientes.
+19 Hacienda incluirá la opción en las especificaciones de radicación electrónica que publique
+20 para ese año contributivo y verificará su funcionamiento antes de iniciar la temporada de
+21 radicación.
+22 El Secretario de Salud y la Junta de Entidades Participantes, en el ejercicio de sus
+23 respectivas facultades conforme a los Artículos 3, 5 y 12 de la ley orgánica de ASEM, y
+14
+
+1 los secretarios de Hacienda y DTOP adoptarán o enmendarán la reglamentación
+2 necesaria dentro de ciento veinte (120) días calendario desde la aprobación, conforme a
+3 la Ley 38-2017, según enmendada, conocida como «Ley de Procedimiento Administrativo
+4 Uniforme del Gobierno de Puerto Rico». Se utilizarán los sistemas y procedimientos
+5 vigentes compatibles con esta Ley. La facultad de reglamentación de la Junta será
+6 indelegable.
+7 La falta de reglamentación, convenio o procedimiento interno no excusará el
+8 cumplimiento de las disposiciones directamente aplicables ni autorizará donativos
+9 contrarios a las normas éticas, fiscales o de seguridad. La implantación de cada canal será
+10 independiente. Si vence un término sin cumplimiento, el titular responsable notificará a
+11 ASEM, OGP y las Secretarías de ambos cuerpos legislativos dentro de diez (10) días
+12 laborables las causas, acciones correctivas, funcionario responsable y calendario de
+13 cumplimiento. Ejecutará las acciones bajo su control dentro de treinta (30) días calendario
+14 de la notificación e informará cada treinta (30) días calendario mientras subsista el
+15 incumplimiento. La notificación no prorrogará los términos legales.
+16 Artículo 12.- Separabilidad.
+17 Si cualquier disposición de esta Ley o su aplicación a determinada persona o
+18 circunstancia fuese declarada inconstitucional o nula por un tribunal con jurisdicción, la
+19 determinación no afectará las restantes disposiciones ni su aplicación a otras personas o
+20 circunstancias, que permanecerán en pleno vigor y efecto.
+21 Artículo 13.- Vigencia.
+22 Esta Ley comenzará a regir inmediatamente después de su aprobación.
+15

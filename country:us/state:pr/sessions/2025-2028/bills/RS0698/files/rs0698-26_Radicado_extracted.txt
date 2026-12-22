@@ -1,0 +1,132 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 5ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. del S. 698
+17 de diciembre de 2026
+Presentada por la señora Soto Aguilú
+Referida a
+RESOLUCIÓN
+Para ordenar a la Comisión de Ciencia, Tecnología e Inteligencia Artificial del Senado de
+Puerto Rico realizar una investigación sobre la utilización existente o proyectada de
+sistemas de inteligencia artificial como apoyo en la atención de llamadas,
+clasificación de incidentes, traducción y despacho de servicios de emergencia en
+Puerto Rico; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+En el manejo de emergencias, una clasificación equivocada, una traducción
+defectuosa o la interrupción de un sistema pueden afectar la respuesta a una llamada que
+requiere auxilio inmediato. Herramientas automatizadas de transcripción, traducción y
+apoyo al despacho pueden ofrecer utilidades operacionales, pero su utilización exige
+pruebas específicas de confiabilidad y mecanismos que permitan intervenir a personal
+capacitado.
+Los servicios de recepción y despacho de emergencias exigen precisión,
+disponibilidad continua y posibilidad de identificar responsabilidades operacionales.
+Una aplicación automatizada que transcriba una llamada, traduzca una expresión o
+sugiera una categoría de incidente puede aportar apoyo al personal; también puede
+introducir errores si no reconoce adecuadamente acentos, nombres de lugares o
+instrucciones formuladas bajo condiciones de tensión. Esta resolución busca conocer qué
+herramientas, de existir, han sido implantadas o consideradas en Puerto Rico y qué
+
+2
+controles se establecen para evitar que una inferencia tecnológica sustituya
+indebidamente la decisión del personal autorizado.
+La posibilidad de adquirir esas tecnologías no demuestra que Puerto Rico las tenga
+implantadas. La investigación debe comenzar por obtener inventarios de los sistemas
+utilizados, probados o contemplados por las entidades que reciben y despachan
+solicitudes de emergencia, e identificar sus contratos, fuentes de financiación y
+responsables administrativos. Solo entonces pueden evaluarse resultados documentados
+y mecanismos de supervisión.
+El primer paso investigativo debe ser un inventario verificable. Es necesario
+distinguir sistemas de grabación y despacho convencional de plataformas que incorporen
+modelos predictivos, clasificación automatizada o reconocimiento de lenguaje. Deberá
+precisarse si se trata de adquisiciones concluidas, pruebas piloto, servicios contratados o
+simples propuestas en evaluación. Sin esa clasificación, la Asamblea Legislativa correría
+el riesgo de formular reglas para tecnologías que no han sido adoptadas o de atribuir
+capacidades a equipos que no las poseen.
+Los centros de despacho y el sistema 9-1-1 manejan registros y comunicaciones
+sensibles sujetos a obligaciones legales de confidencialidad, disponibilidad y seguridad.
+Las recomendaciones legislativas no pueden interferir con los estándares federales de
+telecomunicaciones ni desplazar el juicio operacional de quienes atienden incidentes.
+Procede diferenciar herramientas meramente auxiliares de sistemas que propongan
+determinar prioridades o recomendar acciones críticas.
+La continuidad operacional constituye una consideración central en estos servicios.
+La investigación podrá evaluar mecanismos de respaldo, fallas documentadas,
+procedimientos para revisión humana, entrenamiento del personal y estándares
+aplicables de protección de registros. La divulgación de información relacionada con
+llamadas individuales o detalles sensibles de seguridad puede perjudicar operaciones y
+derechos protegidos; por ello, los requerimientos deberán privilegiar estadísticas,
+protocolos y documentación técnica susceptible de entrega legal.
+
+3
+La investigación se circunscribirá a las funciones tecnológicas de recepción,
+transcripción, traducción, clasificación y despacho. Su resultado permitirá determinar si
+existen protocolos de pruebas en español, continuidad de servicio, revisión humana y
+conservación de registros, sin suponer de antemano incumplimientos ni requerir la
+entrega pública de información cuya divulgación comprometa la seguridad de las
+operaciones.
+Esta investigación no ordena adquirir herramientas de IA ni modifica protocolos
+federales de telecomunicaciones. Su resultado deberá identificar los sistemas realmente
+utilizados y las salvaguardas necesarias para su operación, distinguiendo
+recomendaciones sobre contratación, infraestructura, capacitación y reglamentación,
+según la evidencia obtenida.
+RESUÉLVESE POR EL SENADO DE PUERTO RICO:
+1 Sección 1.- Se ordena a la Comisión de Ciencia, Tecnología e Inteligencia Artificial del
+2 Senado de Puerto Rico realizar una investigación sobre la utilización existente o
+3 proyectada de sistemas de inteligencia artificial como apoyo en la atención de llamadas,
+4 clasificación de incidentes, traducción y despacho de servicios de emergencia en Puerto
+5 Rico, de conformidad con sus facultades reglamentarias.
+6 Sección 2.- La investigación se circunscribirá a los siguientes asuntos:
+7 (a) Identificar los sistemas de IA o automatización avanzada actualmente utilizados,
+8 en prueba o propuestos para recepción, traducción, transcripción, clasificación o
+9 despacho de incidentes.
+10 (b) Determinar las autoridades contratantes, fuentes de fondos, términos contractuales
+11 y controles de desempeño aplicables a dichos sistemas.
+
+4
+1 (c) Examinar los procedimientos de validación humana de información y decisiones
+2 críticas, incluidos mecanismos de intervención inmediata de operadores capacitados.
+3 (d) Verificar los resultados de pruebas de confiabilidad, disponibilidad, accesibilidad
+4 lingüística y continuidad operacional que se encuentren documentados.
+5 (e) Examinar protocolos de seguridad, custodia de registros, privacidad y atención de
+6 fallas tecnológicas.
+7 (f) Identificar alternativas de fortalecimiento de controles y necesidades de legislación
+8 sin interferir con competencias federales.
+9 Sección 3.- La Comisión podrá solicitar al Negociado del Sistema de Emergencias 9-1-
+10 1, al Negociado para el Manejo de Emergencias y Administración de Desastres y a PRITS
+11 inventarios de tecnología, contratos, criterios de prueba y protocolos de continuidad de
+12 servicios que se relacionen con las funciones descritas en la Sección 2. Los documentos
+13 que revelen vulnerabilidades de seguridad o datos de llamadas individuales se
+14 tramitarán conforme a los mecanismos legales de confidencialidad.
+15 Sección 4.- Dentro de los límites de la encomienda, la Comisión podrá celebrar vistas
+16 públicas o ejecutivas, solicitar memoriales, citar comparecientes y requerir documentos
+17 mediante los procedimientos autorizados por el Reglamento del Senado de Puerto Rico,
+18 respetando los privilegios, las garantías procesales y la legislación aplicable.
+19 Sección 5.- Toda diligencia protegerá los datos personales y los documentos
+20 confidenciales conforme a derecho. Las solicitudes dirigidas a entidades federales y a
+21 personas o instituciones privadas se canalizarán conforme a la jurisdicción y los
+
+5
+1 mecanismos de cooperación legalmente disponibles. La presente Resolución no autoriza
+2 a sustituir procedimientos adjudicativos ni a divulgar información privilegiada.
+3 Sección 6.- El informe final distinguirá tecnologías adquiridas, en prueba y meramente
+4 proyectadas, junto con controles de seguridad y revisión humana; expondrá la evidencia
+5 recibida, sus límites y las recomendaciones legislativas o administrativas que
+6 correspondan. La Comisión no adjudicará controversias individuales ni atribuirá
+7 infracciones legales sin la prueba y el procedimiento correspondientes.
+8 Sección 7.- La Comisión rendirá al Senado de Puerto Rico un informe preliminar
+9 dentro de noventa (90) días contados desde la aprobación de esta Resolución, con
+10 diligencias efectuadas, fuentes consultadas y asuntos pendientes. Rendirá su informe
+11 final dentro de ciento ochenta (180) días contados desde esa aprobación, con los hallazgos
+12 y recomendaciones sobre los asuntos delimitados en la Sección 2. Si no puede completar
+13 la investigación dentro del término, solicitará al Senado la prórroga correspondiente.
+14 Sección 8.- Esta Resolución comenzará a regir inmediatamente después de su
+15 aprobación.

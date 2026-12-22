@@ -1,0 +1,160 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1677
+18 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para crear la “ Ley de Prevención y Detección Temprana del Cáncer Ocupacional en
+Bomberos de Puerto Rico”; establecer un programa de vigilancia médica
+voluntaria y sin costo; adoptar protocolos para reducir la exposición a
+carcinógenos; establecer una presunción refutable de origen ocupacional para
+determinados cánceres en reclamaciones ante la Corporación del Fondo del Seguro
+del Estado; disponer la coordinación interagencial, la protección de datos clínicos,
+la evaluación del programa y su financiamiento; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Cuando termina un incendio, la exposición ocupacional puede continuar. El
+hollín y otros residuos pueden permanecer en el equipo, los vehículos y las estaciones.
+La protección del personal de bomberos exige medidas para reducir esas exposiciones,
+acceso oportuno a evaluaciones clínicas y un trámite de compensación que tome en
+cuenta la naturaleza del servicio y el tiempo que puede transcurrir entre la exposición
+y el diagnóstico. La Agencia Internacional para la Investigación del Cáncer clasifica la
+exposición ocupacional como bombero como carcinógena para los seres humanos y
+concluyó que causa mesotelioma y cáncer de vejiga. En un estudio del Instituto
+Nacional para la Seguridad y Salud Ocupacional de Estados Unidos (NIOSH) con casi
+30,000 bomberos de carrera de Chicago, Filadelfia y San Francisco, se observaron 9%
+
+2
+más diagnósticos de cáncer y 14% más muertes por cáncer de lo esperado al aplicar
+las tasas de la población estadounidense. Estas cifras corresponden a esa cohorte.
+Puerto Rico necesita reunir sus propios datos sobre exposición, acceso a pruebas y
+resultados. Esta medida se inspira en dos iniciativas legislativas. La primera es el H.R.
+2921 del 119.º Congreso de Estados Unidos, titulado “Federal Firefighter Cancer
+Detection and Prevention Act of 2025”, presentado por los representantes Don Bacon
+y Donald Norcross en abril de 2025.
+El proyecto propone ofrecer al personal de bomberos del Departamento de
+Defensa pruebas voluntarias y sin costo para detectar determinados cánceres, con
+seguimiento de la participación y análisis de datos sin identificadores personales. La
+segunda es la H.B. 65 del estado de Utah, “Firefighter Cancer Amendments”,
+convertida en ley en 2025. Esa ley amplió la presunción refutable de cáncer
+ocupacional, estableció un programa de detección y asignó $3.7 millones para su
+implantación inicial. Utah incluye expresamente el cáncer de pulmón en su lista de
+cánceres sujetos a una presunción refutable de origen ocupacional. Siguiendo ese
+precedente, esta medida incluye el cáncer de pulmón junto al mesotelioma y al cáncer
+de vejiga. Al 3 de noviembre de 2026, la Utah Firefighter Cancer Initiative informó que
+había evaluado a 463 bomberos y detectado 34 cánceres en personas que no
+presentaban síntomas, además de 25 hallazgos de posible cáncer que requerían
+seguimiento. Los resultados documentan detección en el grupo evaluado.
+La reducción de la incidencia o de la mortalidad requerirá evaluación a más
+largo plazo. Puerto Rico adopta de estos modelos las pruebas voluntarias y sin costo,
+la vigilancia de resultados con datos protegidos y la presunción refutable en el sistema
+de compensación ocupacional. Añade obligaciones de descontaminación,
+mantenimiento de equipo y capacitación para reducir la exposición desde el lugar de
+trabajo. La detección temprana y la prevención de exposiciones deben ser parte del
+servicio, con responsabilidades claras para las agencias y resultados que la Asamblea
+Legislativa pueda fiscalizar.
+
+3
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta ley se conocerá y podrá ser citada como la “Ley de Prevención y Detección
+3 Temprana del Cáncer Ocupacional en Bomberos de Puerto Rico”.
+4 Artículo 2. – Ámbito de aplicación.
+5 El programa de prevención y vigilancia médica cubrirá al personal activo del
+6 Negociado del Cuerpo de Bomberos de Puerto Rico y al personal municipal que
+7 desempeñe funciones equivalentes. Incluye al personal auxiliar, voluntario
+8 oficialmente acreditado y de inspección o investigación de incendios cuando sus
+9 funciones impliquen exposición ocupacional a contaminantes derivados del fuego. La
+10 presunción del Artículo 6 aplicará al personal activo o separado del servicio que esté
+11 cubierto por el sistema de compensaciones por accidentes del trabajo y reúna los
+12 requisitos de dicho artículo.
+13 Artículo 3. — Programa de Vigilancia médica.
+14 El Departamento de Salud, en coordinación con el Departamento de Seguridad
+15 Pública y su Negociado del Cuerpo de Bomberos, la Corporación del Fondo del Seguro
+16 del Estado (CFSE) y los municipios, establecerá un programa voluntario de vigilancia
+17 médica. Proveerá una evaluación inicial y evaluaciones periódicas, pruebas de
+18 detección clínicamente indicadas y seguimiento de hallazgos anormales hasta
+19 completar la evaluación diagnóstica inicial. Las evaluaciones, pruebas y seguimiento
+20 diagnóstico ordenados bajo el programa se ofrecerán sin copagos, deducibles ni otros
+21 cargos al participante. El programa asumirá los costos que no cubran otros pagadores
+
+4
+1 autorizados y contratará servicios mediante acuerdos que impidan facturar al
+2 participante. Los patronos públicos concederán tiempo remunerado al personal
+3 empleado para acudir a los servicios del programa.
+4 El Departamento de Salud aprobará y actualizará protocolos que consideren las
+5 guías clínicas vigentes, edad, historial familiar y médico, naturaleza y duración de la
+6 exposición y otros factores pertinentes. El proveedor explicará beneficios, riesgos y
+7 alternativas, obtendrá el consentimiento informado, comunicará los resultados
+8 directamente al participante y coordinará los referidos clínicos. El resultado del
+9 cernimiento no sustituirá la confirmación diagnóstica ni la adjudicación de una
+10 reclamación ocupacional.
+11 Artículo 4.- Reducción de exposiciones.
+12 El Negociado del Cuerpo de Bomberos y los municipios cubiertos adoptarán
+13 protocolos escritos, proveerán los recursos necesarios y capacitarán al personal al
+14 ingresar y, como mínimo, anualmente. Los protocolos atenderán protección
+15 respiratoria durante las tareas con riesgo de exposición, descontaminación en la escena
+16 cuando sea operacionalmente seguro, manejo y transporte del equipo contaminado,
+17 limpieza conforme a las especificaciones del fabricante, separación de áreas limpias y
+18 contaminadas, control de emisiones diésel en estaciones y documentación de
+19 incidentes con exposición. Cada patrono conservará el historial ocupacional y
+20 facilitará copia al personal que lo solicite. Los protocolos se ajustarán a las normas de
+21 seguridad y salud ocupacional aplicables.
+22 Artículo 5. – Confidencialidad y participación.
+
+5
+1 Los proveedores conservarán la información clínica separada de los expedientes
+2 de personal. El patrono no tendrá acceso a diagnósticos ni resultados individuales
+3 salvo autorización expresa del participante o mandato de ley. Ninguna persona sufrirá
+4 represalias ni perderá acceso a la presunción por rechazar una evaluación o prueba
+5 voluntaria. El Departamento de Salud publicará únicamente datos agregados y
+6 protegerá contra la reidentificación, incluso mediante la supresión de cifras pequeñas
+7 cuando corresponda. El Negociado facilitará al Departamento de Salud y a la CFSE,
+8 dentro de los límites legales aplicables, los datos de exposición necesarios para el
+9 programa o para adjudicar una reclamación.
+10 Artículo 6.- Presunción refutable de origen ocupacional.
+11 En toda reclamación presentada conforme a la Ley Núm. 45 de 18 de abril de 1935,
+12 según enmendada, se presumirá que el mesotelioma, el cáncer de vejiga o el cáncer de
+13 pulmón diagnosticado por un médico autorizado a ejercer se originó en el servicio
+14 cuando la persona acredite al menos cinco años acumulados de funciones cubiertas
+15 con exposición ocupacional y el diagnóstico ocurra durante el servicio o dentro de los
+16 diez años siguientes al cese de dichas funciones. El historial de servicio podrá
+17 acreditarse mediante expedientes oficiales u otra evidencia confiable de funciones y
+18 exposición cuando aquellos no estén disponibles. La CFSE podrá refutar el nexo
+19 ocupacional mediante preponderancia de la prueba individualizada. Esta presunción
+20 se limita al nexo causal y no altera los demás requisitos para recibir prestaciones.
+21 Quien no cualifique para la presunción podrá acreditar el origen ocupacional de
+22 cualquier cáncer mediante el procedimiento ordinario. La CFSE, en consulta con el
+
+6
+1 Departamento de Salud, reevaluará cada dos años, con base en la evidencia científica,
+2 la lista y los criterios aplicables y remitirá sus recomendaciones a la Asamblea
+3 Legislativa.
+4 Artículo 7. – Informe, financiamiento e implantación.
+5 Dentro de ciento ochenta días desde la aprobación, el Departamento de Salud, en
+6 coordinación con las demás entidades responsables, adoptará la reglamentación y
+7 remitirá a la Asamblea Legislativa un plan de implantación y una proyección fiscal
+8 que incluya evaluaciones, seguimiento, equipo, infraestructura y gastos
+9 administrativos. Las entidades identificarán en sus peticiones presupuestarias los
+10 recursos necesarios para cumplir con esta Ley y podrán utilizar asignaciones
+11 disponibles y fondos federales elegibles según sus respectivos términos. El programa
+12 comenzará a ofrecer servicios dentro de los doce meses siguientes a la aprobación.
+13 Artículo 8.- Separabilidad.
+14 Si un tribunal competente invalida una disposición de esta Ley, la sentencia se
+15 limitará a la disposición afectada y las demás conservarán su vigencia.
+16 Artículo 9. — Vigencia.
+17 Esta Ley comenzará a regir inmediatamente después de su aprobación. La
+18 presunción del Artículo 6 aplicará a reclamaciones presentadas a partir de esa fecha,
+19 sujetas a los términos legales de presentación. No reabrirá determinaciones finales y
+20 firmes.

@@ -1,0 +1,131 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 5ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. del S. 699
+17 de diciembre de 2026
+Presentada por la señora Soto Aguilú
+Referida a
+RESOLUCIÓN
+Para ordenar a la Comisión de Ciencia, Tecnología e Inteligencia Artificial del Senado de
+Puerto Rico realizar una investigación sobre los preparativos, mecanismos de
+implantación, accesibilidad y seguimiento de la Ley 116-2026, denominada “Ley de
+Transparencia y Derecho a la Interacción Humana en Servicios Públicos Asistidos por
+Inteligencia Artificial”; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Ley 116-2026, aprobada el 18 de junio de 2026, dispone que las personas sean
+informadas cuando determinados servicios gubernamentales se prestan mediante
+sistemas automatizados o inteligencia artificial y reconoce el derecho a solicitar
+intervención humana. El reconocimiento normativo exige decisiones operacionales:
+identificar los canales afectados, diseñar avisos comprensibles y establecer cómo se
+transfiere una solicitud a personal responsable.
+Un ciudadano que recurre a un portal gubernamental para solicitar información o
+tramitar un servicio puede no distinguir entre una respuesta preparada por personal de
+una agencia y otra generada por un sistema automatizado. Esa diferencia importa cuando
+la respuesta contiene instrucciones sobre documentos, plazos o vías de revisión. La Ley
+116-2026 procuró atender precisamente la transparencia de esa interacción y el acceso a
+asistencia humana. La investigación propuesta no pretende recrear ese derecho, sino
+conocer cómo se ha integrado a los canales operacionales de las agencias obligadas.
+
+2
+El Artículo 5 de la Ley 116-2026 asignó a Puerto Rico Innovation and Technology
+Service (PRITS) la creación de mecanismos reglamentarios dentro de ciento ochenta (180)
+días contados desde su aprobación. La investigación distinguirá el período de
+implantación de las obligaciones exigibles según la fecha en que se practiquen las
+diligencias. Corresponde solicitar el expediente de actuaciones realizadas, los
+instrumentos adoptados y, cuando proceda, las razones documentadas de cualquier
+obligación pendiente, sin presumir incumplimientos.
+La implementación de la ley requiere distinguir tres momentos: el diseño de los
+mecanismos reglamentarios que corresponden a PRITS, la incorporación de
+procedimientos institucionales por las agencias y la experiencia real de las personas que
+solicitan asistencia humana. Un aviso visible puede satisfacer parcialmente una
+obligación informativa, pero no demuestra que el usuario obtiene una respuesta dentro
+de un procedimiento comprensible. De igual forma, un canal telefónico disponible en
+papel puede resultar insuficiente si no ofrece accesibilidad razonable o no registra el
+trámite recibido.
+La calidad de la transición a atención humana no se determina únicamente por la
+existencia de un botón o una opción telefónica. Debe examinarse cómo operan los canales
+disponibles, cómo se atienden errores de interpretación en español y qué alternativas
+existen para personas con impedimentos o con conectividad limitada. Esos asuntos
+pueden medirse mediante guías, registros agregados de servicio y pruebas
+institucionales que respeten los expedientes individuales.
+La Comisión podrá examinar inventarios de servicios automatizados, documentación
+de las medidas adoptadas, procedimientos de escalamiento, registros agregados de
+solicitudes y los mecanismos de corrección de información errónea. Será pertinente
+evaluar la calidad de las instrucciones en español y las garantías de acceso para personas
+con impedimentos, sin convertir la investigación en una inspección de expedientes
+individuales. También deberá diferenciar recomendaciones voluntarias de los requisitos
+directamente exigibles por la Ley 116-2026.
+
+3
+La investigación se circunscribe a la implantación de esta ley y a la función rectora de
+PRITS. No propone establecer un nuevo régimen general de gobernanza de IA ni atribuir
+potestades adicionales de adjudicación a la Comisión. Su resultado deberá diferenciar los
+hitos cumplidos, las acciones pendientes y las recomendaciones administrativas
+compatibles con las facultades de las agencias.
+La rendición de cuentas exige evaluar actuaciones comprobables y respetar los
+términos legales aplicables al momento de cada diligencia. Por tanto, la resolución evita
+presumir incumplimiento por el solo transcurso del tiempo y solicita identificar
+reglamentos, órdenes, directrices, actuaciones realizadas y asuntos aún pendientes, con
+la correspondiente explicación institucional. La finalidad es ofrecer al Senado una
+evaluación precisa sobre la implantación de un derecho ya reconocido, con propuestas
+de seguimiento compatibles con las competencias de PRITS y de cada agencia.
+RESUÉLVESE POR EL SENADO DE PUERTO RICO:
+1 Sección 1.- Se ordena a la Comisión de Ciencia, Tecnología e Inteligencia Artificial del
+2 Senado de Puerto Rico realizar una investigación sobre los preparativos, mecanismos de
+3 implantación, accesibilidad y seguimiento de la Ley 116-2026, denominada “Ley de
+4 Transparencia y Derecho a la Interacción Humana en Servicios Públicos Asistidos por
+5 Inteligencia Artificial”, de conformidad con sus facultades reglamentarias.
+6 Sección 2.- La investigación se circunscribirá a los siguientes asuntos:
+7 (a) Obtener la cronología de reglamentación, circulares, guías, inventarios y otras
+8 actuaciones de PRITS relacionadas con la implantación de la Ley 116-2026.
+9 (b) Identificar las agencias y corporaciones públicas que utilizan asistentes virtuales,
+10 canales automatizados u otros sistemas comprendidos por el ámbito de dicha Ley.
+
+4
+1 (c) Determinar cómo se advierte al ciudadano sobre la utilización de sistemas
+2 automatizados y cómo se garantiza una opción efectiva de atención humana.
+3 (d) Evaluar pruebas de accesibilidad, funcionamiento en español, registro de errores
+4 y procedimientos de transferencia de casos a representantes humanos.
+5 (e) Examinar las necesidades de personal, recursos tecnológicos y orientaciones
+6 administrativas para el cumplimiento oportuno de la Ley.
+7 (f) Examinar los indicadores institucionales de seguimiento y atención de
+8 reclamaciones que existan, sin solicitar información personal protegida de usuarios.
+9 Sección 3.- La Comisión podrá solicitar a PRITS, a las agencias y a las corporaciones
+10 públicas comprendidas en la Ley 116-2026 copias de guías, reglamentos adoptados o
+11 propuestos, calendarios de implantación, inventarios institucionales de canales
+12 automatizados, protocolos de atención humana y estadísticas agregadas. Toda solicitud
+13 distinguirá obligaciones ya exigibles de términos de implantación todavía no vencidos.
+14 Sección 4.- Dentro de los límites de la encomienda, la Comisión podrá celebrar vistas
+15 públicas o ejecutivas, solicitar memoriales, citar comparecientes y requerir documentos
+16 mediante los procedimientos autorizados por el Reglamento del Senado de Puerto Rico,
+17 respetando los privilegios, las garantías procesales y la legislación aplicable.
+18 Sección 5.- Toda diligencia protegerá los datos personales y los documentos
+19 confidenciales conforme a derecho. Las solicitudes dirigidas a entidades federales y a
+20 personas o instituciones privadas se canalizarán conforme a la jurisdicción y los
+21 mecanismos de cooperación legalmente disponibles. La presente Resolución no autoriza
+22 a sustituir procedimientos adjudicativos ni a divulgar información privilegiada.
+
+5
+1 Sección 6.- El informe final identificará disposiciones implantadas, obligaciones
+2 pendientes según su término y barreras administrativas documentadas; expondrá la
+3 evidencia recibida, sus límites y las recomendaciones legislativas o administrativas que
+4 correspondan. La Comisión no adjudicará controversias individuales ni atribuirá
+5 infracciones legales sin la prueba y el procedimiento correspondientes.
+6 Sección 7.- La Comisión rendirá al Senado de Puerto Rico un informe preliminar
+7 dentro de noventa (90) días contados desde la aprobación de esta Resolución, con
+8 diligencias efectuadas, fuentes consultadas y asuntos pendientes. Rendirá su informe
+9 final dentro de ciento ochenta (180) días contados desde esa aprobación, con los hallazgos
+10 y recomendaciones sobre los asuntos delimitados en la Sección 2. Si no puede completar
+11 la investigación dentro del término, solicitará al Senado la prórroga correspondiente.
+12 Sección 8.- Esta Resolución comenzará a regir inmediatamente después de su
+13 aprobación.
