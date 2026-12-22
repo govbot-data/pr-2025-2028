@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     },
     {
@@ -190,11 +190,11 @@
       "organization_id": null
     },
     {
-      "name": "Marially  Gonz\u00e1lez Huertas",
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS0203",
-  "title": "Para a\u00f1adir un nuevo inciso (r) en el Articulo 3 de la Ley 17'2017, conocida como \"Ley\npara la Promoci\u00f3n de Puerto Rico como Destino\", con el prop\u00f3sito de establecer que,\ncomo parte de sus estrategias, la Corporaci\u00f3n para la Promoci\u00f3n de Puerto Rico\ncomo Destino, podr\u00eda desarrollar iniciativas dirigidas a mercadear a Puerto Rico,\ncomo un destino acad\u00e9mico o de turismo culinario, deportivo y recreativo, cultural,\nm\u00e9dico, de naturaleza y aventura, de lujo y de convenciones, entre otros; y para\notros fines relacionados.",
+  "title": "Para a\u00f1adir un nuevo inciso (s) en el Art\u00edculo 3 de la Ley 17-2017, seg\u00fan enmendada, conocida como \"Ley para la Promoci\u00f3n de Puerto Rico como Destino\", con el prop\u00f3sito de establecer que, como parte de sus estrategias, la Corporaci\u00f3n para la Promoci\u00f3n  de  Puerto  Rico como Destino,  podr\u00e1  desarrollar  iniciativas dirigidas a mercadear a Puerto Rico, como un destino acad\u00e9mico o de turismo culinario, deportivo y recreativo, cultural, medico, de naturaleza y aventura, de lujo y de convenciones, entre otros; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -258,6 +258,16 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:15Z"
       }
+    },
+    {
+      "description": "Ley 254-2026",
+      "date": "2026-12-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T12:17:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -267,22 +277,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Rafael   Santos Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "\u00c1ngel   Toledo L\u00f3pez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
       "organization_id": null
     },
     {
@@ -299,6 +293,22 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rafael   Santos Ortiz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "\u00c1ngel   Toledo L\u00f3pez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
       "organization_id": null
     }
   ],
@@ -402,6 +412,17 @@
       ],
       "date": "2026-11-16",
       "classification": ""
+    },
+    {
+      "note": "Ley 254-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152841/Ley 254-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -420,7 +441,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:15Z",
+    "logs_latest_update": "2026-12-22T12:17:58Z",
     "text_extraction_latest_update": "2026-12-12T20:47:37.272324Z",
     "text_extraction_from_logs_update": "2026-12-07T16:35:15Z"
   }

@@ -228,11 +228,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos",
+      "name": "Carmelo  R\u00edos Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
+      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
       "organization_id": null
     },
     {
@@ -244,19 +244,19 @@
       "organization_id": null
     },
     {
+      "name": "Wilmer  Reyes Berr\u00edos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
+      "organization_id": null
+    },
+    {
       "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmelo  R\u00edos Santiago",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
       "organization_id": null
     }
   ],

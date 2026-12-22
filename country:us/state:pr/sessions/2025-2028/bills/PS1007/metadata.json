@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS1007",
-  "title": "Para a\u00f1adir un nuevo inciso (i) al Art\u00edculo 2.003 de la Ley 107-2020, seg\u00fan\nenmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, con el prop\u00f3sito de\nincluir la Oficina de Iniciativas Comunitarias y de Base de Fe entre las unidades\nadministrativas de la estructura b\u00e1sica organizacional de cada municipio, con el fin\nde fortalecer la cooperaci\u00f3n y coordinaci\u00f3n entre el gobierno municipal y estas\nentidades para promover el bienestar y desarrollo econ\u00f3mico de nuestras\ncomunidades, crear conciencia social, fomentar el desarrollo de valores y la sana\nconvivencia social; y para otros fines relacionados.",
+  "title": "Para enmendar el Art\u00edculo 2.003 del Cap\u00edtulo II de la Ley 107-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Municipal de Puerto Rico\", a fin de incluir la Oficina de Iniciativas Comunitarias y de Base de Fe entre las unidades administrativas de la estructura b\u00e1sica organizacional de cada municipio, con el prop\u00f3sito de fortalecer la cooperaci\u00f3n y coordinaci\u00f3n entre el gobierno municipal y estas entidades; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -312,6 +312,16 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:16Z"
       }
+    },
+    {
+      "description": "Ley 256-2026",
+      "date": "2026-12-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T12:17:57Z"
+      }
     }
   ],
   "sponsorships": [
@@ -435,6 +445,17 @@
       ],
       "date": "2026-11-16",
       "classification": ""
+    },
+    {
+      "note": "Ley 256-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160191/Ley 256-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -453,7 +474,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:16Z",
+    "logs_latest_update": "2026-12-22T12:17:57Z",
     "text_extraction_latest_update": "2026-12-12T20:56:54.906874Z",
     "text_extraction_from_logs_update": "2026-12-07T16:35:16Z"
   }

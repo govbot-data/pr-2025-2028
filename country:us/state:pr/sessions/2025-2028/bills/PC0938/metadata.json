@@ -342,15 +342,27 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:17Z"
       }
+    },
+    {
+      "description": "Veto de Bolsillo",
+      "date": "2026-12-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T12:17:59Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     },
     {
@@ -362,11 +374,11 @@
       "organization_id": null
     },
     {
-      "name": "Luis J. Jim\u00e9nez Torres",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],
@@ -521,7 +533,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:17Z",
+    "logs_latest_update": "2026-12-22T12:17:59Z",
     "text_extraction_latest_update": "2026-12-12T21:21:53.475528Z",
     "text_extraction_from_logs_update": "2026-12-07T16:35:17Z"
   }

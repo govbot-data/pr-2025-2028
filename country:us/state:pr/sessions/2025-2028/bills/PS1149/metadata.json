@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS1149",
-  "title": "Para enmendar el inciso 2 de la Secci\u00f3n 9.1 del Art\u00edculo 9 de la Ley 8-2017, seg\u00fan \nenmendada, conocida como \u201cLey para la Administraci\u00f3n y Transformaci\u00f3n de los \nRecursos Humanos en el Gobierno de Puerto Rico\u201d, a los fines de flexibilizar el uso \nde la licencia por enfermedad mediante una licencia especial a ser solicitada por el \nempleado en situaciones de tratamiento prolongado relacionado a sus hijos o hijas, \nas\u00ed como de personas de edad avanzada o con impedimentos dentro de su n\u00facleo \nfamiliar, personas bajo su custodia o tutela legal, o personas que convivan bajo el \nmismo techo; y para otros fines relacionados.",
+  "title": "Para enmendar el inciso 2 de la Secci\u00f3n 9.1 del Art\u00edculo 9 de la Ley 8-2017, seg\u00fan enmendada, conocida como \"Ley para la Administraci\u00f3n y Transformaci\u00f3n de los Recursos Humanos en el Gobierno de Puerto Rico\", a los fines de flexibilizar el uso de la licencia por enfermedad mediante una licencia especial a ser solicitada por el empleado en situaciones de tratamiento prolongado relacionado a sus hijos o hijas, as\u00ed como de personas de edad avanzada o con impedimentos dentro de su n\u00facleo familiar, en el cuarto grado de consanguinidad y segundo de afinidad, personas bajo su custodia o tutela legal, o personas que convivan bajo el mismo techo; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -236,57 +236,19 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:16Z"
       }
+    },
+    {
+      "description": "Ley 257-2026",
+      "date": "2026-12-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T12:17:56Z"
+      }
     }
   ],
   "sponsorships": [
-    {
-      "name": "Migdalia   Padilla Alvelo",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jeison  Rosa Ramos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Ada   \u00c1lvarez Conde",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Wanda  Soto Tolentino",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Gregorio  Mat\u00edas  Rosario",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
-      "organization_id": null
-    },
     {
       "name": "Brenda   P\u00e9rez Soto",
       "classification": "primary",
@@ -304,6 +266,14 @@
       "organization_id": null
     },
     {
+      "name": "Ada   \u00c1lvarez Conde",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
+      "organization_id": null
+    },
+    {
       "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
@@ -312,11 +282,51 @@
       "organization_id": null
     },
     {
+      "name": "Wanda  Soto Tolentino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Migdalia   Padilla Alvelo",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeison  Rosa Ramos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gregorio  Mat\u00edas  Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],
@@ -398,6 +408,17 @@
       ],
       "date": "2026-11-05",
       "classification": ""
+    },
+    {
+      "note": "Ley 257-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160767/Ley 257-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -416,7 +437,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:16Z",
+    "logs_latest_update": "2026-12-22T12:17:56Z",
     "text_extraction_latest_update": "2026-12-12T20:48:04.041838Z",
     "text_extraction_from_logs_update": "2026-12-07T16:35:16Z"
   }
