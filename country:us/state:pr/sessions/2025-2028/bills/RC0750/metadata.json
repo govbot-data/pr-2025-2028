@@ -112,7 +112,8 @@
     "text_extraction_latest_update": "2026-08-17T12:20:34.010531Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
-      "checked_at": "2026-12-07T18:01:55.417209Z"
+      "checked_at": "2026-12-22T18:59:02.844671Z",
+      "from_logs_update": "2026-08-18T05:34:35Z"
     }
   }
 }
