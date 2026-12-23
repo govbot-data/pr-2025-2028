@@ -1,0 +1,108 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. del S. 704
+22 de diciembre de 2026
+Presentada por la señora Álvarez Conde
+Referida a
+RESOLUCIÓN
+Para ordenar a las Comisiones de Transportación, Telecomunicaciones, Servicios
+Públicos y Asuntos del Consumidor; y de Asuntos Municipales del Senado de Puerto
+Rico investigar el trámite de los boletos de tránsito expedidos por los cuerpos
+policiacos municipales, desde su expedición hasta su notificación al CESCO Digital,
+con el propósito de procurar el mejoramiento del sistema de transmisión y
+notificación de boletos municipales, facilitar el pago oportuno de multas y
+salvaguardar el debido proceso de los consumidores; y para fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La digitalización de los servicios gubernamentales debe facilitar el cumplimiento de
+las obligaciones de los ciudadanos y el ejercicio de sus derechos. Un conductor que recibe
+un boleto de tránsito y busca pagarlo debe poder localizarlo, confirmar el importe y
+conocer las alternativas disponibles para satisfacer la multa o solicitar su revisión. Si el
+boleto municipal tarda en aparecer en CESCO Digital, la persona puede verse obligada a
+acudir a una oficina o a realizar múltiples intentos de pago. La demora también puede
+dificultar que aproveche un descuento, que aclare un error o que obtenga la información
+que necesita para solicitar revisión dentro del término aplicable. Para los municipios, la
+
+2
+falta de confirmación sobre el estado de un boleto dificulta verificar qué se remitió, qué
+se pagó y qué ingresos corresponde conciliar.
+El Artículo 23.05 de la Ley 22-2000, según enmendada, conocida como la “Ley de
+Vehículos y Tránsito de Puerto Rico”, dispone la coordinación entre el Departamento de
+Transportación y Obras Públicas (DTOP) y los cuerpos que expiden boletos. Su inciso (f)
+contempla acuerdos con los municipios y consorcios interesados para modernizar la
+expedición, el registro, el cobro y la auditoría de remesas. Cuando se ha delegado el cobro
+municipal de infracciones a ordenanzas conforme a ese inciso, el boleto impagado puede
+remitirse al DTOP para establecer el gravamen una vez transcurrido el plazo legal de
+treinta (30) días. Por ello, resulta pertinente examinar cómo facilitar la consulta del boleto
+y orientar al ciudadano sobre el mecanismo de pago correspondiente desde su
+expedición, respetando las reglas aplicables a la inscripción del gravamen.
+La Ley 29-2026 enmendó la Ley 22-2000 para requerir que la aplicación móvil incluya
+las multas expedidas y que se notifique por CESCO Digital u otro sistema digital
+autorizado a quienes estén registrados y hayan consentido recibir notificaciones
+electrónicas para esos fines. La investigación permitirá determinar cómo cumple el DTOP
+con ese mandato respecto de los boletos municipales y si el conductor dispone de
+información oportuna para pagar o ejercer sus derechos. La eficacia de este mandato
+depende, en buena medida, de la capacidad de los municipios y del DTOP para
+intercambiar información de manera oportuna y confiable.
+En su informe OC-25-77, publicado en mayo de 2025, la Oficina del Contralor
+documentó problemas históricos en la digitalización y el registro de multas en el Sistema
+DAVID del DTOP. Entre sus hallazgos, informó que, al 16 de agosto de 2019, el CESCO
+contaba con 543,711 multas sin corregir por $47,894,070. El informe examinó operaciones
+del período de enero de 2015 a junio de 2021. Aunque estos hallazgos corresponden a un
+período anterior, ponen de manifiesto la importancia de examinar la situación actual y
+obtener datos recientes que permitan comparar los trámites municipales y estatales e
+identificar dónde y por qué se producen las demoras.
+
+3
+Los Proyectos del Senado 1662, 1663 y 1664 proponen atender asuntos relacionados
+con los recargos, el debido proceso y la corrección de errores en las multas. Como
+complemento a estas iniciativas, la presente investigación se concentra en el trámite que
+transcurre desde que se expide un boleto municipal hasta que el conductor puede
+consultarlo y utilizar el canal de pago correspondiente. También examinará qué recursos
+y asistencia necesita cada municipio para transmitir los boletos y confirmar que fueron
+recibidos y procesados. A esos fines, el Senado de Puerto Rico entiende meritorio ordenar
+una investigación que permita identificar las deficiencias del sistema actual y formular
+recomendaciones dirigidas a agilizar la transmisión y notificación de los boletos
+municipales, facilitar el pago oportuno de las multas y salvaguardar el debido proceso
+de los consumidores.
+RESUÉLVESE POR EL SENADO DE PUERTO RICO:
+1 Sección 1.- Se ordena a las Comisiones de Transportación, Telecomunicaciones,
+2 Servicios Públicos y Asuntos del Consumidor; y de Asuntos Municipales del Senado de
+3 Puerto Rico realizar una investigación sobre el trámite de los boletos de tránsito
+4 expedidos por los cuerpos policiacos municipales, desde su expedición hasta su
+5 notificación al CESCO Digital. La investigación incluirá, sin limitarse a, los siguientes
+6 asuntos:
+7 (a) los procesos y acuerdos vigentes para la transmisión, registro, notificación y cobro
+8 de los boletos municipales, incluido el cumplimiento de la Ley 29-2026;
+9 (b) las causas de las demoras, si alguna, en la transmisión y notificación de boletos,
+10 mediante una comparación de los trámites municipales y estatales durante los
+11 últimos veinticuatro (24) meses;
+
+4
+1 (c) los recursos, costos y alternativas para integrar y mejorar los sistemas municipales
+2 de expedición y transmisión electrónica de boletos al DTOP y a CESCO Digital; y
+3 (d) el efecto de las demoras sobre el pago oportuno, los descuentos, los recargos y el
+4 debido proceso de los consumidores, así como las medidas administrativas,
+5 tecnológicas y legislativas necesarias para atenderlo.
+6 Sección 2.- Para cumplir con lo dispuesto en esta Resolución, las Comisiones podrán
+7 celebrar vistas públicas y oculares; citar a funcionarios y testigos; y requerir información,
+8 documentos y datos al Departamento de Transportación y Obras Públicas, a la Directoría
+9 de Servicios al Conductor, a la Policía de Puerto Rico, a los municipios y a cualquier otra
+10 entidad pública o privada que estimen pertinente, conforme a las facultades que les
+11 confieren el Reglamento del Senado y el Código Político de Puerto Rico.
+12 Sección 3.- Las Comisiones rendirán al Senado de Puerto Rico un informe que contenga
+13 sus hallazgos, conclusiones y recomendaciones, incluidas las acciones legislativas y
+14 administrativas que estimen necesarias, dentro de los noventa (90) días siguientes a la
+15 aprobación de esta Resolución.
+16 Sección 4.- Esta Resolución entrará en vigor inmediatamente después de su
+17 aprobación.

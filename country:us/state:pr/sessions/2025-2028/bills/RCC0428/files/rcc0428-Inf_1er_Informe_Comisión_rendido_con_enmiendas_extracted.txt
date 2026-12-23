@@ -1,0 +1,2253 @@
+Title: 
+Official Title: 
+Source: versions - 1er Informe Comisión rendido con enmiendas
+Media Type: application/pdf
+Extracted With: PyMuPDF
+Extractor Version: PyMuPDF 1.26.5
+Large Document: 52 pages, 33201679 bytes -- over govbot's full-read limit (300 pages or 20000000 bytes): text read page by page with one tool; not checked for struck-through (deleted) words.
+
+================================================================================
+
+ORIGINAL
+GOBIERNO DE PLIERTO RICO
+20'-. Asamblea
+I.egislativa
+5h.Sesi6n
+Ordinaria
+INFORME POSITIVO
+AL SENADO DE PUERTO RICO:
+ALCANCE DE LA MEDIDA
+La Resoluci6n Conjunta de la Cdmara 428 (R. C. de la C. 428) tiene como prop6sito
+ordenar a la Autoridad de Energia El6ctrica de Puerto Rico (AEE), la Autoridad para
+las Alianzas Priblico-Privadas de Puerto Rico (AAPP), la Autoridad de los Puertos de
+Puerto Rico (AP) y cualquier otra entidad o instrumentalidad priblica concemida, a
+iniciar inmediatamente los procedimientos legales y administrativos necesarios para
+cancelar los contratos que mantienen con NFEnergia LLC correspondiente aI
+suminisko de gas natural y la exclusividad de uso en los Muelles A y B en el sector
+portuario de Puerto Nuevo en la Bahia de San Juan, asi como cualquier acuerdo
+suplementario relacionado a dichos contratosi y para otros fines relacionados.
+ANALISIS DE LA MEDIDA
+4
+PAc. 1
+f /dediaemure de2026
+I-a Comisi6n de Gobiemo del Senado de Puerto Rico, previo estudio y
+consideraci6n de la Resoluci6n Conjunta de la Cdmara t128, recomienda a este Alto
+Cuerpo su aprobaci6n con enmiendas.
+I. 
+ANTECEDENTES coNTRAcruALEs
+Del examen del expediente legislativo surge que la controversia objeto de la
+presente medida comprende dos relaciones contractuales independientes, a saber, el
+contrato de suministro de gas natural suscrito entre la AEE y NFEnergia LLC y el
+contrato de arrendamiento otorgado entre esta dltima y la Autoridad de los Puertos
+para el uso de determinadas instalaciones en los muelles A y B de Puerto Nuevo.
+
+
+INFoRI,E Pffinvo I R C. DB rA C.426 I Cor,osON DE GoBmNo
+A. Er cls gw u AEE NoMN6 y lr,s oBrrcAcroNEs OUE Asunflo NFENERGIA
+L. El4 de diciembre de 2025, la AEE, como compradora, y NFEnergia LLC, como
+vendedora, otorgaron el contrato de suministro de gas (Gas Sales Agreement o GSA),
+registrado con el nrim. 2026G00@7.1
+2. El t6mrino original del GSA vence el4 de diciembre de 2032, salvo ternrinaci6n
+anticipada confornre al articulo 17.2
+3. Ia secci6n n.l3(b) reserya a la AAPP, a su suceeota en inter€s o a su
+rePresentante designado la facultad de exigir el cumplimimto del contrato frente a la
+vendedora: "shall have the sole authority to orforce this Agreemmt against Seller,,.s
+4. Las partes delimitaron las fuentes del derecho de terminaci6n: "The only rights
+of the Parties to terminate this Agreement are as set forth in Sections 7.4.6, 7.7.4, 17.9,
+Article 17 and Section 22.1.12."r
+5. Ia cantidad total de gas que la AEE nomina para el primer mes de cada
+calendario trimestral de enkegas (NDS) vincula a las partes: "the aggregate Gas
+quantity set forth in the NDS for the relevant Month (the "Scheduled Monthly
+Quantity") shaU be binding".s
+6. Si NFEnergia sabe o tiene base razonable para creer que no podrd entregar todo
+o parte del volumen mensual programado al ritmo horario convenido, debe avisar a la
+AEE: "it will promptly notify Buyer in advance of sudr failure to deliver".6
+I Cas Sal* Agreenczt, AEE y NFEnergh L[.C, curtrato nim. m?:6ffi97 (4 de aweqbre de 2025),
+comparecencias (1) y (2) p6g. 1. ("This A$e€mmt is made as of the 4th day of December 2025,,).
+Complaint/or Declarutory anrl Injunctioe Reli{, P.R. Elec. Pruer Auth. o. NFEncrgta LtC, ndm. 3:26cv-
+01621-MAI (D.P.R), ECF nrlrr. I (28 de septieurbrc de ZO25l,l\ png.1. (,,This is an action to enforce
+Section 22.12 of tlre Gas Sales Agreenmt dated December { 2025, OCPR No. 2026<ffi2").
+2 G:ns Sabs Agrentezt, AEE y NFEnergfa LI.C, contato n{m.2V26<ffi7 (4 de dicierrbre de 208), $
+3.1.f, p6g. 15. ('not later than December 4 2032, unless t€mrinated earlier in accordance with
+termination provisions of Artide 17").
+3 C*s Sales Agrema*, g 2:2.13b), fig. 44. ('slull have the sole authority to er:force this Agfeement
+agairst Seller").
+I Gas Sala Agrenent, S 12.3.2, p6g. 35. ("The only rights of tlre Parties to Erminate this A$e€ur€nt arc
+as set forth in Sections 1.4.6 7.1.4, 11.9, futicle 17 and Section 22.1.12.")
+s Gts Sala Ageemmt, $ 4.2.7(i), pdg.17. (Witr respect to Month M, the atgregate cas quantity set
+forth in the NDE for the relevant Month [...] ahall be binding.")
+t Gas Solrls Agqmca, g a.a.l, ptg. 19. ("it will promptly notify Buyet in advance ot such failure to
+deliver").
+PAc. 2
+
+
+INFoRME Fosmvo I R. C. DE lA C.428 | Cor\f,sroN DE C,oBERNo
+7. La secci6n 4.4.3 calcula el pago por falta de entrega (Deliver-or-pay o Dop)
+sobre el volumen faltante y la diferencia positiva mtre el precio del combustible
+sustituto y el precio contractual del gas, con los ajustes por costos y ahoros que
+especifi ca la cl6usula.T
+8. Para una falta de entrega sin excusa contractual, la secci6n 1.2.4.2 dispone que
+los dafros de la secci6n 4.4.3 y el derecho de terrrinaci6n de la secci6n 17.1(v) ,,shall be
+Buyer's sole and exclusive remedies".a
+9. [a secci6n 17.1(v) fija el umbral de falta de entrega que faculta a la compradora
+a terminar el conbato: "if Seller fails to make available fifty percent (50o/o) of the Gas set
+forth in the NDS covering any twelve (12) month period, except to the extent such
+failure is otherwise excused pursuant to the terms of this Agreement".r
+10. La secci6n 17.1,(ii) contempla como causa de terminaci6n que una suma vencida
+y pagadera a la AEE perrnanezca impagada veinte dias laborables despu€s de que la
+AEE curse a NFEnergia el aviso de impago.ro
+i.L. La secci6n 12.5 limita la responsabilidad de cada parte a gr10 millones por afro
+contractual, sujeto al limite agregado de 9200 millones y a las excepciones que la propia
+disposici6n establece.u
+12. La secci6n 17.1(iii) reconoce como causa de terminaci6n el agotamiento de un
+limite de responsabilidad de la vendedora: "rt any limitation on liability on the Seller
+is exhausted in any Contract Yeaf' -12
+7 Gas Sales Agrmnmt, g 4.4.3, p{gs 1F20. (-The DoP Payment, will be a liquidated damage in an
+amount equal to the DoP Quantity, multiplied by the positive difference of (a) the actual, documented
+price paid by Buyer [...] less (b) Ore Gas Price.")
+E Cas Sales Ageenent, g 12.4.2, pAg. ?3. ("slull be Buyer's sole and exclusive remedies.,).
+e Gas Salcs Agrament, $ 77 .7(v), peg. B. ("if Seller fails to make available fiIty percent (50"/") of the Gas
+set forth in the NDS covering any twelve (12) month period, except to the extent such failure is
+otherwise excused pu$uant to the terns of this Agreemenf,).
+r0 Gas Sdrs Agreemmt, $ 77.7(n), peg,. 33. ("such paym.mt remains unpaid after twmty (20) Business
+Days after a Non-Payment Notic€ is given to Seller by Buyer,,).
+u Gcs Sales Agreemmt, g 12.5, pdgs. 2A-29. (two hundred million Dollars (USg200,000,000) in tfp
+agSregate for the Contract Period [...] forty million Dollars (USg40,0m,000) each Contract year,,).
+12 Gas salrs Ageencnl, $ 17.1(iii), p{g. 3i}. ("if any Iimitaticr ur liability on the seller is exhausted in
+any Contract Year").
+PAc. 3
+
+
+IN?ofll,c PNrIvo I R. C. DE L^ C.428 | Cor\,trsoN DE GoBGR.r{o
+PAc. 4
+13. Para las obligaciones materiales de la vendedora que no est6n comprendidas
+en otra causal de la secci6n 17.1, el inciso (vi) concede diez dfas laborables desde el
+aviso escrito para subsanar el incumplimiento. Si la subsanaci6n no es razonablemente
+posible en ese plazo, exige que se inicim con prontitud y prosigan con rliligencia las
+gestiones de cumplimiento hasta completarlas en treinta dias o en el plazo mayor que
+la vendedora demuestre razonablemente necesario.l3
+14. El pdrrafo inicial de la secci6n 17.1 exige a la compradora un aviso de
+terminaci6n con al menos veintiocho dlas de antelaci6n, "specifying in reasonable
+detail the nature of such termination event", y condiciona la terminaci6n a que la
+vendedora no subsane la causa durante ese periodo.la
+15. La secci6n 19.1.4 del GSA dispone: "Any notice of breadr of this Agreement,
+failure to make due payment, or failure to post credit support shall not be effective if
+sent by elechonic mail."ts
+16. La parte que pretenda acogerse a la fuerza mayor debe notificar el evento a la
+otra parte "as soon as reasonably practicable after it becomes aware of the occurrence
+of a Force Majeure event".16
+1.7. La secci6n 1.1.9 permite a cualquiera de las partes terminar el GSA mediante
+aviso escrito si un evento de fuerza mayor le impide o retrasa el cumplimiento de sus
+obligaciones por al menos ciento ochenta dias consecutivos desde que ocurri6 el
+evento.17
+18. Si la vendedora deja de entregar gas confomre a la secci6n 4.4.1. o declara fuerza
+mayor, la secci6n 22.12.1 dispone que "Seller will enter into tolling arrangements,
+consistent with the terms set forth in Schedule 5, permitting Buyer to deliver third-
+party LNG to Sellels Facilities".lt
+tt Gas Sales Agreeman, S 17.1(vi), peg. 33. ("prompdy courmence or therrafter continue diligent efforb
+to cure such failure").
+L. Ga Sales Ayeemml, $ 17.1, p6rrafo inicial, p6g. 33. ("by notice to Seller of not less than twenty-right
+(2E) Days, specifying in reasonable detail the nature of such temination everr(,).
+ts Gqs Sal6 Agrenent, g 19.1.4, pfig.37. ('Any notice of breach of this Agreeurent, failure to male due
+payment, or failurc to post credit support shall not be effective if s€nt by electronic mail")
+ti Gas Sales Ageemqt, $$ 11.4 y 11.4.1, p ets.26-27. (" as wonas reasonably practicable after it becomes
+aware of the occurence of a Force Majeure everrt").
+tz C'as Sabs Agreenmt, $ 77.9, p69,.27. ("for a period of one hundred eighty (180) cursecutive Days or
+morc from the date on which the Force MaFurc event fi$t occurred, either Party shall have the right to
+terminate this Agreem€nf ).
+n Cas Sslfs Ageencnt, $ 22.7L1, peg. 4. ("Seller will mter into tolling arrangements, cqlsistent with
+the terms set forth in Schedule 5, pemrifting Buyer to deliver third-party LNG to Selle/s Facilities").
+
+
+(
+IrwRM! Posmvo I R C. DE lA C. 428 ICoT,trsIONDECoBTRNo
+19. El GSA dispone que todo acuerdo de acceso de terc€ros ya celebrado al amparo
+de la secci6n 22.12 subsistir6 tras la terminaci6n del contrato de suministro, conforme
+a sus propios t6rminos.le
+B. LAs EIITREGAS FALLIDAS LLEVARoN A L/\ AEE AL TRIBTJNAL
+20. En su orden de 2 de octubre de 2026, el Tribunal de Distrito de los Estados
+Unidos para el Distrito de Puerto Rico consign6 que las unidades 5 y 6 de la Central
+San |uan operaban con di6sel desde el 1.6 de septiembrc de 2026: "PREPA has been
+running San ]uan Units 5 and 5 on diesel since September '1,6,2026."N
+21. En su aviso de fuerza mayor de 21 de septiembre de 2025 relativo al buque
+Energos Princess, NFEnergia inform6: "Seller was unable to conduct its norrral
+operations with respect to the delivery of Gas to the Delivery Points since September
+17,2026.',21
+22. La 3PPO (Third-Party Procurement Office) inform6 que en sus cartas de 22 de
+septiembre de 2026 y 25 de septiembre de 2026 habia rechazado que se invocara la
+fuerza mayor basada en los incidentes de los buques Energos Princess y Amur River.z
+23. El 28 de septiembre de 2026, la AEE solicit6 al Tribunal de Distrito que ordenara
+a NFEnergia cumplir la secci6n 22.12 para permitir la enhada de gas de un tercero por
+las instalaciones de San ]uan.zs
+re Cfls Salfs Ag@nen' S 2..1?.4, peg. aa. ( Any Tolling Arrangement elrtered into pursuant to this
+Section 22.12 strall survive terrdnation of this Agreemmt and remain in full force and effect in
+accordance with its tems [...].")
+zo Ordm de 2 de ochrbre de 2026, P.R. Elec. Pourr Auth. t. NFEnogla LLC nrirm. 3:25-ot4762t-MAJ
+(D.P.R.), ECF nrtm. 18, peg. 6. ("PREPA has been running San Juan Units 5 and 5 on diesel since
+September 16, 2026.")
+,t NFEnergla, aviso de 21 de septiembre de 2025 sobre el Energoo Princess, inciso b, ("Impact qr
+Perfomrance"), p6g. 2 del aviso. ("Seller was unable to conduct its normal operations with respect to
+the delivery of Gas to the Delivery Poinc since September 17 , 2926j)
+2 3PPO, Response to NFE Letter of ftober 2, 2O26 - Sellet's Continuing Obligation to Deliver Gas
+under the Gas Sales Agreement [...] (2 de octubre de mzQ, pfig.2. ("the cirormstances described in
+NFE's notices of September 21, 2026 conceming the Energos Princess and the Amur River do not
+consdtute Force Maieure rmder Article U").
+ts Complaint fo Dechratory arul lnjunctioe Relifi, P.R. Elec. Poua Auth. o. NEEneryla ILC, nrim. 3:26cv-
+01521-MAJ (D.P.R), ECF nrtm. 1 (28 de septierrbre de2U26),14,pi8.2. ('requiring NFE to take the
+steps Section L1.72 a^d Sdedule 5 require so that PREPA can bring natural gas frocr a thid party
+through NFE s San luan faciJiIres.J
+P c.5
+
+
+INFoRME Po6[rvo I R C. Dc lr C. 4Zt I CorwsoN DE GoDERNo
+24. El 2 de octubre de 2026, el Tribtrnal de Distrito deneg6 sin perjuicio la solicitud
+de entredicho provisional e interdicto preliminar presentada m ese pleito: "the request
+for a Temporary Restraining Order and Preliminary Injunction at ECF No. 2 is
+DENIED WnHOUT PREIUDICE".24
+25. El 2 de octubre de 2026 NFEnergia condicion6 la reanudaci6n del suministro a
+que el Negociado de Energla de Puerto Rico revocara o enmendara su orden sobre la
+retmci6n de pagos y a que la AEE confirmara expresarnente que pagarla los balances
+pendientes seg6n los contratos de gas.E
+26. En su contestaci6n de 2 de octubre de 2026,1a 3PPO comunic6 a NFEnergia:
+"Seller's obligation to deliver Gas remains in firll force and effect, and 3PPO will
+enforce it."26
+27.E15 de octubre de 2026, New Forkess Energy Inc. inform6 que su unidad Fast
+LNG estaba fuera de servicio por una averia mecdnica: "the Company,s Fast LNG unit
+is offline, following a mechanical issue with the facility's gas turbine".27
+28. El 15 de octubre de 2026, Genera PR LLC (Gmera) inform6 al Negociado de
+Energia que NFEnergia habia dejado de poner a su disposici6n parte del gas
+nominado: "For the period of June tfuough September 202( Seller did not make
+available certain quantities nominated by Genera for such period.,,u
+2{ Orden de 2 de octubre de 2026, P.R. Elec. Pouer Auth. a. NEEnngla LIC n(m. 3:2&cv{1621-MAJ
+(D.P.R), ECF nrim. 1& parE IV, pAg. 7. ("te request for a Temporary ResEaining Order and
+Preliminary Iniunction at ECF No. 2 is DENIED WITHOUI PREITDICE.).
+5 NFEnergia, Puerto Rico Energy Bureaq Resolution and Order (Case No: NEpR-M-2020{001), carta
+de 2 de octubre de 2026, peg.3, pdrrafo que corrienza ("As a result of the above,,). (,FiEt the pREB
+must rerind or amend the Order [...] Second NFE requires PP.EPA to explicitly confirm that it r.iril pay
+outstanding balances as required under the GSAs.,,)
+26 3PPo, Response to NFE Letter of october 2, 2o26 - selle/s continuing obligation to Deliver Gas
+under the Gas sales Agreement [...] (2 de octubre de 2025), apartado ("sblter's obligation to Deliver Is
+unconditional Except as the Agreemmt Provides"). ("seller's obligation to deliver Gas retrrains in full
+force and effect, and 3PfrO will enforce it ,,)
+27 New Fortress Energy Inc., Form 8-K (5 de octubre de 2026), partida 8.01. ("the Company,s Fast LNG
+unit is offline, followhg a mechanical issue with the facility,s gas tubine,,).
+u Genera PR" Motion in Partial Compliance with Resolution and Order of September 25, 2026 and to
+Respond to Fourth Request for Inforaution, NEPR-MI-2020{001 (15 de octubre de 2026), rcspuesta
+4.7({, pe6. 16. ('For the p€dod of Jwre through Septeurber 202( Seller did not make available certain
+quantities nominated by Gmera for such p"riod.1
+PAc. 6
+
+
+INrcRlrE P6rlvo I R. C- DE L C. 428 I CorflsroN DB C,ofiEnNo
+29. En su mntestaci6n de 15 de octubre de 2026 Genera describi6 el tratamiento de
+las cantidades no mhegadas en las facturas recibidas: "Invoices received include a
+credit for the amounts not delivered. However, there's not a s€parate amount for a
+DoP payment."zr
+30. En su segunda demanda enmendada de 19 de octubre de 2026,1a AEE estim6
+en $45.8 millones los pagos por faltas de entrega bajo el GSA para el aflo contractual
+2026, con partidas hasta el 13 de octubre de 2026, sin incluir agosto de 2026.s
+31. La AEE atribuy6 a tres contratos anteriores al GSA, el NGSpA, el FSpA y el
+contrato de emergmcia, una partida distinta de $55,3 millones por sobrecostos de
+combustible de octubre de 2024 a octubre de 2025.3r
+32. Seg6n la ponencia de la AAPP, el 24 de octubre de 2026 la 3ppO emiti6 a
+NFEnergia trna notificaci6n formal de incumplimiento al amparo de la secci6n 17.1(vi)
+del GSA.32
+33. EI 28 de octubre de 2026, Genera inform6 al Negociado de Energia que la
+turbina de combusti6n CT 5 de San fuan estaba en servicio con di6sel "In sewice on
+Diesel".3
+a Gmen PR, Motion in Partial Compliance with Rcsolution and Order of Sqtember 25,2026 and to Fapond
+to Fourth REuest for lnfonution, NEPR-MI-2020-@07 (75 de octubre dc 2026), respucsta 4.7(a), pdg. 16.
+("Invoices received indude a credit for the amounts not delivered. However, therr's not a separate
+amount for a DoP paymmt.")
+s AEE Second Ammded Complaht and Dedaratory Judtmmt, P.R. Elec. Pmw Auth. o. NFEnergta
+LLC, nfm. 3:26cv{142}PAD-HRV (D.P.R), ECF nrim. 22 (19 de octubr€ de 2026), | 86, pe9. 40. ("The
+DoP Payments owed for Contract Year 2026 therefore total approximately $115,800,000 before August is
+counted [...]"). t^a demanda inicial y la primera demanda enmmdada alegaron sobrecostos de
+combustible superiores a $54,962,W.6 de octubr€ de 2024 a octubrc de 2025. Demanda de la AEE,
+niun. 3:25-cv-0142i (D.P.&), ECF nrim. 1 (30 de iunio de 2O%), I l, pdg. 2 Primera demanda
+emendada, n{m. 3:26-cv4l42LPAD (D.P.R), ECF n(m. 9 (21 de agosto d e 2026), I t, pegs.7-Z.
+31 AEE, Second Amended Complaint and Declaratory Judgm€nt, ECF nim. 22,l4Zy tabla, peg. ZO.
+("From October 2024 thmugh October 2025, NFE's accumulated delivery deficiencies rmder the three
+earlier contracts forced the San |uan and Palo Seco gmeration units to op€rate on diese! at excess fuel
+costs totaling approximately S55r26J73.87 [...]"). Vdarse tambir.rnFuel Salc anil Purda* Agrmnmt, AEE
+y NFEnergia LLC (5 de marzo de 2019), caritula. Moci6n de presentaci6n de aneios, nrim. 3:2Gcv{1,12}
+(D.P.R.), ECF nrirr. 2 (30 de junio de 20261,12, plgs.1-2 (idmtificaci6n de los contratos y del aviso de
+redamaci6n). tnforrre de la 3PPO sobre los faltantes y sobrecostos baio el NGSPA, el FSPA y el contrato
+de emergencia (17 de noviembre de 2025), ECF nriur. 2-1 (30 de iunio de 202 5), pigl379-3ffi y 3U del
+legajo (total y desglose por contrato).
+r AAPP, Merrorial explicativo sobre la R. C. delaC.rt2S (1 de diciembre de 2025), plg. t3. ("e124 de
+octubre de 2026 el3PPO eudti6 una notificaci6n formal de incumplimiento bajo la Seccion 17.1(vi) del
+GSA.")
+3 Genera PR, Motion in Compliance with Resolution and Order of September 25,2025 and Responding
+to RFI 4.11(e) of Fourth Request for Information, NEPR-MI-2020{001 (28 de ochrbre de 2026), tabla
+PLc- 7
+
+
+lNrcalrE PGnvo I R C. DEuC.428 | CoI,ISTONDE@BmNo
+34. En el informe de 28 de octubre de 2026, Genera consigrr6 que la turbina de
+combusti6n CT 5 de San Juan operaba con gas: "In service on Gas".v
+35. La AAPP inform6 que la notificaci6n de incumplimiento del 24 de octubre de
+2025 se entreg6 por correo certificado el 30 de octubre de 2026.s
+36. La AAPP inform6 que el 30 de octubre de 2026, en el caso federal ntim. 3:26cv-
+0L4?3-PAD, el Tribunal de Distrito concedi6 un entredicho provisional y orden6 a
+NFEnergia divulgar informaci6n sobre la disponibilidad de sus instalaciones para
+recibir combustible de terceros.$
+37. la AAPP situ6 el agotamiento del gas disponible a bordo del Amur River el 31
+de octubre de 2026.37
+38. NFEnergia inform6 a la Comisi6n que el 1 de noviembre de 2026 notific6 a la
+AEE, a la 3PPO y a la AAPP la ocurrencia de un evento de fuerza mayor en la
+instalaci6n de la cual obtenia el gas natural licuado para el GSA.3E
+39. S€g{n la AAPP, mediante comunicaci6n del 3 de noviembre de 20261a 3PPO
+rechaz6, en representaci6n de la AEE y de la AAPP,la invocaci6n de fuerza mayor por
+la averia en la instalaci6n de Altamira, M6xics.3e
+("Status as of Oct 28th), rengl6n ("San Juan CT 51. Genera P& hoia ("Units status"), celdas A2:B2.
+("San ]uan CT 5") - ("In service on Diesel").
+s Genera PR, Motion in Compliance with Resolution and Order of Septesber 25, z)26 and Responding
+to RFI 4.11(e) of Fourth Request for Infomratio4 NEPR-MI-2020{001 (28 de octubre de 2025), tabla
+("Status as of Oct 28th"), renglon ("San Juan CT 5"). Genera PR, hoia ("Units status"), celdas A4:84.
+("San |uan CT 5") - ("In sernice on Gas").
+s AAPB Memorial explicativo sobre la R C. de la C. 428, p6g. 13. ("Didra comtmicaci6n, mtregada
+mediante correo certificado el 30 de ochrbre de 2026").
+s AAPP, Memorial explicativo sobre la R C. de la C. 1128, prigs. 10-U. Temporary Restraining Order
+(30 de octubre de 2026), P .R. Elec. Poan Auth. o. NFEneryta LLC, nrim. 3:25-cv{lrtZ}-PAD-tmV @.P.R),
+ECF nfm. 26, p6gs. tl-6, en particular los incisos (b) y (e), pAg. 5. ("NFE shall refrain from entering into
+any atreement, oI taking any other action, that would prevent or delay the receipt at NFE's facilities of
+LNG supplied by a third party lor plaintilf [...].")
+s7 AAPP, Memorial explicativo sobre la R C. de la C.428, p6g. 13. ("Ia situacidn se agrav6 nuevamente
+eI31 de octubre de 2O25, cuando se agot6 el gas natutal disponible a bordo del Amur River").
+r Ponencia de NFEnergia LLC sobre la R C. de la C. 428 (1 de dicienrbre de 2A2Q, aparhdo 7, p6g.3
+n. 10. ("El 1 de noviembre de 2026 NFEnergtu notific6 a la AEE, a la Oficina de Compras de Terceros
+Independimte (3PPO) y a la Autoridad para las Alianzas hiblico-Privadas (AAPP) [...] la ocurrencia de
+un evento de fuerza mayor").
+39 AAPP, Memorial explicativo sobre la R C. de la C. 428, pigs. 13-14. ("I{ediante comunicaci6n
+fechada el 3 de novieurbre [...] el 3PPO reduz6 expresamente didu alepci6n €n representaci6n de la
+AEE y la AAPP").
+P c.8
+
+
+INFoRr,c PGrrIvo I R C. DE r-a C. 428 I CoItrsrON DE GoBTERNo
+40. S"gfu la AAPP, en la vista de 13 de noviembre de 2026 el juez magistrado
+H6ctor L. Ramos Vega recomend6 dejar expirar el entredidro provisional mienkas
+continuaban las negociaciones bajo supervisi6n judicial.s
+4l.El23 de noviembre de 2026, New Fortress Energy [nc. inlorm6 que, segrin las
+conversaciones con el fabricante, esperaba que los trabajos de reparaci6n de la turbina
+concluyeran a principios de diciembre de 2026.rt
+42. El3 de diciembre de 2026, al evaluar el contrato propuesto para adquirir gas de
+Crowley, la Junta de Supervisi6n y Administraci6n Financiera para Puerto Rico (funta
+de Supervisi6n Fiscal) consign6 que todavia no se habla formalizado el acuerdo para
+el acceso de terceros: "no tolling agreement is yet in place".lz
+43. El 8 de diciembre de 2026, NFEnergia inform6 a la Comisi6n que todavia se
+investigaba la causa de la averia de Altamira: "An investigation to determine the root
+cause of the failure is currently underway."l3
+C. LA CARTA DE cREDrro poR $l0 nflLLoNEs y LA soLvENcIA DEL GARANTE
+u AAPP, Memorial explicatioo sobre h R. C. delaC.428,pdg. 11. ("recomend6 dejar expirar el entredicho
+Provisional m atenci6n al cumplimiento de NFE con sus requerimientos y al comproniso de las partes
+de continuar Las negociaciones bajo zupervisi6n iudicial,,).
+d New Forbess Energy Inc., Form 8-K (23 de noviembre de 2025), partida 8.01, segundo p6rrafo. (,,the
+Company now expects work on the turbine to be complete in early December.,,)
+4 Junta de supervisi6n Fiscal crowley LNG Puerto Rico, LLC (Exigency procureurent) (3 de diciembre
+de 2026)' pat 2. ('The oversight Board's approval of the Proposed contract is conditioned upon the
+parties modifying any applicable pmvisiurs of the proposed contract 6rce the terms of the tolling
+agreemmt have been established.")
+c NFEnergia LLC , Hou.x loint Rcsr,lution 428. kquest lor Atklitional Infonnatrion (8 de dicienbre de 2025),
+apartado Itr, ("Altamira unit outage"). ("An investigation to determine the root cause of the failure is
+currmtly underway,")
+1r GSA, 4 de diciembre de 2025, g 10.f.1, peg. 25. (,Seller shall deliver to Buyer a paymmt and
+Performanct Bond or standby letter of credit in tlrc amount of ren Million u.s. Dollars
+(us$10,000,m0)').
+s Gas Sales Agreemml, g$ 1.f y 10.2.f, p6gs. 4 y 25. ('"The guarantor must be Creditworthy.,,)
+PAG. 9
+44. La secci6n 10.1.1 erjge a NFEnergia una garantia de cumplimiento de 910
+millones a favor de la AEE, mediante fianza de pago y cumplimiento o carta de cr6dito
+contingente.4
+45. Como garantia de la matriz, la secci6n 10.2.1 exige a NFEnergia entregar una
+garantfa de New Fortress Energy Inc. o de otra entidad aceptable para la compradora
+y dispone: "The guarantor must be Creditworthy."rs
+
+
+INFoRiG Posnrvo I R. C. DE Ir C. 428 | CorwsON DE GoBxErNo
+46. El GSA define el t6rmino "Creditworthy" mediante criterios altemativos de
+dasificaci6n crediticia, activos tangibles netos conrclidados con los ajustes alll
+previstos o, respecto de la vendedora, capitalizaci6n conforme al valor de mercado de
+sus acciones y otros titulos de capital.s
+47. Respecto de la pdrdida de la cualificaci6n crediticia del garante, la secci6n 10.2.2
+del GSA dispone: "If the guarantor ceases to be Creditr,vorthy, Seller shall within ten
+(10) Business Days provide a replacement Seller Guaranty from another Creditworthy
+entity, or equivalent performance security acceptable to Buyer. Failure to do so shall
+constitute a Seller Termination Event under Section 17.1(vi), with no cure period."47
+48. En carta de 1.5 de junio de 2025, NFEnergia comunic6 a la 3PPO su posici6n
+sobre el efecto de los procedimientos de reestructuraci6n de sus afiliadas en la garantia
+de la matriz: "these proceedhgs have no impact on the status of the Seller Guaranty" .at
+49. El t0 de noviembre de 2026, Natixis extendi6 del 12 de diciembre de 2026 al 12
+de diciembre de 2027 el vencimiento de la carta de cr€dito contingente e irrevocable
+nfm.5001IGT2504485AG a favor de la AEE.ae
+$ Gos Sales Agreernent, $ 1.1, definici6n de ("Creditworthy"), incisos (i)-(ili), p6g. 4. ("with an
+investment grade rating from two (2) of the three (3) rating agencies [...] or [...] such Person has not less
+than one billion Dollars (USD 1,000,000,000) of consolidated net tangible assets [...] plus in the case of
+New Fortress Energy Inc., the fair market value of its direct or indirect ownership interests in LNG
+productiur, receiving and regasification terminals and associated commercial contracts. as determined
+at the relevant date by an independmt valuation expert [...]; or (in) with respect to Seller, sudr Person
+has a total capitalization based on the then currurt stock trading price of the Seller's common stock and
+the thm currcnt bading price of any other equity securities of the Seller of not less than one billion
+DoUa6 (USD 1,000,000,0mY1.
+a Gas Sales Ageonmt, $ 70.2.2, peg.25. ("If the guarantor ceases to be Creditworthy, Seller strall within
+ten (10) Business Days provide a replacement Seller Guaranty from another Creditworthy entity, or
+equival€nt perforurance security acceptable to Buyer. Failure to do so drall constitute a S€ller
+Termination Event under Section 17.1(vi), with no cure period.")
+{ NFEnergfu LLC , Houx loint Re*lution 428. Requcst for Afulitioul lnlonnation (8 de diciembre de 2026),
+carta de 15 de lunio de 2028 respuesta 6. ("these proceedings have no impact on the status of the Seller
+Guaranty").
+e NFEnergla LLC, Hou* loint Resolution 428. Request for Aifulitional Inlonution (8 de diciernbre de 2025),
+enmienda de Natixis a la carta de q&ito nrim. 5001IGT25O4485AG (10 de noviembre de 2026),
+Irt€vocable Standby Letter of Credit Amendnent. ('THE EXPIRATION DATE IS HEREBY AMENDED
+FROM: DECEMBER 12, 2026 TO DECEMBER 72,2u)7.")
+PAc. 10
+
+
+INFoRME Pofr[vo I R. c. DE LA C. 428 I CoMsI6N DE C,oBIERI.lo
+50. En el Formulario 10{ que New Fortress Energy Inc. Present6 el 16 de
+noviembre de 2026 ante la Comisi6n de Bolsa y Valores de Estados Unidos (SEC), la
+gerencia inlorm6 que era improbable que la liquidez y los flujos de efectivo
+proyectados bastaran p.ua atender todas las obligaciones del grupo a su vencimiento
+durante el affo siguiente. En ese informe, correspondiente al trimestre terminado el 30
+de septiembre de 2026, expres6 "substantial doubt about the Company's ability to
+continue as a going concern".s
+51. El 4 de diciembre de 2026, el director eiecutivo interino de la AEE certific6
+qu€, tras reviear el archivo elecffinico de su oficina, no identific6 comunicaci6n de
+NFEnergla sobre la pdrdida de capacidad crediticia de au garante respecto del
+conlrato de suministro.sl
+52. En su contestaci6n de 8 de diciembre de 2025, NFEnergla sostuvo que la matriz
+conservaba la cualificaci6n crediticia contrachrat "Because NFE remains a
+Creditworthy entity, Section 10.2.2 does not apply."s2
+D. CoNTRATo DE ARRENDAMIENTO Y ATRAQI,,E EN LOS MUELLES A Y B
+53. El 3 de mayo de 2018, Puertos, como arrendadora, y NFEnergia LLC, como
+arrendataria, otorgaron el contrato nrlm. AP-17-1&(4)-089 sobre terrenos e
+instalaciones de los muelles A y B del puerto de Puerto Nuevo, en San luan.s
+54. El t6rmino inicial del arrendamiento es de veinte afros desde su otorgamiento
+el3 de mayo de 2018.il
+s New Forhess Energy tnc., Form lGQ (15 de novierrbre de 2025), nota 2, ("Going Concern"), pdgs.
+9_fO y firrn, peg. 115. ("substantial doubt about the Company's ability to continue as a going concem").
+sr AEE, Certificaci6n negativa (4 de diciembre de 2026), pig. 6 del documento remitido a la Comisi6n.
+("se revis6 el archivo electr6nico de la Oficina del Directot Eiecutivo y no se pudo identificar
+comunicaci6n alguna de parte de NFEnergia LLC sobre la perdida de la capacidad crediticia de su
+garante con respecto al contrato de suninistro.")
+2 NFEnergla LLC, Hou* loint Re*lution 428. Requcst for Afulitiotul lnlorrnaton (8 de diciembre de 2025),
+apartado I, ("Notice Regarding the Guarantor's Creditworthiness"). ("B€cause NFE rcmains a
+Creditworthy mtity, Section 10.2.2 does not apply.")
+B Autoridad de lm Puettos y NFEnergIa LLC, Agreemmt, contrato de arrendamimto nrim. AP-17-18-
+(a|089 (3 de mayo de 2018), comparccencia y primer expositivo, pdt. 1. Suppbmentary Agreemmt A-7
+(29 de junio de 2018), expositivo A, p6g. 1. ("known as Wharves A and B located in the Puerto Nuevo
+Port of the Municipality of San |uan, Puerto Rico").
+fl Contrato de arrmdamimto de los muelles A y B de Puerto Nuevo, Autoridad de los Puertos y
+NFEnergla LLC, nrim. AP-17-1&(4){89 (3 de mayo de 2018), art 2(A), pdg. 3. ("The temr of this
+Agreemmt shall be twenty (20) years, comurmcing on the date of otecution hereof by the Executive
+Director of the Authority").
+PAC. 11
+
+
+INFoRME Pofinvo I R C. DE L^ C. 428 I Coi,trsroN DEGosERNo
+55. El derecho de atraque y uso de NFEnergia en los muelles A y B ocupa el
+segundo orden de preferencia, sujeto a la primera preferencia de la AEE.$
+55. El articulo 4(C) impone a NFEnergia el deber de obtener y mantener los
+pemrisos, autorizaciones, certificaciones, licencias y aprobaciones edgibles para
+operar su negocio en las instalaciones arrerrdadas.s6
+57. El artfculo 15@) del arrendamiento obliga a puertos a emplear sus mejores
+esfuerzos, segrin sea necesario y zujeto a la disponibilidad de fondos, para mantener
+mediante dragado una profundidad de 32 pies en los muelles A y B, o la profundidad
+mayor que acuerde con el Cuerpo de Ingenieros del Ejdrcito de los Estados Unidos.sz
+58. El articulo 23(B) del arrendamiento obliga a NFEnergia a obtmer los permisos
+ambientales aplicables del cuerpo de Ingenieros y a mantenerlos durante la vigmcia
+del contrato en la medida en que sean necesarios. l,as partes pactaron que ,,Such
+permits and Iicenses shall be maintained, as necessary, throughout the Term.,,ss
+59. El articulo 6(A) pone a cargo de la arrendataria el pago de los servicios de agua
+y alcantarillado prestados a las instalaciones arrendadas, directamente al proveedor
+del servicio.se
+50. El 29 de funio de 2018, las partes fijaron el canon mensual de arrendamiento en
+$31 458.20 mediante la enmienda A-1.o
+s Contreto dc anenilantimto nim. AP-77-1514)459, aft.7(A) y 4@), pdgs. 2-3. (,,Lessee,s rights shall be
+subiect to the Puerto Rico Eleckic Power Authority,s first preference berthing and use righe.,,)
+* Cnntrato de anmdanimto nim. AP-17-1&(4)489, art.4(C), p6gs. 3_a. fl-essee shall be responsible for
+&taining and maintaining all permib, authorizations, certifications, Iicenses and approvali,,).
+1 Contrato de anendamimto nim. AP-1-7-1814)-089, art. 15@), pag. 14. (,,The Authority shall use best
+efforts, to the extent necessary and subject to the availability of firnds, to dredge or cause the periodic
+maintmance dredging of Berths 'A' and ts' and to maintain a depth of thirty-two (32) feet,,).
+* Co*nto de anewbmicnto nim. AP-77-18-(4)489, afi.2}(B), p6g. 22. (,,Such perrrits and licenses shall
+be maintained, as neccssary, throughout the Terrr.,,)
+s Contrsto de arrendarniento ruim. AP-77-7814)-089, afi. 6(A), ptg. 5. (,,L,essee shall pay [._l all monthty
+service charges for eleckic power, water and sewer [...] directly to the applicable utility provider on a
+timely basis.")
+& Supplemmtary Agreanenf A-1, Autoridad de los Puertoe y NFEnergia LLC (29 de juio de Z0l8), fecha
+de otorgamimto y art 5(A), prgs- 1-2. ("a monthly rent of ThirV-Four Thousand Four Hundred Fifty-
+Bght Dollars and Tweng Cmts (934,458.20)").
+PAG. 12
+
+
+INmRME Posnwo I R C. DE LA C. 428 I CoMsrON DE CoBrERr.lo
+61. El articulo l9(A)(iii) permite a Puertos declarar un incumplimiento por falta de
+pago si este persiste por quince dias despuds de que NFEnergia reciba el aviso de
+Puertos que identifique la partida impagada: "after receipt by Lessee of notice from
+the Authority specifying such non-payment".51
+62.Para el incumplimiento de otras obligaciones, el articulo 19(A)(iv) concede
+treinta dias desde el aviso escrito de Puertos que especifique la fulta, con extensi6n
+para las faltas que razonablemente requieran mds tiempo mientras la arrendataria
+proceda con diligencia a subsanarlas.52
+63. El articulo 31(A) exige que los avisos se hagan por escrito y se entreguen
+personalmente por mensajero o servicio de mensajeria, o por correo registrado o
+certificado con acuse de recibo.e
+64. El articulo 19(B) exige a Puertos un aviso escrito de terminaci6n, denominado
+"Authority Termination Notice", que identifique el incumplimiento y seffale una fecha
+de terminaci6n al menos treinta dias posterior al aviso, zujeta a las disposiciones de
+subsanaci6n del propio articulo.e
+65. El articulo 7(A) condiciona la reubicaci6n de la arrendataria a un evento
+imprevisto de importancia significativa para el desarrollo econ6mico de Puerto Rico y
+de Puertos, comprendido en un plan de desarrollo aprobado por la |unta de Directores
+de Puertos. Su ejercicio requiere autorizaci6n previa de esa tunta y aviso escrito con al
+menos noventa dias de antelaci6n.0s
+5r Arendamimto,3 de mayo de 201& art. l9(A)(iii), p6g. 16. (,,after receipt by t essee of notice from
+the Authority specifying such non-paymen(,).
+62 Cofltrsto de anmthmimto nim. AP-17-7814)-089, afi,19(A)(iv), p6gs. 1G12. (,the time within which
+Lessee shall cure the same shall be extended for such period as may be necessary to complete the same
+with all reasonable diligerrceJ.
+6 Contrato de arrmdamimto ruim. AP-77-1814N89, arr. 31(A), p6g. 33. ("shall be in writing and shall be,
+as elecd b-y the gerson giving notice, hand delivered by messenger or courier service (including
+ovemight delivery) or mailed by registered or certified mail (postage prepaid), return receipt
+requested").
+A Contrato d.e anendamimto nim. AP-17-18-(41089, art. 19(B), pdg. 17. (,,which shall be at least thtty
+(30) days after the giving of the Authority Ternination Notice,,).
+6 contrato de anmdamimto nim. AP-77-7&(4)-089, aft.7(A),p6g. 6. ("an rmotpected evmt of signilicant
+importance for the economic development of Puerto Rico and the Authority that is part of an economic
+development plan approved by the Authority's Board of DireCors,,).
+PAG. 13
+
+
+IrwRr,G Posnvo I R C. DE rA C.42E I CottssroN DE CoBERNo
+66. Si no existe en Puerto Nuevo un lugar con las caracterlsticas pactadas para la
+reubicaci6ru el articulo 7@) dispone que Puertos notificari por escrito una fecha de
+terminaci6n al menos noventa dias posterior al aviso.66
+67. Para una terminaci6n bajo el articulo 7, vrlra vez desocupadas las instalaciones,
+el inciso (F) condiciona su efectividad aI pago previo en efectivo de la compensaci6n
+calculada conforme a la altemativa que elija la arrendataria.5T
+E. EL DRAGADo Y EL ATRA T,E BAJo UAMEN FEDERAL
+68. El 11 de julio de 20?5, la Junta de Supervisi6n Fiscal declar6 respecto del
+arrendamiento de 3 de mayo de 2018 que "this conkact was never submitted to the
+Oversight Board for review and approval".66
+69. El 6 de mayo de 2026, en una presentaci6n interagencial, eI representante de la
+solicitante sostuvo que los metaneros no permanec€rian amarrados permanentemente
+y que su uso no requeria autorizaci6n separada como estructuras baio la secci6n 10 de
+la Rivers and Harbors Act.6
+70. El 15 de junio de 2026, el Cuerpo de lngenieros del Ej6rcito de los Estados
+Unidos public6 un aviso revisado sobre la solicitud de NFE Energia LLC para dragar
+el 6rea de atraque de los muelles A, B y C de Puerto Nuevo. El aviso identifica el
+triimite pendiente: "The applicant is requesting a DA permit".7o
+6 Conhato de anmthmiento ntim. AP-17-18-(4)489, art.7(E), p6gs. 7-4. ("which shall be at least ninety
+(90) days after the giving of the Relocation Temrination Notice").
+Contrato de anendamiatto nim. AP-77-181a1089, art.7$), p6g. 8. ("such amount must be paid in cash
+to Lessee prior to, and as a condition of, the effectiveness of the termination of this Agreement.")
+s |unta de Supervisi&t Fiscal, Statem€nt sobre el arrendagriento de Puerto Nuevo (11 de lulio de 2025),
+rrtimo p6rafo antes de la nota institucional. ("this contract was never submitted to the Ovefsight Board
+for review and approval").
+6 Cuerpo de Ingenieros del Eidrcito de los Estados Unidm, carta de Vivian Gerena a Carlos Faris,
+expedierrte SAA-2026"{U 10 (SP-TCP) (31 de agosto de 2025), aparlado 7 , pig. 5. ("the agent took the
+position that the vessels are not permanendy moored and, therefore, do not require separate
+authorization as structures under Section 10 of the RHA.)
+m U.S. Army Corps of Engineers, Caribbean Diskict, Reoiszd Publk Notice (15 de imio de 2026),
+solicitud SAA-202ffi0110, ('LOCATION OF PROPOSED ACTTVITY") y ("PROPOSED ACITVITY"),
+p6g. 1. ("The applicant is requesting a DA permit I...1 Oeepening of the existing berth pocket from
+approximately -32-0 feet mean lower low water MLLW) to a design elevation of -41.0 feet MLLW").
+PAc. 14
+
+
+INPoRME P6Evo I R. C. DE LA C. 428 | Cor,trsoN DE GoBERNo
+71. En el proyecto descrito en el aviso de t5 de junio de 2026, NFEnergia propuso
+mantener un metanero en los muelles A, B y C como almac€n flotante de gas natutal
+licuado y sustituirlo por otro a plena carga al agotarse el combustible.n
+72.81 29 de junio de 2026,la Corporaci6n de Pr{cticos de la Bahia de San fuan
+comtrnic6 al Cuerpo de Ingenieros su preocupaci6n por el espacio que quedaria
+disponible para maniobrar en la ddrsena de giro del Army Terminal y en el canal
+fuderal adyacente bajo la configuraci6n propuesta.z
+73. El 30 de jtrnio de 2026, el capit5n del Puerto de San ]uan de la Guardia Costera
+de los Estados Unidos obiet6 el proyecto porque la configuraci6n propuesta colocaria
+la unidad flotante de almacenamiento dentro del canal fuderal de navegaci6n.u
+74. El 37 de agosto de ?Jl26, el Cuerpo de Ingenieros comunic6 a NFEnergia que
+habia expirado la autorizaci6n del 5 de marzo de 2019, expedida bajo el Nationwide
+Perrrit 3 para obras de demolici6n y reconstrucci6n del muelle.zr
+75. En esa comunicaci6n de 31 de agosto de 2026, el Cuerpo de lngenieros precis6
+que la autorizaci6n anterior no comprendia el dragado, el transporte de material para
+su disposici6n en el oc€ano ni la configuraci6n de atraque que NFEnergia proponia.E
+n Cuerpo de Ingenieros del Ej6rcito de los Estados Unidos, Distrito del Caribe, Revised Public Notice,
+solicitud sAA-2026001 10 (15 de iunio de 2025), apartado ("PROPO6ED ACTMTY"), pC8. 2. ("floating
+storage facility, with a new, fully-ladm vessel taking its place once the previous vessel is depleted.")
+2 Cuerpo de hgmieros del Ej6rcito de los Estados Unidos, carta de Vivian Gerena a Carlos Faris,
+expedimte 5AA-2026.0()110 (SP-TCP) (31 de agosto de 2026), apartado ("Navigation"), pdgs. 1-2.
+("expressed concems regarding the eff€cts of the proposed d*dg*g and mooring configuration on
+navigation and vessel maneuverability within the Army Terminal Tuming Basin and adiacent Federal
+navigation channel"). Negociado de Energia de Puerto Rico, Resoluci6n y Orden, caso nim. NEPR-MI-
+2020{001 (25 de septiembre de 2O26), apartado A .6, pag. 13.
+B Cuerpo de Ingenieros del Ejdrcito de los Estados Unidos, carta de Vivian Gerena a Carlos Faris,
+expediente 54A-2026.00110 (SP-TCP) (31 de agosto de 2025), aparhdo (,,Navigation,,), p6g. 1. (,,The
+USCG stated that the proposed mooring config[ation would place the 'floating storage unit' (FSU)
+within the Federal navigation channel'). Negociado de Energia de puerto Rico, Resoluci6n y orden,
+caso nrim. NEPR-M-2020{001 (25 de septiembre de 2025), apartado A .6, pig. t3.
+7{ Cuerpo de Ingmieros del Ej€rcito de los Estados Unidos, carta de Vivian Gerena a Carlos Faris,
+expediente SAA-202ffiU0 (SP-TCP) (31 de agosto de 2026), expediente anterior SAJ-2018{2341, p6gs.
+3 y 5. ("The prior Corps authorization in question was a Nationwide Permit 3 verification letter issued
+on March 5, 2019 @A File SAJ-201&02341) for wharf improvemmts that is now expired,,). Negociado
+de Energ{a de Puerto Rico, Resoluci6n y Orden, caso n{m. NEPR-MI-2020{01 (25 de septiembre de
+2026), apartado A.6, peg. 13.
+r Cuerpo de Ingenieros del Ej6rcito de los Estados Unidos, carta de Vivian Gerena a Carlos Faris,
+expediente SAA-2025{0110 (SP-TCP) (31 de agosto de 2026), p{g. 6 primer p6rrafo. (,,Accordingly, the
+prior expired authorization does not constitute DA authorization for the activities.") Negociado de
+Energia de Puerto Ricq Resoluci6n y orden, caso nrim. NEPR-MI-2020-0ffi1 (25 de septiembre de 2025),
+apartado A.6, peg. 13.
+PAc. 15
+
+
+INFoRME Posnvo I R C. DE L C.428 | Cor,GtON DE GoBmNo
+76.81 3L de agosto de 2026, el Cuerpo de Ingenieros coruiggr6 que ya atracaban
+metaneros en los muelles A, B y C para servir a la instalaci6n de NFEnergia.T6
+77.En su cafta de 31 de agosto de 2026, el Cuerpo de Ingenieros recogi6 la
+proyecci6n de la Guardia Costera, basada m datos de la solicitante, de que los
+metaneros ocuparlan el 6rea de atraque aproximadamente el 98 % del tiempo baio el
+proyecto propuesto.z
+78. El 31 de agosto de 2V26, el Cuerpo de Ingenieros inform6 a NFEnergia que
+segu.ia evaluando si la frecuencia y duraci6n del atraque y el uso previsto de los
+buques requerian una autorizaci6n separada aI amparo de la secci6n 10 de la Rivers
+and Harbors Act.za
+79.El31de agosto de 2026, el Cuelpo de lngenieros concedi6 a NFEnergia treinta
+dias para entregar la informaci6n requerida y le advirti6 que retiraria la solicitud de
+permiso si no la recibia.D
+80. El 11 de septiembre de 2026, la Comisi6n Federal Reguladora de Energia
+(FERC) requiri6 a NFEnergla que presentara en treinta dias la informaci6n sobre el
+dragado y las modificaciones permanentes de amarre que la empresa no habia
+divulgado en el expediente federal CP21496-000, segrin consign6 el Negociado de
+Energia.e
+76 Cuerpo de Ingerrieros del Ej6rcito de los Estados Unidos, carta de Vivian Gerena a Carlos Faris,
+expediente SAA-2025{0110 (SP-TCP) (31 de agoeto de 2026), agartadoT, pig. 5, primer p6rrafo. ("The
+Corps notes that LNG vessels are currmtly moored at Piers A, B, and C in coruEction with the operation
+of the IvIFH facility.")
+7 Cuerpo de Ingmieros del Ei6rcito de los Estados Unidos, carta de Vivian Germa a Carloc Faris,
+expediente 5AA-2026{0110 (SP-TCP) (31 de agosto de 20261, apartado 7, pAg. 5, primer pdrralo. ("the
+USCG determined that the proposed action would result in LNG vessel occupancy of the berths
+approximately 98 perrent of the time"). Negociado de Energfu de Puerto Rico, Resoluci6n y Orden, caso
+nftn. NEPR-MI-2020ff1 (25 de septiembre de 2026), apartado A.6, p6g. 13.
+7E Cuerpo de Ing€lteros del Eidrcito de los Estados Unidoo, carta de Vivian Gerena a Cadoo Faris,
+expediente 3AA-2026-00110 (SP-TCP) (31 de agosto de N26), apartado 7, p5g. 5, terc€r pdrrafo.
+("Accordingly, the Corps is evaluating the potential impacb of the proposed vessel mooring
+altangement at Piers A, B, and C on the ruvigable waters and public interest.")
+D Cuerpo de Ingmieroe del Ejdrcito de los Estados Unidos, carta de Vivian Gerena a Cados Fads,
+expediente SAA-202ffi0110 (SP-TCP) (31 de agosto de 2026'1, pdg. 6, pdnafo que comierua ("Please
+provide Ore requested information"). ("Please provide the requested inlormation within 30 days. If the
+requested information is not received, we will assume you have no further interest in obtaining a DA
+permit and the application will be withdrawn"). Negociado de Energla de Puerto Rico, Resoluci6n y
+Ordm, caso nrim. NEPR-MI-202G0001 (25 de septiembre de 2O26), apartado A.5, peg. 73.
+e Netociado de Enetgla de Puerto Rieo. Resoluci6n y Orden, caso ndm. NEPR-MI-202(XD1 (25 de
+septierrbre de 2026J, apartado A.5, pdg. 13, sobre el Engineering Inlormation Request No. 13 de la
+PAc. 16
+
+
+INroRrlc Posrnvo I & C. DE LA C. 428 | CoMsnoN DE GosERNo
+81. En su carta de 19 de octubre de 2026, Puertos identific6 la determinaci6n de la
+FERC de 19 de marzo de 202L que permiti6 continuar las operaciones mientras se
+tramitaba la solicitud de NFEnergia bajo la secci6n 3 de la Natural Gas Act.61
+82. En su carta de 19 de octubre de 2026, Puertos infomr6 a la FERC que, segrin la
+evaluaci6n de la Guardia Costera, el uso del buque Amur River podia requerir que se
+reconsiderara la carta de recomendaci6n de 12 de enero de 2026.E2
+83. El 19 de octubre de 2025, Puertos solicit6 a la FERC el estado de los permisos y
+autorizaciones federales correspondientes a las operaciones de NFEnergia en la
+instalaci6n de los muelles A y B.B
+84. El 20 de octubre de 2026, Jonathan Turquette, de la FERC, contest6 a Puertos:
+"I will need to discuss intemally before I can officially reply."e
+85. El Z, de octubre de 2O26, Genera infomt6 al Negociado de Energia que
+NFEnergia no le habia comunicado la solicitud de perrriso del Ej6rcito, las
+obiecionea de la Guardia Costera y de loc pricticos, ni loa requerimientog de
+inforrraci6n del Cuerpo de Ingenieros y de la FERC.S
+FERC. ("requiring NFEnergla to file within thirty days the information on the dredging and permanent
+mooring modifications that had not been disclosed in the FERC docket").
+tr Puertm. Request for Status lnfonnatior (19 de octubre de 2026), p6gs- 1-2. ("the Corr:nission's 2021
+determination to allow the Facility to continue operating while NFEnergia's application under section
+3 of the Natural Gas Act [...] r€mains pending"). Sobre el estado posterior del terminal de San Juan m
+el expediente CY21495, v6ase FERC, United Statx tNG lmport Terminals (17 de noviembre de 2025),
+Pag.3.
+n Puertos, Re4uest for Status lnformalion (19 de octubre de 2025), refersrcia aP 340-25, pigs.l-2. ('the
+LNG carrier AMUR RIVER may require reconsideration of that Letter of Recosrmmdation under 33
+c.F.R S 127.010").
+83 Puertos, Requ*t lor Status btfonnalior (19 de octubre de 2025), apartado ("Permits, Authorizations,
+and Approvals"), peg. 2. ("A current listing and status of all permits, authorizations, certificates, orders,
+approvals, exemptions, or other regul,atory instrummts issued by FERC to NFE or any of its affiliates").
+s |onathan Turquette, corrm a Mariana del Mar Col6n Donate (20 de octubr€ de 2026), respuesta de
+las 10:54 a. m., p6g. 1. ("I will need to discuss intemally before I can officially reply.")
+s Genera PR, Motion in Compliance with Resolution and Order of S€ptember 25,2025 and Responding
+to Additional Questions of Fourth Request for lrdorrration, caso nrim. NEPR-M-2020{001 (23 de
+octubre de 2025), Exhibit A, respuesta 4.16(a), pAg. 30. ("NFE has not inlorrred C,enera of these matters
+or of any restriction on the movement, berfhing, laden capacity or size of vessel at the San fuan
+terminal.")
+PAc- 17
+
+
+I^rFoRME PGrIrvo I R. C. DE L{ C. 428 I CoTBON DE Go[ERNo
+85. El 23 de octubre de 2026, al preguntdrsele qu6 le habia comunicado NFEnergia
+sobre el calendario de obras, los buques que utilizaria y la continuidad del suministro
+ante una decisi6n federal adversa, Genera contest6 al Negociado de Energia que
+"Genera has not held any communications with NFE regarding this matter.,,&
+87.E1 23 de octubre de 2O26, Genera inform6 al Negociado de Energia que sus
+nominaciones de gas para el trimestre de octubre a diciembre de 202d no incorporaban
+limitaciones de tamaflo, capacidad de carga o permanencia del buque de
+almacenamiento en el muelle.8z
+88. El 13 de diciembre de 2O26, el registro priblico del Cuerpo de Ingenieros
+clasificaba la solicitud SAA-2025-{D110 de NFEnergia LLg correepondiente al
+proyecto "NFE San fuan Deepening", entre loe per:nisos individualee pendientes.s
+F. Puertoa cobr6 la renta y mantuvo abierta la evaluaci6n del arrendamiento
+89. El 28 de octubre de 2026, Puertos reclam6 a NFEnerg(a $355,761.14 en Ia cuenta
+n(m. 52252 (ref. 0ffi52252), sin incluir intereses por pagos tardfos.se
+90. En su segunda carta de cobro por 9355,76L.74, fechada el 2 de noviembre de
+2026, Puertos requiri6: "Su pago debe ser recibido dentro de los pr6ximos cinco (5)
+dlas laborables."{
+91. Puertos registr6 m la cuenta de NFEnergia un pago de 9134,€7.10 con fedra
+del 3 de noviembrc de 2025.er
+* lmera ln, Motion in Compliance with Reslution md Onlcr of Sqtntb 25, 2025 rrrul Rtspotuting to
+Adtlitional Qurstiots of Fourth Rrquest lor Infomation, NEPR-M1-20204N7 (2i dc oc-tubre dc 2025), Ethibit
+A, p6g. 33. ("Genera has not held any communications witr NFE regarding this matter.,,)
+n lmua PR, Motion in Conryliclxt tlith ksolution awl Otitct of Septenbr 25, 2026 mt Rsponiling to
+Additionsl Questions oI Foutth Rrquast fot l{onnatior, NEpR-MI-2020ffi1 (2j de octubre de 20iO, ern*it
+A, pAg. 34. ("its nominations for those months do not account for any linitations on tlre size, laden
+capacity or continuous berth occupancy of the storage vessel.,,)
+& Cuerpo de lngenieros del Ej6rcito de los Estados Unidos, USACE Regulatory and Section 408
+Publidy Available Data, tabla ("Pmding Individual PermitsJ, rengl6rn 5AA,-2026{0110, proyecto
+("NFE San luan Deepenlng"), y fectra de actualizaci6n, 13 de diciembre de 2026 (registro electr6nico sin
+paginaci6n). ("DA Number") - ('SAA-2026{Uf0"). ('Proiect Name,,) - 
+(,,NFE San }uan
+Deepening"). ("Permit Type") - ("Standard Pemrit'').
+8e Puertos, carta de cobro a NFEnergfa (28 de octubre de 2026), ret. CfilOS2ZSZ, primer p6rrafo. (,,A1 dh
+de hoy su cuenta relleia un balance con esta Autoridad de Puertos $355,761.14, sin incluir los cargos por
+concepto de intrer€ses por pagos tardlos.")
+e0 Puertos, carta de cobro a NFEnertia (2 de noviembre d e N26), rcf .0N52252, segrmdo p6rrafo. ("Su
+pago debe ser recibido dmtro de los pr6ximos cinco (5) dias laborables.")
+er Puertoo, urayor de la cuenta nrisr. 5252 (10 de novieurbre de 2026), pago nrin - 26907@6329, pAg.8.
+("26?07fi6329 Pay,l(€tr.rt $Nov-25 (134,437 .70) (rU,4?7 .10) - - Clo6ed").
+PAG. 16
+
+
+INFoBM! Po6nwo IRC.DEL C.426 | CorrnsoN DB Go8rEJ\ro
+92. Puertos registr6 en esa cuenta un pago de $L75,66.97 con fecha del 6 de
+noviembre de 2025.P
+93. Puertos registr6 en esa cuenta un pago de $80,095.30 con fecha del 9 de
+noviembre de 2026.es
+94. Al 10 de noviembre de 2026, el estado de cuenta de Puertos consign6 un saldo
+de cero para NFEnergia en la cuent a n{tm. 52252.%
+95. El 7 de diciembre de 2026, Puertos precis6 a la Comisi6n que la factura de agua
+por S800,1166 correspondia al coruumo de las trnidades temporeras de NFE Power PR
+LLC en el muelle C.gs
+96. Puertos infomr6 que, conforme a la certificaci6n de su Oficina de Finanzas de 4
+de diciembre de 2026, NFEnergia LLC carecia de deuda con Puertos por concepto de
+agua.%
+97.81 7 de diciembre de 2026, la Autoridad de Acueductos y Alcantarillados de
+Puerto Rico (AAA) certific6 un balance de $0.00 en la cuenta industrial nrlm.
+00023W7024, a nombre de NFEnergla LLC, correspondiente a los muelles A y B.rz
+98. En su contestaci6n de 7 de diciembre de 2026, Puertos inform6 que su
+evaluaci6n del arrendamiento continuaba y que arln no habia adoptado una
+determinaci6n f inal.es
+n Puotos, mayor de la cuenta nim. 52252 (70 de nnimbre de 2025), pdg, S. ("253106U168 paym€nt 6-Nov-
+26 (775,6t35.94 075,585.97) - - Closed").
+n Pucrlos, tnryor ile la atenta aim. 52252 (70 ile nwienbrc de 2020, png. S. (2G913613918 payment g-Nov-
+25 (80p95.30) (80,09530) - - Clo6ed").
+x Pucrtos, myor ile h cuenta ntm. 52252 (70 de nooiembe dc 2026), fig. S. (,,Customer Balance lGNov-
+n26") - ("$ t').
+e5 Puertos, contestaci6n al rcquerimimto de infomaci&r adicional (7 de dicierrbre d e fr26), p6g. 2,
+segundo pirrafo' ('Dicha partida corresponde a una factura emitida a NFE power pR LLC, mtiiad
+afiliada a New Fortress Energy pero distinta de la arrendataria, por el agua consumida en el Muelle C
+t...t").
+% Purrros, cantestacihn al rquerimietto ile brlonnociin adicional de 7 ile dicienbre de 2026, p6g.2, partato
+que comienza ("En cuanto a la certificaci6n sobre la deuda por concepto de agua,,). (,NFEnertIa LLC
+no mantiene deuda alguna por concepto de agua con la Autoridad.,,)
+r AAA, Certificaci6n de servicios nrim. 691920 (Z de diciecrbre de fr26), incisos l-3, l-a y fi.
+("Nrimero de Cuenta") - (W2W7024"). (,,Batance de la Cuenta) - (.,$0.00"). V6ase tambi€n
+Puertos, solicitud de certificaci6n a la AAA (7 de diciembre d e ZO2O), p6ga. l-?..
+s. ?uertos, contestaci6n al requerimiento de inIotuEci6n adicional (7 de diciembre de fr261, pe},2,
+fltimo p6rraro. (?or otra parG, la evaluaci6n del conbato continda en curso y no se ha legado a 
+-una
+detem naci6n final.")
+PAG. 19
+
+
+INFoRME P@rlvo I R. C. DE rr C. 428 | ColvosroN DE C,oBERNo
+I 
+FUNDAMENToS PARA LA TERMINACT6N DEL coNTRATo DE suMINIsrRo
+La Comisi6n recomienda que la AAPP, por conducto de la 3PPO, prosiga de
+inmediato el trlmite de tersrinaci6n del conkato de suminietro. La AEE es la
+compradora, pero la secci6n 22.L3ft) reserva a la AAPP, su sucesora o su representante
+designado la facultad de exigir a NFEnergia el cumplimiento de sus obligaciones.
+Como vimos, el contrato, sujeto al derecho de Puerto Rico, vence a m6s tardar el 4 de
+diciembre de 2032, salvo terminaci6n anticipada o la extensi6n que las partes acuerden
+por escrito.e
+En un contrato de suministro, la gravedad de una entrega fallida se mide tambi6n
+por lo que revela sobre las entregas futuras. El articulo 1303 del C6digo Civil de 2020
+permite resolver cuando la falta es significativa y "tiene una importancia tal que
+disminuye razonablemente la confianza en la exactitud de los cumplimientos
+posteriores".roo La secci6n 17.3.2 del CSA limita la terminaci6n a los supuestos que
+enurnera. Para las faltas de entrega sin excusa contractual, la secci6n 12.4.2 reserva a
+la compradora el pago por el faltante y la terminaci6n por el umbral de volumen
+convenido.101
+Genera inform6 al Negociado de Energia que, de junio a septiembrc de 2026,
+NFEnergia dej6 de poner a su disposici6n parte del gas nominado y que las facturas
+reflejaban cr6ditos por los vohimenes no entregados, sin una partida separada de
+Deliver-or-Pay. El 2 de octubre de 2026, el Tribunal de Distrito consign6 que las
+unidades 5 y 6 de San fuan operaban con di6sel desde el 16 de septiembre de 2026. El
+2 de octubre de 2026, NFEnergia condicion6 el suministro futuro a una modificaci6n
+de la orden sobre retenci6n de pagos y a una confirmaci6n de pago por la AEE. La
+3PPO le exigi6 que cumpliera su obligaci6n de entrega.l@
+D Gas Sales Agreerrmt, SS 3.1.1-3.1.2, 16 y 22.13, pdgs. 15-16,33 y r14. ("shall have the sole authority to
+enlorce this Agreement against Seller").
+t@ coD. Qv. PR (2020) arts. 123:i, 1255, 1297-1298 y 7303-1304, 31 LPRA g5 97il, 9823, IOO21-1W22 y
+7W27-1W28.
+r0r Gas Sales Agreement, $$ 12.4.2 y 17.3.2,pegs.28 y 35. ("The damages set forth in Section 4.4.3 and
+Buyer's termination rights under Section 17.1(v) shall be Buyer's sole and exclusive rerredies").
+rE Genera PR, Motion in Partial Compliance with Resolution and Order of September 25, 2025 and to
+Respond to Fourth Request for Inforuration, NEPR-MI-2020{@1 (15 de octubrc de 2026), respuesta
+4.7(a), pAE.16. ("For the period of June through Septeriber 2026, Sell,er did not make available certain
+quantities nominated by Genera for such period.") Ordm de 2 de octubre de 2026, P.R. Elec. PotEr Auth.
+o. NFEneryla LLC,nrim. 3:25-cv{1621-MAJ (D.P.&), ECF ntun.18, pig. 6. ("PREPA has been rurning
+San Juan Units 5 and 6 on diesel since September 15, 2026.") NFEnergia, Puerto Rico Energy Bureau,
+Resolution and Order (Case No: NEPR-MI-202G0001), carta de 2 de octubre de 2026, p6g. 3, prirrafo que
+comienza ("As a result of the above"). ('NFE requircs PREPA to explicitly confirm that it will pay
+outstanding balance as required rlnder the GSAs.J 3PPO, Resporse to NFE Lefter of October 2, 2026
+- Seller's Continuing Obligation to Deliver Gas under the Gas Sales Agreement [...] (2 de octubE de
+2026), apartado ("Seller's Obligatiorr to Deliver Is Unconditional Except as the Agreement Provides").
+("Seller's obligation to deliver Gas remains in full force and effect, and 3PPO will enlorce it.")
+PAG. 20
+
+
+INrcRME Po6rnvo I R. C. DE r^ C. 428 I CoI\,osrON DE C,oBERNo
+La secci6n 17.1(v) autoriza la terminaci6n si la vendedora deja de poner a
+disposici6n el cincuenta por ciento del gas nominado durante cualquier perfodo de
+doce meses, salvo la porci6n excusada. En cada calendario trimestral solo obliga el
+volumen del primer mes. El c6mputo exige cotejar, mes por mes, las nominaciones
+vinculantes con el gas puesto a disposici6n y descontar los faltantes excusados.lB El
+cdlculo preliminar de Genera se prepar6 para estimar la obligaci6n de Take-or-Pay y
+marca como proyecci6n la nominaci6n de diciembrc de2026. los datos de consumo y
+estado de las unidades acreditan c6mo operaron las centrales en cada fecha
+registrada.l04
+Bajo la secci6n 4.4.3, el pago de Deliver-or-Pay depende del volumen faltante y de
+la dilerencia positiva entre el precio del combustible sustituto y el del gas contratado,
+con los ajustes por costos y ahorros que prev6 la cldusula. Genera identific6 en las
+facturas cr6ditos por gas no enhegado, sin una partida separada por el pago
+contractual de Deliver-or-Pay.tos
+En su segunda demanda enmendada de 19 de octubre de 2026,1a AEE estim6 en
+$45.8 millones los pagos por faltas de enhega imputables al afro contractual 2026, sin
+incluir el mes de agosto de 2026. Reclam6 $13.8 millones por los meses de enero a julio
+de 2026 y aproximadamente $32 millones por el periodo del 1.6 de septiembr e de 2026
+al 13 de octubre de 2026. Los $146,748 reclamados por diciembre de 2025 corresponden
+a otro afro contractual, y los $55.3 millones corresponden a tres contratos anteriores.lo6
+La reclamaci6n de 2026 excede el limite anual de $40 millones de la secci6n 12.5. El
+tribunal federal arin debe adjudicar Ia cuanHa exigible. l,a terminaci6n por impago
+rG Gas Sales Agreement, SS 4.2.1(i), 4.4.1, 4.4.3,72.4.2 y t7.t(v), p1gs.17,7910,28 y 33. (,,if Seller fails
+to make available fifty percent (50o/o) of the Gas set forth in the NDS covering any twelve (12) morth
+Period, excePt to the extent such failure is otherwise excused pursuant to the terms of this Agreemmt").
+vdase tambidn 3PPo, requerimiento de informaci6n a Gmera sobre la auditorla del GSA y del FSpA (6
+de octubre de 2025), pdgs. 1-2 (requerimimto sobre nomhaciones, entregas y consumo).
+lq Gmera P& GSA ToP Calcualtions (draft), hoia (,Sheer1"), celdas C6:G18, H7B, K2S.y,.29 y F32.
+("Dxember-25 2)@,@ \An372fi7362 3,784,414 FORECAS! subject to change,,). Genera pR, hoias
+("Palo Seco"), celdas B3:W46, ("San tuan"), celdas B3:AN46, y (,Units status,,), celdas Al:cr?. V6ase
+tambi6n Negociado de Energia, Resoluci6n y fren, caso nrim. NEpR-MI-2026{009 (20 de noviembre
+de 2026), p6gs. 1-3 (apertu'a del procedimimto y requerimi€nto del informe prelimhar). (,,At this
+stag-e, this proceeding is non-adjudicative and is limited to information gathering and preliminary
+evaluation.")
+16 Gas Sales Atre€ment, SS 4.4.1-4.4.5 y 12,4.2, pegs. 7g-ZO y 29. Genera pR, Motion in partial
+compliance with Resolution and order of september 25, 2026 and to Respond to Fou*h Request for
+Inlormatioru NEPR-MI-2020{D01 (15 de octubre de 2025), respuesta 4.7(a), p6g. 16. ('Invoices received
+include a credit for the amounts not delivered. However, there's not a separate amount for a Dop
+payment.")
+r05 AEE, Second Amended Complaint and Declaratory Judgment, p.R. Elec. powr Auth. o. MEnzrgb
+LLC nfm. 3:26cv41423-PAD.!IRV (D.P.R.), ECF nrin. 22 (19 de ochrbre de Z1%),ll42y B3-f6,p{gs.
+20 y 3&-40. ("fhe $145,748 for December 2025 belongs to Contract yeat ZO?i and is sublect to the
+separate limit for that Contract Year.")
+PAG. 21
+
+
+INrcru,c PNIIvo I R C. DB L^ C. 428 | ColtrsroN DB C-r)BrBRr.lo
+requiele que una suma vencida permanezca impagada veinte dias laborables despuds
+del aviso.107
+La eecci6n X2.X2,l obliga a NFEnergia a concert r acuerdos de peaie para recibir
+gas de terceros cuando deja de entregar confomre a la secci6n 4.4.1 o declara fuerza
+mayor. El 30 de octubre de 2026, en el pleito sobre los faltantes, el Tribunal de Distrito
+ordm6 provisionalmente a la empresa divulgar informaci6n operacional y abstenerse
+de impedir o demorar Ia recepci6n de gas de terceros. El 3 de diciembte de 2026, aL
+aprobar condicionalmente la contrataci6n con Crowley, la Junta de Supervisi6n Fiscal
+consign6 que adn se negociaba el acuerdo de peaje. La ausencia del acuerdo y la orden
+provisional justifican exigir su cumplimiento. Para hacer efectiva la terminaci6n por
+la secci6n 17.1,(vi),la falta material imputable a la vendedora debe subsistir despuds
+de la oportunidad de subsanaci6n aplicable.roa
+la AAPP inlorm6 que, ante la persistencia de las deficiencias del suministro y de
+la informaci6n provista por la vendedora, la 3PPO curs6 el 24 de octubre de 2025 un
+aviso bajo la secci6n 17.1(vi), entregado por correo crrtificado el 30 de octubre de 2026.
+El inciso concede diez dias laborables para subsanar desde el aviso escrito. Si
+lazonablemente hace falta miis tiempo, la vendedora debe iniciar y proseguir la
+subsanaci6n con diligencia y completarla en treinta dias o en el plazo mayor que
+demuestre razonablemente necesario. [a secci6n t7.l extge, adem{s, un aviso que
+identifique con detalle razonable la causal de terminaci6n con al menos veintiocho
+dias de antelaci6n. La AAPP identific6 el correo certificado como medio de entrega.lG
+la secci6n U.1 limita la fuerza mayor al volumen y al periodo afectados por el
+impedimento. NFEnergia invoc6 la averia de Altamira el 1 de noviembre de 2026. La
+3PPO rechaz6 la defensa el 3 de noviembre de 2026 y la AAPP sostuvo que el contrato
+permitia obtener gas de otras fuentes. El 8 de diciemb re de 2026,1a empresa inform6
+que continuaba investigiindose la causa de la averia. El acuerdo de peaje que se
+rr Gas Sales Agreemmt, $$ 9.1, 12.5 y 17.1$'|tnl, pegs.z4, ZU29 y 33. ("such paymmt remains unpaid
+after twenty (20) Business Days after a Non-Payment Notice is givm to Seller by Buyer").
+rs Gas Sales Agreemmt, SS 12.4.2, 17.\(v'r),2L7.12 y 22.72, pigs 28,73, 42 y t14. ("Seller will enter into
+tolling arrangemmb, consistent with the terms set forth in Schedule 5, permitting Buyer to deliver
+thtd-party LNG to Seller's Facilities"). Temporary Restraining Order (30 de octubre de 2026), P.R. E[:c.
+Pouer Auth. o. NEErctfu lJ.f,., nim- !:2Gcv474?3PAD-HRV (D.P.R), ECF nrin. 26, p6gs. rH. ("NFE
+shall refrain ftom entering into any agreemslt, or taking any other action, that would prevent or delay
+the receipt at NFE's facilities of LNG supplied by a third party for plaintiff [...]'). Jrmta de Supervisi6n
+Fiscal, Crowley LNG Puerto Rico, LLC (Exigency Procur€mmt) (3 de diciembre de 2025), pAg.Z. ("rro
+tolling agreement is yet in plac€").
+rD Gas Sales Ageement, $$ 17.1 y 19.7-19.2 pegs. 33-34 y 36-37. (" Any notice of breach of this
+Agreement, failure to make due payment, or failure to post cr€dit support shall not be effective iI sent
+by elecuonic mail.") AAPP, Memorial explicativo sobre la R C. de la C. 428, pitgs.72'74.
+PAc. 22
+
+
+INrcRr,c Posnvo I R C. DE rA C. 428 | ColGrON DE CoBmr,Io
+formalice podrd subsistir en sus propios t6rminos despuds de la terminaci6n del
+GSA.XO
+La garantia de New Forkess Energy lnc. protege a la AEE frente a un riesgo
+distinto de las faltas de entrega. La secci6n 18.2.3 exige a NFEnergfu un aviso errito
+inmediato cuando la propia vendedora sufre un evento de insolvencia. Para la matriz
+rige la secci6n 10.2.2. La p€rdida de la cualificaci6n crediticia definida en la secci6n 1.1
+obliga a la vendedora a entregar, dentro de diez dias laborables, la garantia de otra
+entidad cualificada o una garantfa de cumplimiento equivalente aceptable para la
+AEE. La secci6n 10.2,2 rreconoce la falta de euetituci6n oportuna como causal de
+temrinaci6n sin plazo adicional de subsanaci6n. La AAPP debe verificar, por
+conducto de la 3PPO, qu6 criterio financiero satisfacla la matriz en la fecha pertinente.
+Acreditadas la p6rdida de la cualificaci6n y la falta de sustituci6n en tdrmino, procede
+cursar el aviso de terminaci6n de la secci6n 17.1.111
+m. 
+MEcANrsMos PARA LA TERMTNACTON DEL coNTRATo DE ARRENDAMTENTo
+Puerto Rico necesita los muelles para recibir gas de otros suplidores. Puertos tiene
+la facultad de exigir a NFEnergia que cumpla el arrendamiento. El arrendamiento
+concedi6 a NFEnergia el uso de las instalaciones de Puerto Nuevo por un t6rmino
+inicial de veinte arlos. Su segunda preferencia de atraque estd subordinada a la
+primera preferencia de la AEE.112
+El arrendamiento otorgado el 3 de mayo de 2018 se rige por el C6digo Civil de
+1930, conforme a los articulos 1812 y 1813 del C6digo Civil de 2020. Los articulos 1044
+y L077 delC6digo de 1930 reconocen la fuerza obligatoria de lo pactado y la resoluci6n
+por incumplimiento de obligaciones reciprocas. En materia de arrendamiento, los
+articulos 1458 y 1459 vinculan ese r6gimen con el desahucio por falta de pago,
+incumplimiento de las condiciones pactadas o uso impropio. El articulo 19 del conhato
+rr0 Cas Sales Atreement, SS 11.1-11.9, p6gs. 2F27. ("which effects could not be prevented or overcome
+by the exercise of due diligence"). AAPP, Memorial explicativo sobre la & C . de la C. 421f, pAgs. 12-14.
+NFEnergla LLC, House loint Resolution 428. Requxt lor Adtlitional Information (8 de diciembre de 2026),
+apartado [I, ("Altamta Unit Outage"). Gas Sales Agreement, 922.72.7 y 22.12.4, pdg. ,14. (,,Seller will
+enter into tolling arrangements, consistent with the terms set forth in schedule 5, pennitting Buyer to
+deliver thtd-party LNG to Seller's Facilities").
+ru Gas Sales Agreement de 4 de diciembre de 2025, $ 1.1, definiciones de (,,Creditworthy,,) e
+("lnsolvency Evenf) p6gs. a y G7, gg 10.1.1 y 10.2.1-10.2.2, peg.25, g 77.1(i), (vi), pdg.33, y g 18.2.3,
+peg. 35. ("If the guarantor ceases to be Creditworthy, Seller strall within ten (10) Business Days provide
+a replacement Seller Guaranty from another Creditworthy mtity, or equivalent performance security
+acceptable to Buyer.")
+rr2 Conhato de arrendamimto nrim. AP-17-1&(4){89, arts .l,2(A) y a, pegs.2a. (,,Lessee,s rights shall
+be subl'ect to the Puerto Rico Electric Power Authorit5/s first preferrnce berttring and use rights.")
+Supplanentary Agreene A-1(29 de lunio de 201S), p6gs. l-3.
+PAc. 23
+
+
+ItTFoRMEPN[vo I R C. DILAC. 428 I Coiasr6N DE @BEtI.ro
+precisa los avisos y las oportunidades de subsanaci6n que preceden a la recuperaci6n
+de la posesi6n.113
+El articulo 23@) det arrendamiento obliga expresamente a NFEnergia a obtener y
+mantener los permisos ambientales aplicables del Cuerpo de lngenieros del Ej€rcito
+de los Estados Unidos. Las partes nombraron al Cuerpo de Ingenieros entre las
+agencias cuyas autorizaciones correspondia gestionar a la arrendataria y dispusieron
+que "Such permits and licenses shall be maintained, as necessary throughout the
+Term." Esta obligaci6n complementa la del articulo 4(C), que responsabiliza a
+NFEnergia de obtener y mantener los permisos necesarios para operar en las
+instalaciones arrendadas.l14
+El 15 de junio de 2026, el Cuerpo de Lrgenieros public6 el aviso revisado de la
+solicitud 5AA-2026-00110. NFEnergia propuso extraer aproximadamente 15,000
+yardas cribicas de material frente a los muelles A, B y C de Puerto Nuevo y extender
+la linea permanente de atraque unos 36 pies hacia el agua. NFEnergia propuso utilizar
+buques metaneros como almacenes flotantes de gas natural licuado. Una vez
+descargado un buque, otro ocuparia su lugar para mantener el almacenamiento de
+forma continua. El 29 de junio de 2026, los pr6cticos de la bahia de San Juan plantearon
+que esa configuraci6n reduciria el espacio disponible para maniobrar. El 30 de junio
+de 2026,1a Guardia Costera objet6 el proyecto porque la unidad de almacenamiento
+ocuparia parte del canal federal de navegaci6n y el tiempo necesario para
+desconectarla y moverla podia dificultar la respuesta a una emergencia.lls
+El 31 de agosto de 2O25, el Cuerpo de Ingenieros notific6 directamente a
+NFEnergia que la autorizaci6n federal expedida el 6 de matzo de 2019 habia
+expirado y que su alcance original tampoco comprendia el dragado, la disposici6n
+ocernica del material ni la configuraci6n de atraqu€ propuesta. La precisi6n
+respondi6 a manifestaciones de la empresa ante la FERC sobre una autorizaci6n previa
+del Cuerpo de Ingenieros. El permiso del 6 de marzo de 2019 cubria la demolici6n y
+reconstrucci6n de infraestructura del muelle. El Cuerpo precis6 que "the prior expired
+authorization does not constitute DA authorization for the activities." El Cuerpo
+tambi6n sefral6 que ya atracaban metaneros en esos muelles y que, segrin la proyecci6n
+de la Guardia Costera basada en informaci6n de NFEnergia, ocuparian el drea de
+atraque aproximadamente el 98 % del tiempo bajo el proyecto propuesto. La agencia
+r13 COD. CIv. PR (2020) arrs. 1812-1813, 31 LPRA SS 1127-1128; C6o. Gv. pR (7930) ath,1044, 7U/7 y
+1458-1459, 3l LPRA ants. $$ 294, 3052 y 406S.()56.
+r1r Autoridad de los Puertos de Puerto Rico y NFEnergia LLC, contrato de arrendamiento nfm. AP-17-
+18-(4){89,3 de mayo de 2018, arts. 4(C) y 23(q, pegs.34y 22. ("|*sw shall request and obtain all
+applicable environnental permits and licenses [...] the United States Army Colps of Engineers [...11.
+Its Cuerpo de Ingmieros del E1'6rcito de los Estados Unidos, Revised Public Notice, solicitud 5AA-2026
+00110, 15 de iunio de 2026,pdgs.1.-2. ("The purpose of the proiect is to provide a continuous, long-terol,
+floating LNG storage facility at Piers A, B, and C.") Cuerpo de Lngenieros del Ei€rcito de los Estados
+Unidos, carta de Vivian Gerena a Carloe Faris, expediente SAA-2O254110 (SP-TCP) (31 de agoeto de
+2026), pitgs. 7+.
+PAc. 24
+
+
+INFoRMI Posmvo I R. C. DE LA C. 428 | CoItrsrON DE GoEmNo
+se reserv6 determinar si esa modalidad constituia una estructura sujeta a autorizaci6n
+independiente bajo la secci6n 70 de la Rhnrs and Harbors Act,33 U.S.C. S 403.115
+La I*y Ndm. 125 de 7 de mayo de 1942 faculta a Puertos para contratar y arrendar
+sus bienes en las condiciones que convenga.ru El Tribunal Supremo reconoce las
+"cliusulas que permitan la terminaci6n de la relaci6n contractual a base de la voluntad
+de cualquiera de ellasu.rlE El articulo 19 permite terminar por incumplimiento. EI
+articulo 7 permite iniciar una relocalizaci6n por desarrollo econ6mico que, en las
+circunstancias alli previstas, puede culminar en la terminaci6n aun cuando la
+arrend ataria haya cumplido.lle
+Corresponde a Puertos deterzrinar qu6 actividades realiz6 NFEnergia en los
+muelles y qu6 perrrfuos las amparaban. tos articulos a(()y32 obligan a NFEnergia
+a obtener y mantener los permisos exigibles y a cumplir las disposiciones aplicables.
+El aviso revisado del Cuerpo de lngenieros, de 15 de junio de 2026, identifica una
+solicitud para dratar el 6rea de atraque de los muelles A, B y C. El 19 de octubre de
+2026, Puertos consult6 a la FERC sobre las autorizaciones vigentes y la posible
+reconsideraci6n de la recomendaci6n de la Guardia Costera por el uso del Amur River.
+EI 20 de octubre de 2026, la FERC comunic6 que necesitaba consultar intemamente
+antes de contestar. El aviso federal documenta una solicitud de dragado y la consulta
+Poftuaria reconoce la autorizaci6n provisional de 19 de marzo d e 2021.120
+El articulo 19(A)(iv) exige un aviso escrito que especfique la falta y concede treinta
+dias para subsanarla, con extensi6n mientras la arrendataria emprenda y prosiga
+diligentemente una subsanaci6n que razonablemente requieta miis tiempo. Si persiste
+la falta, el articulo 19(B) permite cursar el "Authority Termination Notice,, con una
+fecha efectiva al menos treinta dias posterior a su expedici6n y sujeta a la oportunidad
+116 CuelPo de Ingenieros del Ej€rcito de los Estadoe Unidos, carta de Vivian Gerena a Carlos Faris,
+expedi€nte sAA-2026{u10 (SP-TCP) (31 de agosto de 2026), pegs.3 y }-5. ("the prior authorization
+was for-a_differmt project configuration that did not indude the dredging, transportation of dredged
+material for ocean disposal, and mooring configuration presmtly before the corps"). Negociado de
+Energla de Puerto Rico, Resoluci6n y ordm, caso nrim. NEPR-M-2020{D1 (25 de septiemb; de 2026),
+p{gs.2 y 13.
+ll7 [,ey de la Autoridad de los Puertos de Puerto Rico, l€y Nrim. 125 de 7de mayo de 1942, art. 6(f), (),
+23 LPRA S 336(0, 0).
+tli Rodigu.z Garcla v.lJnioers lad. C-arlos Albian,1nc.,200DpR 929, 943-44 (2018).
+lre Cqrkato de arrendamimto nfm. AP-17-18{4){89, arts. Z(Al@) y 19(Af@), p6gs.6_7 y t6-t7. (,,tte
+Authority may terrrinat€ this Agreemmt upon ttre occurrence of one or more [essee pefautts, Uy gving
+writtm notice to Lessee").
+ra Contrato de arrendamiento nrim. AP-17-t&/[)ry9, arts. 4(C), 19(A)(iv) y 32, p6gs . J4, tG_17 y U.
+u's. Army corps of Engineers, caribbean District, RrTird public Notice (ls de iunio de 2025), solicitud
+5AA-2026{[110, ('LoCATION oF PROPoSED ACIilTTY") y (,,pROpoSED ACTIvTry.), p{g. t.
+Puertos, Requesllor status lnforrnatiorl (19 de octubre de 2026), pngs.l-2. fonathan Turquett", "orrio "
+Mariana del Mar col6n Donate (20 de och.rbre de 2026), r€spuesta de las 10:54 a. m. f,I will need to
+discuss intemally before I can officially reply.,,)
+PAG. 25
+
+
+INmRi,c Po6r[\ro I R C. DB r^ C- 42I] | Cor,ssON DE GoBTERNo
+de subsanaci6n alli prevista. El 7 de diciembrc de 2026, Puertos inform6 que arin
+evaluaba el contrato y que no habia adoptado una determinaci6n final.121
+El articulo 7 faculta a Puertos para iniciar una relocalizaci6n por razones de
+desarrollo econ6mico. Requiere un evento imprevisto de importancia significativa
+para el desarrollo econ6mico de Puerto Rico y de Puertos, comprendido en un plan
+aprobado por su Junta de Directores. La relocalizaci6n requiere autorizaci6n previa de
+la |unta y aviso escrito con al menos noventa dias de antelaci6n. El lut.u propuesto en
+Puerto Nuevo debe ser apto para el uso pactado y comparable en 6rea, instalaciones,
+acceso y ahaque. Si la arrendataria rechaza ese lugar, a ella corresponde la opci6n de
+terminar en los tdrminos del inciso (C). Si no existe un lugar id6neo, el inciso (E)
+permite a Puertos notificar la terminaci6n con al menos noventa dias de antelaci6nlz
+[^a terminaci6n bajo el articulo T lleva consigo una obligaci6n econ6mica. Una vez
+desocupado el inmueble, NFEnergia puede elegir entre la compensaci6n por sus
+desembolsos y los de sus afiliadas en mejoras y construcci6ry ajustada por el tdrmino
+restante, y el costo de relocalizarse en condiciones swtancialmente equivalentes. El
+pago previo en efectivo condiciona la efectividad de la terminaci6n.lts
+Iv. ANAUSE coNsrrrucloNAl soBRE EL MENoscABo DE LAs oBucAcIoNEs
+CONTRACTIJALES
+El Articulo tr, Secci6n 7, de la Constituci5n de Puerto Rico dispone que "[n]o se
+probar6n leyes que menoscaben las obligaciones contractuales". El Articulo I, Secci6n
+r2r Contato de arr€ndamimto nrisr. AP-17-1&(4F89, arts. 19(A)(iv), 19(B) y 31(A), ptgs.76-17 y 33.
+Puertos, Contestaci&r al requerimianto de informaci6n adicional (7 de dicim$re de 2026), pig, 2,
+riltimo prirralo. ("Por otra partq la evaluaci&r del contrato continia Gn cutso y no se ha llegado a una
+determinaci6n 6rnl")
+rz Contrato de arrendamiento nrim. AP-17-1&(4F089, arl 7(A!-(q, pe8s. H. (wi& the prior
+authorization of the Authorit/s Board of Drectors and with at least nhety (90) days prior wdttm
+notice to Lessee").
+t2s Contrato de an€ndamiento n6nr AP-17-1&(4){89, art. 7(F), piB. 8. ("sudr amount must be paid in
+cash to Iasee prior to, and as a condition of, the effectiveness of the temrinatiur of this Agremtenr")
+rt4 Cot{s?. PR art. tr, S Z CoNsr. EE. UU. art L S 1O d. 1; R- C. de la C. 428 de 29 de octubre de 2026, 4ta
+Ses. Ord., 20ma Asam. kg., secs. I y 4.
+1.0, cldusula 1, de la Constituci6n de Estados Unidos contiene una garantia aniloga.
+Ambas disposiciones protegen la confianza de quienes conkatan en que podren exigir
+las prestaciones convenidas bajo las condiciones que aceptaron. La Comisi6n concluye
+que la R. C. de la C. 428 respeta esa garantia al exigir que las inshmentalidades
+procuren la terminaci6n por los procedimientos disponibles. Cada instrumentalidad
+debe acreditar la causal y cumplir los avisos y t6rminos de su contrato.l2l
+El menoscabo oorrre cuando una ley posterior altera una obligaci6n contractual
+preexistente o restrinBe los medios para exigirla. Para que esa intervenci6n alcance
+dimensi6n constitucional, la alteraci6n debe ser sustancial. El Tribunal Supremo de
+PAc. 26
+
+
+INrcRM! PosrrNo I R. C. DB LA C. {28 | CoMsrON DE GoBrERr.ro
+Puerto Rico examina si la modificaci6n "afecta adversamente los t6rminos o
+condiciones esenciales del contrato" de modo "que se frustren las expectativas
+razonables de las partes".rE El plazo de vigencia, el derecho a cobrar por una
+prestaci6n cumplida y la oportunidad de subsanar antes de la terminaci6n pueden
+integrar la obligaci6n protegida. La facultad de terminaci6n tambi6n puede constituir
+"un derecho contractual con un valor econ6mico apreciable".126 EnWarns lambert Co.
+o. Tibunal Supuior, se diio que la aplicaci6n retroactiva de la Ley de Conhatos de
+Distribuci6n habria privado al principal de la facultad de terminar unilateralmente
+que el distribuidor le habia reconocido.l2T La misma regla protege, en sentido inverso,
+a quien acept6 una terminaci6n pot causa y se reserv6 la oportunidad de subsanar.
+En la contrataci6n privada, una vez acreditado el menoscabo sustancial, el Estado
+debe identificar "a significant and legitimate public purpose behind the regulation" y
+justificar la relaci6n entre el ajuste y ese fin.l2t Cuando el Estado altera un compromiso
+propio, "se aplica un escrutinio mds cuidadoso en vista de que el Estado, por ser parte
+en el contrato, podrfa acfuar para beneficio ptopio".t2e En ese supuesto, la
+modificaci6n "ademiis de ser razonable debe ser tambiEn necesaria para adelantar un
+prop66ito gubemamental importante".lm EIIo limita la deferencia al juicio legislativo:
+"complete deference to a legislative assessment of reasonableness and necessity is not
+appropriate because the State's self-interest is at stake".131
+El examen de una interferencia conhactual comienza por identificar el derecho que
+el contratista perderia por efecto de la ley. En una controversia entre la Autoridad de
+los Puertos y Aerostat sobre el cargo por combustible de aviaci6n, el Tribtural sostuvo
+la legislaci6n porque "la cesi6n del cobro queda intacta. Lo fnico que cambia es la
+entidad a quien le corresponde pagar el fuel fue".132 Al examinar un procedimiento de
+valoraci6n de daflos, el Tribunal precis6: "La disponibilidad de este mecanismo no
+prcf:zga ni afecta la procedencia de una reclamaci6n".l3 Una vez iniciados los
+procedimientos, NFEnergia conserva el derecho a exigir prueba de la causal, invocar
+una excusa contractual y reclamar un remedio si la terminaci6n es improcedente.
+La Secci6n L ordena "iniciar inmediatamente los procedimientos legales y
+administrativos necesarios para cancelar los contratos". EI deber inmediato recae
+sobre las instrumentalidades que deben iniciar el triimite. La frase ,,para cancelar,,
+u Domhgua, C-astrc o. E.LA,ITEDYR t, 83 (2010).
+tu Warna Ia tbrt A. o. Trtuunal Srryriol 101 DPR 328, 4m (192t).
+u kl. pegs.99-41.
+ra Encrgy Reeatrs Group,Inc. o. I(nsrs Polte? I Light Co., 4Sg U.S. !OO, 411 (19g3).
+w AMPR t. Sist. Rdim Maatrcr N,t9O DPR 8S4, 369 (mf4).
+la tuy6n Ton o. Serm,119 DPR 505, 620 (1984.
+131 Unitd Srates Trust Co. oJ NaD Ya*o, Nau lery, L37U.S.l,26 Ogm.
+tp Totel Petrcban huno Ri,, Cmp o. Aulor tad th los pucrtu dc ptsto Rico,zl} D?R 16, g2 (XI7II',.
+ts cott*io de Titulara M c-ottfotnhio Acquau*u o. Triple-s kopidait,Inc.,2la DSR34d, grl (wui]).
+PAc.27
+
+
+INrorl,G P@IIvo I R. C. DE LA C.428 I CoirErON D8 C,oBERNo
+identifica el remedio que las entidades deben procurar. La Secci6n 6, a su vez, hja
+cu6ndo nace ese deber de actuar. Ninguna de las dos disposiciones fija una fecha en
+que cese el suministro o en que NFEnergia deba entregar los muelles. La Exposici6n
+de Motivos, aunque atribuye incumplimientos al suplidor, identifica como medio para
+atenderlos el ejercicio de "Ios remedios contractuales y legales disponibles". La
+resoluci6n preserva las defensas de cumplimiento, excusa contracfual y subsanaci6n
+oportuna.la
+En el GSA, la AAPP o su representante designado conserva la facultad de exigir
+cumplimiento, y NFEnergia conserva la oportunidad de subsanar, controvertir la
+causal y solicitar el remedio provisional pactado. El mandato legislativo obliga a la
+instrumentalidad a actuar dentro de esas condiciones.ls
+En el arrendamiento, la expectativa protegida es el derecho a ocupar las
+instalaciones durante el t€rmino convenido, zujeto a las causas de terminaci6n que las
+partes pactaron. Ia medida preserva el derecho de NFEnergia a recibir los avisos,
+subsanar las faltas y reclamar los remedios que correspondan frente a Puertos.ls
+La Secci6n 4 del texto aprobado por la Ciimara exige que el Gobierno asegure
+suministro altemo y garantice la continuidad del servicio el€ctrico. En la vista, la
+AAPP advirti6 sobre el riesgo de cancelar antes de contar con una altemativa en
+operiaci6n. Las Secciones 1 y 4 obligan a las entidades a asegurar la continuidad del
+abasto mientras tramitan la terrrinaci6n. la continuidad del servicio el6ctrico exige
+activar de inmediato ambos procedimientos y cumplir las condiciones pactadas antes
+de hacer efectiva cada terminaci6n. Como la R. C. de Ia C.428 conserva las condiciones
+de terminaci6n, las defensas y los remedios de cada parte, esta Comisi6n concluye que
+medida no menoscaba las obligaciones contractuales y recomienda su aprobaci6n
+con enmiendas.l3T
+APLICABILIDAD DE LA CLAUSI,JLA DE FUERZA MAYOR: LA
+AVERiA DE ALTAMIRA NO EXCUSA LOS FALTANTES DE GAS EN
+PUERTO RICO
+rr R C. de la C. 428 de 29 de ochrbre de 2025, 4ta Ses. fu., 20ma Asam. Leg., exposici6n de motivos y
+secs. I y 5. ("iniciar inurediatammte los procedimimtos legales y administrativos necesarios para
+cancelar los conhatos").
+rs Gas Sales Agreem€nL SS 17.1(ii), 17.3.1, 2l.l-27.4 y 22.73, pAgs. 33,35,39 y t14. ("Nothing in this
+Article 21 shall prevent a Party from applying to the courts of Puerto Rico for urgent interim rclief,
+including injunctions or conservatory measures, prior to the final adiudication of a Dispute.")
+r$ contrato de arrmdamierto n{.sr. AP-17-18-(4F89, ads. 1,2(A),4(B), 19(AF(D) y 31(A), pegs.24,
+lG18 y 33. ("the time within which t essee shall cure the same shall be extmded for such period as may
+be necessary to complete the same with all reasonable diligmce"). Supplementary Agrc€rnent A-1,
+pegs. f-3.
+ts7 R C. de la C. 428 de 29 de octubre de 2025, 4la Ses. Ord., 20ma Asam. Leg., secs. I y 4. AAPP,
+Memorial explicativo sobre la R C. de la C. 4?3, p6gs. 20-22. ("podrla prolongar l,a neceaidad de utilizar
+combustibles m5s costosos y generar nuevas presiones financieras sobre el sistema el6ctrico'")
+IV
+PAG. 28
+
+
+INFoRME Pcnrvo I R C. DE L{ C. 426 I CoMsrON DE C,oBERNo
+La Comisi6n concluye que la averia de la turbina de Altamira, segrin qued6
+acreditada en el expediente, no rerlne los requisitos para excusar por fuerza mayor los
+faltantes de gas que NFEnergia le atribuy6. En el contrato de suministro de gas natural
+(GSA), NFEnerdu * oblig6 a entretar a la AEE las cantidades mensuales
+programadas en los puntos de entrega pactados. Las partes no condicionaron esa
+obligaci6n a que operara una planta determinada en M6xico. Lo que NFEnergia tenia
+que demoetsar era por qu€ la p€rdida de una fuente de producci6n le impidi6
+entregar el gas conhatado en Puerto Rico.ls
+El articulo 1166 del C6digo Civil de Puerto Rico dispone que, salvo los supuestos
+previstos por la ley o por la propia obligaci6n, "nadie responde de aquellos sucesos
+que no han podido preverse, o que, previstos, son inevitables". El articulo 1233
+reconoce fuerza de ley a 1o pactado. El articulo 1071, a su vez, dispone que "[]a
+obligaci6n de dar es gendrica si recae sobre cosas determinadas solo por su especie y
+su cantidad". Esa distinci6n importa aqui porque el GSA fij6 la cantidad de gas debida
+y el lugar de entrega, sin reservar a Ia AEE la producci6n de Altamira. Conforme al
+artlculo 1.176, la obligaci6n solo se extingue cuando, sin culpa del deudor y antes de
+que incurra en mora, "la prestaci6n se hace imposible total y definitivamente".l3e Al
+intelpretar el precepto anterior sobre caso fortuito, el Tribunal Supremo exigi6 que el
+incumplimiento pr€suponga impoaibilidad y no mera dificultad. En aquel caso, el
+custodio prob6 que el incendio comenz6 en un taller contiguo y acredit6 las
+precauciones adoptadas. En cambio, al rechazar esa defensa frente a una inundaci6n,
+el Tribunal Supremo advirti6 que, ante los hechos naturales, su cualidad de
+imprevistos "no es absoluta sino que es relativa y varia en cada caso, y que los
+fen6menos naturales ono siempre eximen de responsabilidad a titulo de caso forhrito
+o fuerza mayor>. [a doctrina recoge la misma distinci6n entre el origen extemo del
+suceso y la diligencia exigible para resistir sus efectos, atendida la dishibuci6n de
+riesgos que las partes acordaron.l{
+EI articulo 11 delGSA precisa el alcance de esa regla. La secci6n 11.1 concede relevo
+en la medida en que un evento fuera del control razonable de la parte impida, demore
+o interfiera con la prestaci6n, siempre que la parte haya actuado como operador
+razonable y prudente y que los efuctos del evento "could not be prevented or
+ts Gas Sales Agreemeal mhe la AEE y NFEnergIa LLC (4 de dicienrbre de 2025), gg 4.1(a), 4.4.1 y 15,
+p{gs. 16, 19 y 33. ('The Seller shall mate Gas available to the Buyer at the relevant Delivery Points.")
+AAPP, Memorial explicativo sobre Ia & C. de la C. 428 (1 de diciembre de 2025), plgs. 11-14.
+ls C6D. CIv. PR arts . 1U77, 1166 y l?53, 31 LPRA SS 9006, 93lB y 9754; art. 7176. Gas Sales Agreemmt,
+$$ 4.1(a) y 4.a'1, p{gs. 16 y 19. ("The Seller shall make Gas available to the Buyer at the relevant Delivery
+Points.")
+to Porto Rican & Arneri.an lns. Co. o. Dwdn Manunrl, 92 DyR 289, 292-2% (1965). Coone Morales,
+Emneraciin de rcsponsabilidad contractunl m tbnpos ilc ryndenin 55 Rev. Jur. uIpR 63,92-96 (zC2f).y6alr
+tanbi€n su an6lisis comparado en Eronzracihn de responsbilidad contnctul en tiempos de ryutmria: una
+ryotinutihn cofiWrathrista,S5 Rev. |ur. UIPR 99, 1$-109 (2021). V6ase, aderr6s, Rioera o. C-arfuban
+Home Const. Cor7., 100 DPR 105 (1971); 100 P.R.R f 6,116-tt7 (t97tl (traducci6n oficial).
+pl.c. 29
+
+
+IrsoRltE Posfivo I R C. DE r.A C.428 I Coi,ssroN DE CoBmNo
+overcome by the exercise of due diligence". La secci6n 11.1.1 menciona expresamente
+la instalaci6n de recibo o carga de gas natural licuado en Puerto Rico. La enumeraci6n
+admite otros eventos, y la secci6n 11.7 contempla los que afectan a terceros, zujetos a
+los mismos requisitos. La secci6n 11.2.3, ademris, excluye de la fuerza mayor los
+"events arising out of the Party seeking to daim Force Majeure's negligence or Willful
+Misconduct". Por tanto, la localizaci6n de la turbina en Mdxico y la intervenci6n de su
+fabricante obligaban a precisar cueles entregas resultaron afectadas y por cuanto
+tiempo. La secci6n 113 engia, ademiis, esfuerzos comercialmente razonables para
+reanudar el cumplimiento pleno cuanto antes.141
+La jurisprudencia federal que ha intelpretado cl6usulas de fuerza mayor con esa
+misma f6rmula en contratos de gas nafural confirma que el relevo no opera por la sola
+ocurrencia del evento. En Gul/Oil Corp. o. FERC, el Tribunal de Apelaciones de Estados
+Unidos para el Tercer Circuito resolvi6 que "[t]he nonperforming party has the burden
+of proof" y que el Buplidor 'must show that it exercised due diligence to overcome
+the effects of the specific force majeure event8". Afladi6 que el suplidor "must show
+that its source of supply was either unavailable or undeliverable due to force majeure
+occurrences". En Columbia Gas Transmission Corp. o. FERC,la controversia surti6 de "a
+mechanical failure that intermpted the provision of liquefied natural gas", y el
+Tribunal de Apelaciones para el Circuito del Distrito de Columbia confirm6 el rechazo
+de la defensa porque "[t]he record supports FERC's conclusion that Columbia could
+have 'prevented or overcome' the pump failure". Aunque el GSA se rige por el
+derecho de Puerto Rico, su secci6n ll.L adopta la misma exigencia de que los efectos
+del evento no pudieran evitarse ni superarse "by the exercise of due diligence". A la
+uz de estos precedentes, cuyo valor persuasivo reconoce esta Comisi6n, corr$pondfa
+a NFEnergia acreditar las gestiones realizadas para super.u los efectos de la averia
+de Altamira, incluidas aquellas dirigidas a procurar fuentes altemas de suminisko,
+y demostrar por qu6 tales alternativae r€sultaban inviables dentro de los pariimetros
+de diligencia y razonabilidad comercial establecidos en el propio conkato..lc
+El 5 de octubre de 2026, New Fortress Energy Inc. inform6 a la Comisi6n de Bolsa
+y Valores de Estados Unidos (SEC) que la unidad de licuefacci6n estaba fuera de
+servicio por una falla mecdnica en su turbina. En la misma divulgaci6n identific6 la
+posibilidad de adquirir gas de reemplazo en el mercado al contado y la incertidumbre
+sobre su precio. Segrin la AAPP, la 3PPO requiri6 informaci6n sobre las consecuencias
+de la falla y las altemativas de suministro el 5 de octubre de 2026, el 9 de octubre de
+2026 y el L3 de octubre de 2026. La AAPP inform6 que esos requerimientos quedaron
+lrr Gas Sales Agreement, SS 11.f, 11.1.1, 112.3, 11.3 y 77.7, gilgs. E-27. ("such Party having acted as a
+Reasonable and Prudmt q)erator and which effects could not be prevorted or overcome by the exercise
+of due diligence"). NFErrergh LLC, House fioint Rnolution 428. Request for Additiowl lnfumution (8 de
+diciembre de 2026), apartado m, ("Altam a Unit Outage"), p5g. 3. ("The repair is being performed by
+the turbine nanufacturer").
+ta Gulf Oil Corp. o. FERC,706 F.2d U (3d Cir. 1983). Coh mbia Gas Transnbsion Cory. o. FERC,44F.3d
+362 (D.C. Cir. 2m6). Gas Sales Agreement, S 11.1, pegE. 25-26. ("which effects could not be prcvmted
+or overcome by the exercise of due diligence").
+PAc. 30
+
+
+INFoRME Pogrlvo I R. C. DE rA C.426 I Coi,osroN DE GoBTERNo
+sin las respuest,rs sustantivas solicitadas. Consign6, adem6s, que el 29 de octubre de
+2026 el director general de NFEnergia reconoci6 bajo juramento ante la C6mara de
+Representantes que Ia empresa manejaba varias fuentes de suministro y que el GSA
+permit{a utilizarlas.rc
+Segln la AAPP, el 31 de octubre de 2026 se agotaron el gas disponible a bordo del
+Amur Rfuer y las existencias de los riltimos contenedores. NFEnergia curs6 el aviso de
+fuerza mayor por Altamira el I de noviembre de 2026. La secci6n 4.4.1 dispone que,
+"[i]f seller knows or has a reasonable basis to believe that it will not be able to mike
+all or any part of the scheduled Monthly Quantity of Gas available at a Delivery point
+at the Hourly Rate during any Month, it will promptly notify Buyer in advance of such
+failure to deliver". La secci6n 11.4.1 exigia comunicar incluso eI evento que pudiera
+dar lugar a una reclamaci6n posterior de fuerza mayor. La secci6n 11.8 dispone que
+"Force Majeure takes effect at the moment a Force Majeure event occurt not upon
+giving notice", pero esa regla presupone un evento que rerina los requisitos de Ia
+secci6n 11.1. Lo que pesa contra la defensa es que NFEnergia curs6 el aviso formal
+despu6s de agotarse el combustible, pese a los requerimientos que la 3ppO habia
+hecho para anticipar las consecuencias de la averia.l{
+En su ponencia, NFEnergia afirm6 que en el propio aviso ofreci6 conducir una
+licitaci6n por hasta 100,000 metros oibicos de gas natural licuado y poner sus buques
+a disposici6n para cargarlo, transportarlo y almacenarlo. La propueita identific6 una
+via concreta para procurar combustible. No acredit6 que hubiera un cargamento
+disponible de inmediato, ni precis6 qu6 ofertas habia solicitado NFEnergia antes de
+atotarse el inventario, qu6 volfmenes podia adquirir o en qu6 fechas podian
+entregarse.
+La secci6n 11.8 protege al operador frente a costos antiecon6micos durante una
+fuerza mayor acreditada. La advertencia general de la matriz sobre el precio en el
+mercado al contado no estableci6 el costo de sustifuir las entregas afectadas.
+NFEnergia estim6 en su aviso que reanudaria el cumplimiento plen6 en el cuarto
+trimestre de 2026, pero no acredit6 la base de ese estimado. La secci6n 11.4.2 eage ,'a
+bona-fide good faith estimate of when it shall be able to resume full performance"of its
+obligations". Todavia el 8 de diciembre de 2026, NFEnergia inform6i la Comisi6n que
+rs_New Fortress Energy Inc', Formulario &K (s de octubre de 2026), partida g.0r y apartado
+("cautionary statem"'.t Regarding Forward Looking statem€nts"). ("the Company,s ability to source
+replacement liquified-natural gas on the spot market, if necessary, or at commerciaily feasible prices,,).
+AAPP, Memorial explicativo sobre la R C. de la C. 428, p6gs. 12-14.
+:: _ . AAP!, Menorial explicativo 
+-sobre la R- C. de la C. 1128, p{gs. 12-14. ponencia de NFEnergia
+LLC sobre la R. C. de la c.428 (r de dicie.bre de 2026), p6g.3,n-. r0,y pag.16. Gas sales Agreemit,
+ss 4.4.1, 1L't-11.4.3 y 11.9 ptigs. 79 y zG2z. ('it will promptly notify ruyer in aavance of srich failure
+to deliverJ.
+PAc. 31
+
+
+I
+INFoRME Posmvo I R. C. DE LA C. 428 | CoMrsrON DE GoBcxNo
+seguia bajo investigaci6n Ia causa de la falla.16 En consecuencia, la Comisi6n coincide
+con Ia 3PPO, que el3 de noviembre de 2026 en representaci6n de la AEE y de la AAPP,
+rechaz6 la defensa de fuerza mayor de NFEnergia.
+ALCANCE DEL INFORME
+La Comisi6n solicit6 memoriales explicativos a la Oficina de Presupuesto de la
+Asamblea Iegislativa, la Autoridad para las Alianzas Priblico-Privadas de Puerto
+Rico, Ia Autoridad de Energia Eldctrica de Puerto Rico, eI Departamento de Desarrollo
+Econ6mico y Comercio, el Departamento de fusticia de Puerto Rico, Genera, LUMA
+Energy, LLC, el Negociado de Energia de Puerto Rico, la Autoridad de los Puertos de
+Puerto Rico y NFEnergia LLC.
+Al momento de la redacci6n de esre informe, la Oficina de Presupuesto de la
+Asamblea kgislativa, el Departamento de Desarrollo Econ6mico y Comercio, Genera,
+LUMA Energy, LLC y el Negociado de Energia de Puerto Rico no habian comparecido
+por escrito ante la Comisi6n.
+El 2 de diciembrc de 2026, la Cornisi6n celebr6 una vista priblica en la que
+depusieron representantes de NFEnergia LlC, la Autoridad de Energia El6chica de
+Puerto Rico, la Autoridad para las Alianzas Priblico-Privadas de Puerto Rico y la
+Autoridad de los Puertos de Puerto Rico. El Departamento de ]usticia de Puerto Rico
+se excus6, pero envi6 sus comentarios por escrito.
+AUTORIDAD DE ENERGIA ELfCTRICADE PUERTO RICO
+La AEE no endos6 la medida segrin aprobada por la Cdmara. Explic6 que el
+arrendamiento de Puertos y el contrato de suministro con NFEnergia "responden a
+finalidades distintas y se rigen por disposiciones que establecen sus propias
+obligaciones, causales de incumplimiento y mecanismos de terminaci6n". Por esa
+raz6rL estima que "no resulta conveniente establecer un mandato uniforme de
+terminaci6n para ambos conhatos sin considerar las circunstancias juidicas y
+operacionales que distinguen cada uno de ellos".
+La AEE precis6 que no es parte del arrendamiento nrlm. AP-17-1&(4){89 ni 1o
+administra, por Io que corresponde a la Autoridad de los Puertos evaluar si existen
+fundamentos para su terminaci6n anticipada. Explic6 que esa infraestructura permite
+la recepci6ry la descarga y la regasificaci6n del gas natural que utilizan determinadas
+unidades generakices.
+r/'5 
+NFEnergla LLC, ponencia sobre la R. C. de la C. t128, p6gs.1-4, nn. 10 y 14. Forrrulario 8-K (5
+de octubr€ de 2026), partida 8.01 y advertencia sobre declaraciones proepectivas. Gas Sales Agreement,
+SS 11.4.2-11.4.3 y 11.8, prig. 27. ("to incur uneconomic cost, make additional investments in new
+facilities, or bring into production existing or potmtial reserves not already flowing in support of this
+Agreement"). Contestaci6n de NFEnergia (8 de dicienrbre de 2@5), apartado ltr.
+PAG. 32
+
+
+INFoRrq Pcmvo I R. C. DE rA C. 428 I Cor,(srON DE coBERNo
+La AEE destaca, respecto del GSA, que la secci6n 17.1(vi) concede diez dias
+laborables para subsanar el incumplimiento debidamente notificado y que
+determinados remedios de terminaci6n requieren notificaci6n escrita con no menos de
+veintiocho dlas de anticipaci6n. La AEE puntualiz6 que "la terminaci6n no constituye
+necesariamente una consecuencia automdtica de la identificaci6n de un
+incumplimiento". Sostiene que toda terminaci6n debe estar precedida de una
+evaluaci6n coordinada entre la AEE y la AAPL a trav6s de la 3ppO, y no debe
+menoscabar la capacidad de la AEE para reclamar compensaci6n por incumplimientos
+previos.
+La AEE subraya que la secci6n 22.1.2.4 contempla la supervivencia del acuerdo de
+tolling aun cuando el GSA termine. La AEE advirti6 que ,,no basta con declarar
+terminado el GSA, es necesario i$egurar que el acceso de terceros a la infraestructura
+pueda mantenerse y que las altemativas de suministro est6n disponibles en
+condiciones compatibles con la continuidad del servicio el6ctrico".
+Segfn la AEE, el 30 de octubre de 2026 el juez pedro A. Delgado Hem6ndez
+concedi6 un entredicho provisional en el caso civil nrim. 3:2Gsr-0L42bpAD, aL
+determinar que existia una probabilidad sustancial de que la AEE prevaleciera en su
+reclamaci6n sobre las condiciones contractuales que obligan- a NFEnergia a
+implementar el tolling. El tribunal prohibi6 a NFEnergia impedir, obstaculizar o
+retrasar el suministro por suplidores alternos, o condicionarlo al pago de facturas
+controvertidas.
+La AEE cifr6 sus reclamaciones econ6micas en aproximadamente $101.3 millones
+en el caso civil nrim. 3:2Got-074?*PAD, arin pendientes de adjudicaci6n. solicit6,
+ademds, que el tribunal dedare que NFEnergia incurri6 en conducta intencional
+(willful Misconduct) o abandono deliberado de sus obligaciones, para reclamar
+cantidades superiores al limite de 940 millones anuales de la secci6n 12.5 del GSA.
+Ante las dudas sustanciales sobre la capacidad de la empresa para continuar como
+negocio en marcha, ha evaluado mecanismos judiciales adicionales para asegurar la
+efectividad de una eventual sentencia favorable.
+- La AEE inform6 que ella, la AApp, la 3ppo y Genera negociaron el suministro
+altemo con crowley, Naturgy y Javelin, y que el acuerdo con crowley esperaba la
+aprobaci6n de la |trnta de supervisi6n Fiscal. Advierte que la terminaci6; deiGSA ,,no
+constituye por sl misma rma soluci6n a las necesidades de abastecimiento de gas
+natural del sistema el6ctrico".
+La AEE recomienda enmendar la R. C. de la C. 42g para que, .,en lugar de ordenar
+directamente la terminaci6n de los contratos con NFE, reconozca expresamente las
+facultades y resporuabilidades de las respectivas entidades con-tratantes para
+determinar la procedencia de dicho remedio y ejercerlo conforme al marco iuridico y
+conhactual aplicable". Puntualiza que ese reconocimiento "no debe intelpretarse
+como una postura favorable a mantener a NFE como suplidor de gas nafural 
+-ni 
+como
+PAG. 33
+
+
+INrcRME Posrvo I R C. DE l.A C. 42E I ColflsON DE @BrERr.to
+una justificaci6n de sus incunplimientos contractuales". La AEE propuso esa
+enmienda para proteter las reclamaciones econ6micas pendientes, los derechos
+adquiridos por las instrumentalidades priblicas, las gestiones para facilitar el
+suministro por terceros y las determinaciones del Negociado de Energia.rft
+AUTORIDAD PARA LAS ALIANZAS PUBLICO-PRIVADAS DE PUERTO RICO
+ciaciones del acuerdo de peaje.
+La AAPP informa que el 5 de octubre de 2026 New Fortress Energy Inc. inform6 a
+la SEC que su instalaci6n Fast LNG de AltamirE M6xico, estaba fuera de sewicio por
+una falla mecdnica. Seg{n la documentaci6n examinada por la agencia, los
+requerimientos de informaci6n que la 3PPO curs6 el 5 de octubre de 2025, el 9 de
+octubre de 2025 y el 13 de octubre de 2025 no recibieron las contestaciones sustantivas
+solicitadas. La llegada del Amur River el 13 de octubre de 2026 no restableci6
+completamente el suministro, y el 31 de octubre de 2026 se agot6 el gas a bordo de esa
+embarcaci6n y el de los riltimos contenedores ISO.
+I^a AAPP cuestion6 la defensa de fuerza mayor que NFEnergia invoc6 el 1 de
+noviembre de 2026 por la averia de Altamfua. Explic6 que, a juicio del Gobiemo, el
+GSA no designa esa instalaci6n como fuente exclusiva u obligatoria de combustible y
+las circunstancias descritas no satisfacen los requisitos de la defensa. El director
+general de NFEnergia reconoci6 baio juramento ante la Cdmara de Representantes, el
+6 AEE, Memoriol expliutioo sbre la R. C, de la C. 428, p6rgs.11-12. ("en lugar de ordenar directamente
+la terminaci6n de los contratos con NFE, reconozca expresamente las facultadm y responsabilidades de
+las r€spectivas mtidades contsatantes para determinar la proc€dencia de dicho remedio y ejercerlo
+conforme al marco luridico y contractual aplicable").
+La AAPP comparte el objetivo de la medida y obieta el mandato uniforme de
+terminaci6n. Sostiene que Ia AEE y Puertos deben eiercer sus respectivos derechos
+conforme a las causas, avisos y remedios de cada contrato y proteger la continuidad
+del servicio el6ctrico.
+La AAPP sefrala que las deficiencias en las entregas de combustible de NFEnergia
+obligaron a utilizar combustibles sustitutos, principalmente di6sel, elevaron los costos
+de producci6n y comprometieron recursos de la AEE. Advierte, ademiis, que cualquier
+determinaci6n debe enmarcarse dentro del Articulo tr, Secci6n 7 de la Constituci6n de
+Puerto Rico, relativo a la prohibici6n de leyes que menoscaben las obligaciones
+conhacfuales.
+Se6in la AAPP, el 16 de septiembre de 2026las unidades 5 y 6 de la Central San
+|uan y unidades temporeras TM2500 de San Juan y Palo Seco experimentaron
+deficiencias en el suministro por las dificultades de entrada del buque Amur River, y
+el 22 de septiembre de 2026 la 3PlaO notific6 la activaci6n del mecanismo de peaje.
+La AAPP subraya que la secci6n 22.12.4 contempla la supervivencia del acuerdo
+de tolling aun cuando el GSA termine, pero distingue entre la supervivencia de un
+acuerdo debidamente forrralizado y la posibilidad de continuar edgiendo su
+formalizaci6n una vez terminado el GSA. El 1 de diciembre de 2025 continuaban las
+PAG. 34
+
+
+INFoRME Poe[rvo
+R. C. DE LA C. 428 | CoItrsrON DE GoBrRNo
+29 de octubre de 2026, que la empresa gestiona un portafolio de fuentes y que el
+contrato no limita la procedencia del combustible. la AAPP sostiene que la
+notificaci6n de fuerza mayor no exime a NFEnergia de subsanar los incumplimientos
+notificados, no suspende el t€rmino de subsanaci6n y no la releva de su
+responsabilidad econ6mica, incluidos los pagos de Deliver-or-Pay baio las secciones
+4.4.2y 4.4.3.
+La AAPP inform6 que estableci6 salvaguardas para la negociaci6n del suministro
+altemo, incluida la prohibici6n de que Genera negociara suministro con NFEnergia o
+sus afiliadas. Segr.in la AAPP, los suplidores han expresado reservas sobre asumir
+obligaciones frente a NFEnergla respecto de una infraestrucfura que no controlan, y la
+posici6n del Gobiemo ha sido que el acuerdo de tolling se suscriba directamente entre
+el suplidor alterno y NFEnergia, sin que la AEE asuma riesgos operacionales.
+La AAPP identific6 las determinaciones del Negociado de Energia en el Caso Nrim.
+NEPR-MI-202G0001 que han diferido la recuperaci6n tarifaria de costos de
+combustible en controversia. La AAPP advirti6 que cancelar el contrato antes de
+asegurar el abasto altemo expone al sistema eldctrico a un uso prolongado de
+combustibles mis costosos.
+EI 11 de diciembre de 2026, el asesor legal general de la AAPP, trdo. Lionel E.
+Santa Crispin, contest6 el requerimiento de informaci6n formulado en la vista priblica
+del 2 de diciembre de 2026. La AAPP refiri6 el requerimiento a la 3PPO y remiti6 a la
+Comisi6n a los documentos identificados como I y II en los archivos electr6nicos que
+acompafl6 a su contestaci6n.
+La AAPP recomienda que la R. C. de la C. 428 reconozca expresamente las
+facultades y responsabilidades de las entidades contratantes para evaluar y ejercer los
+remedios disponibles, incluida la terminaci6n de sus contratos con NFEnergia, en
+lugar de disponer la terminaci6n mediante un mandato general. La agencia puntualizx
+que su posici6n no constituye una defensa de la permanencia de NFEnergia como
+suplidor. A su juicio, el ejercicio de esos remedios debe sustentarse en fundamentos
+juridicos suficientes, presewar las redamaciones econ6micas pendientes y no
+comprometer los mecanismos contractuales y judiciales que viabilizan el suministro
+altemo.
+AUTORIDAD DE LOS PUERTOS DE PUERTO RICO
+La Autoridad de los Puertos de Puerto Rico expres6 que ,,no se opone a la
+aprobaci6n de la R. C. de la C. 428". Explic6 que la medida, ,,aunque utiliza un
+lenguaje unitario, incide sobre dos tipos de contratos distintos, de naturaleza, objeto,
+causa y r6gimen de terminaci6n diferentes". A juicio de Puertos, el derecho a terminar
+un contrato "no lo crea una resoluci6n conjunta: surte del propio contrato o de la ley
+vigente al momento de su otorgamiento".
+Puertos solicita que la medida reconozca expresamente que su contrato es un
+arrendamiento de propiedad portuaria, distinto de los contratos de compraventa y
+suministro de gas natural de ta AEE y la AAPP. solicita que su terminaci6ry o la
+PAc. 35
+
+
+IrcoRME P6rlvo I R. C. DE l^ C. 42E I CoMslON DE @BrERI.lo
+eliminaci6n de la exclusividad de uso, se ajuste a los t6rminos del contrato y a Ia
+Iegislaci6n aplicable. Tambi6n pide que se consulte al Departamento de Justicia y se
+atienda con deferencia su criterio sobre posibles defectos constitucionales. Pide que el
+proceso de cancelaci6n del arrendamiento se coordine con el de los contratos de
+suministro, y que el plan de suministro altemo de la Secci6n 4 incluya expresamente
+a Puertos y el acceso a la infraestructura portuaria.
+Puertos sostiene que los incumplimientos descritos en la Exposici6n de Motivos
+conciemen principalmente al suministro de gas. La facultad de reclamar por esas faltas
+corresponde, s€gdn Puertos, a la AEE y a la AAPP.
+Para abrir los muelles y el temrinal al Gobiemo y a otros suplidores, Puertos
+propone proceder "con menor riesgo de litigio" mediante una enmienda que convierta
+el uso exclusivo en un uso no exclusivo o de acceso abierto, sujeto a las tarifas y reglas
+operacionales que establezca Puertos. La corporaci6n priblica advierte, asimismo, que
+Ia frase "cualquier acuerdo suplementario relacionado a dichos contratos" plantea
+dudas sobre la inclusi6n del mecanismo de peaje y de los acuerdos de uso de
+instalaciones que se negocian bajo la supervisi6n del tribunal federal. Puertos
+recomend6 preservar esos acuerdos para mantener el acceso al suministro altemo.
+Puertos informa que mantiene bajo evaluaci6n el cumplimiento de la arrendataria,
+en coordinaci6n con el Departamento de Justicia. Asimismo, advirti6 que la
+continuidad del abasto depende del orden en que se tramiten las terminaciones. Si se
+terminan primero los contratos de suministro mientras subsiste el arrendarniento, un
+suplidor altemo podria quedar sin acceso a los muelles A y B, pues el mecanismo de
+peaje forma parte del contrato de suministro de 4 de diciembre de 20?5 y no del
+arrendamiento. Segrin Puertos, el Gobiemo "podrfa perder el rinico mecanismo
+contractual de acceso de terceros al terminal, en un momento en que no existe
+infraeskuctura altema". Si, por el contrario, se termina primero el arrendamiento,
+perderia las instalaciones mediante las cuales recibe y procesa el gas que
+entrega a la AEE.
+Puertos invoca tambiEn la secci6n 204(a) de PROMESA, que requiere remitir a la
+|unta de Supervisi6n Fiscal toda ley con un estimado formal de su impacto fiscal, y la
+secci6n 108(a)(2), que prohibe implantar leyes que menoscaben los prop6sitos de dicha
+legislaci6n, conforme a tE U.S.C. $$ 214a(a) y 2128(a)(2).
+Puertos recomienda distinguir sus obligaciones como arrendadora de las que la
+medida impone a la AEE y a la AAPP bajo el contrato de suministro. Recomienda
+tambi6n incluir en la Secci6n L, respecto a todas las entidades, la frase "conforme a los
+t6rminos de los contratos y la legislaci6n aplicable". Respecto al arrendamiento,
+propone reconocer vias alternas a la cancelaci6n total, como la eliminaci6n o limitaci6n
+de la exclusividad para permitir el acceso abierto, la terminaci6n negociada y la
+adquisici6n de los derechos e instalaciones mediante los mecanismos que Provee el
+ordenamiento, incluidos los de su ley orgiinica. Puertos ProPone identificar los
+"acuerdos suplementarios" y excluir expresamente el mecanismo de peaje y los
+acuerdos de uso de instalaciones mientras no exista infraestructura altema. Solicita el
+criterio del Departamento de Justicia y Pide que se le conceda deferencia. Propone
+PAG. 36
+
+
+ITGoRME Pcrrlvo I R C. DB L C. 428 I ColflsroN DB GoBTERNo
+DEPARTAMENTO DE IUSTICIA DE PUERTO RICO
+NFENERGTA LLC
+PAc. 37
+establecer una seorencia ordenada de terminaci6n y enmendar la Secci6n 4 para
+incluir a Puertos y el acceso a la infraestructura portuaria y al terminal en el plan de
+continuidad del suministro.
+El Departamento de Justicia explic6 que se abstuvo de formular trna
+recomendaci6n porque la medida "trata asuntos que se encuentran ante la
+consideraci6n del Tribunal de Estados Unidos para el Distrito de Puerto Rico", en el
+caso civil nfm. 3:2&cv{1423-PAD, de modo que la acci6n pendiente "versa sobre
+asuntos intrinsecamente relacionados con lo propuesto por la pieza legislativa". Por
+ello, expres6 que "estd impedido, en este momento, de comentar sobre los m6ritos de
+la Resoluci6n Conjunta de la Cimara 428".
+El Departamento neconoce que el buen funcionamiento del sistema eldctrico es un
+asunto de alto inter€s priblico. Afirma que la Constituci6n confiere al Poder Legislativo
+la facultad de aprobar leyes para promover la protecci6n de la vida, la salud y el
+bienestar priblico, y cita para ello el Articulo tr, Secci6n 19 de la Constituci6n de Puerto
+Rico y Blez Galib y otros o. Comisiin Estatal ile Elecciones y ofros, 152 DPR 382, 400 (2000).
+fusticia vincula la medida con esos fines priblicos.
+Segin el Departamento, la demanda federal muestra que la AEE "ya inici6 los
+trdmites legales correspondientes" para reclamar el incumplimiento contractual en el
+suministro de gas natural, incluidas las medidas para asegurar el suministro altemo
+mediante la activaci6n de la cliiusula de peaje (tolling).
+NFEnergia LLC se opuso a la medida al considerar que ha actuado conforme a su
+contrato en cada etapa y que "[e]l contrato es la via para que el gas llegue; cancelarlo
+no lo trae". Sostiene, ademds, que "[n]o hay raz6n alguna para que, por ffat legislativo,
+se ordene la cancelaci6n o el menoscabo de obligaciones contractuales pactadas
+conforme al marco constitucional, legal y regulatorio de Puerto Rico".
+NFEnergia sostiene que el contrato vigente, otorgado el 4 de diciembre de Z0?5,
+redujo el t6rmino de quince a siete afros, elimin6 las cldusulas de exclusividad y se
+anunci6 con un ahorro estimado de mds de $50 millones al aflo. Argumenta que el
+acceso al puerto, las reclamaciones por entregas y el acceso de otros suplidores al
+terminal estiin regulados por el contrato, el cual opera "asignando riesgos,
+estableciendo procedimientos de notificaci6n, concediendo periodos para subsanar
+incumplimientos, definiendo remedios especificos y disponiendo mecanismos para la
+resoluci6n de disputas".
+NFEnergia indica que el 1 de noviembre de 2026 notific6 a la AEE, a la 3ppO y a la
+AAPP un evento de fuerza mayor en la instalaci6n de la que obtiene el gas natural
+licuado. En esa notificaci6n, segrin expone, estim6 reanudar el cumplimiento pleno en
+
+
+INFoRT\dE Pofinvo I R. C. DB ll, C.428 I ColqsON DE GomRNo
+es inmediata, pues el arrendamiento requiere causa, notificaci6n, t6rmino para
+subsanar y aviso de no menos de treinta dias. Aiade que la cancelaci6n deia a Puerto
+Rico sin las protecciones del contrato y no resuelve los problemas de acceso al puerto.
+En su memorial, NFEnergia ofreci6 continuar el cumplimiento, restablecer el
+suministro pleno en el cuarto trimestre de 2026, mantener su terminal disponible para
+otros suplidores y colaborar con la reforma del practicaje. Concluye que existe "un
+camino mds corto que cancelarlo: requerir que se use lo que el contrato ya provee y
+darle al regulador del practicaje la herramienta que le falta".
+VrsrA prrBucA DEL 2 DE DTCTEMBRE DE 2025
+Durante la vista pfblica celebrada el 2 de diciembre de 2026, el presidente de la
+Comisi6n inquiri6 al representante de NFEnergia sobre la fecha en que se notific6 a la
+AEE la advertencia relacionada con la situaci6n financiera de su compafria matriz. El
+representante rechaz6 que la matriz se encontrara en estado de insolvencia, hizo
+referencia a la renovaci6n de la carta de cr6dito y sostuvo que la AEE habia recibido
+la notificaci6n correspondiente. Sin embargo, a preguntas del presidente de la
+Comisi6n, no pudo precisar la fecha en que se curs6 dicha notificaci6n. Del Formulario
+PAc. 38
+el cuarto trimestre de 2026, ofreci6 conducir una licitaci6n por hasta 100,000 mehos
+cribicos de gas natural licuado y puso sus buques a disposici6n.
+NFEnergia informa que el 2 de noviembre de 2026 certific6 ante el cibunal fuderal
+que su terminal de San |uan y sus instalaciones de Palo Seco estaban disponibles para
+rccibir gas de terceros, y sostiene que ese acceso "existe porque existe eI contrato que
+la medida propone cancelar".
+NFEnergia impugna las premisas de la Exposici6n de Motivos. Sostiene que
+ningrin foro ha determinado que incumpla de forma recurr€nte o intencional, y que el
+Negociado de Energia expres6 en su Resoluci6n del 4 de octubre de 2025 que la suma
+diferida "no constituye una determinaci6n de responsabilidad". Expone, ademiis, que
+el 18 de septiembre de 2026 el tribunal federal prohibi6 el movimiento del buque
+Amur River y que el 1 de octubre de 2026 autoriz6 su entrada.
+NFEnergia sostiene que el arrendamimto solo le concede atraque de segunda
+preferencia, sujeto a la primera preferencia de la AEE, y uso exclusivo de 6reas
+abiertas, oficinas y almacenes. Sostiene, ademiis, que la instalaci6n opera con una
+autorizaci6n temporera de la FERC desde el 19 de marzo de 2021 y que no es suplidor
+rinico, pues Naturgy suple Costa Sur y EcoEl6ctrica.
+NFEnergia sostiene que Ia medida omite hes circunstancias: que una orden judicial
+impedia la entrada del buque, que el acceso al puerto depende del servicio de
+practicaie regulado por el Estado y que el contrato vigente fue negociado por la
+presente Administraci6n. Afrade que el 23 de noviembre de 2026 venci6 el pago de
+facturas de gas natural sin que se realizara.
+NFEnergia sostiene que, aun despu6s de la cancelaci6n, cualquier suplidor
+necesitaria la misma terminal, canal, atracadero y priicticos, que se renuncia a un
+ahorro anunciado por el Gobiemo de mds de 950 millones al afio y que la cancelaci6n
+
+
+lNrcR[.rE Po6r[vo I R C. DE lA C.,UB I ComsrON Ds GoBE .ro
+10Q presentado ante la Comisi6n de Bolsa y Valores de Estados Unidos (SEC, por sus
+siglas en ingl6s) el 1.5 de noviembre de 2026 surge que la gerencia de New Forkess
+Energy Inc. reconoci6 la existencia de dudaa sustanciales sobrc la capacidad de la
+compafria para continuar eus operacionea.
+Por su parte, el asesor legal general de la AApp declar6 que dicha
+instrumentalidad advino en conocimiento de la reeskucturaci6n de la deuda de la
+compafria a trav€s de los medios de comunicaci6& por lo que solicit6 informaci6n al
+respecto por conducto de la 3PPo. Mediante comunicaci6n de 15 de jtrnio de 2025,
+NFEnergia reconoci6 que no habia cursado notificaci6n alguna sobre los
+procedimientos relacionados con sus afiliadas, por entender que ni esta ni su
+compafria mahiz figuraban como deudoras en dichos procedimientos. los planes de
+reestructuraci6n promovidos por dos subsidiarias indirectas fueron reconocidos por
+el rribunal de Quiebras al amparo del capihrlo 15 del c6digo de euiebras federal el
+29 de junio de 2026. Posteriormente, la propia compaflia matriz inform6 a la sEC que,
+mediante dichos planes, reestructur6 su deuda el 11 de septiembre de 2026.
+A requerimiento de esta Comisi6ry el director ejecutivo interino de la AEE
+certific6, que al 4 de diciembre de 2026, que de una brisqueda en los archivos
+electr6nicos de su oficina no surgia comunicaci6n alguna de NFEnergia relacionada
+con la pdrdida de capacidad crediticia del garante. En su contestaci6n de g de
+diciembre de 2026, NFEnergia sostuvo que su compafria matriz continuaba
+cumpliendo con los criterios de cualificaci6n crediticia y, en apoyo de su contenci6n,
+hizo referencia a las comunicaciones de 15 de junio y 24 ie agoito de 2026. Del examen
+de ambas comunicaciones surge que estas se cursalon m respuesta a requerimientos
+de la 3PPO y que anteceden a la divulgaci6n efectuada ante IJsEC el 16 d-e noviembre
+de 2025. Por consiguiente, ninguna de ellas acredita la fecha en que, segrin lo declarado
+por el representante de NFEnergia durante la vista priblica, se notific6 a la AEE sobre
+dicha divulgaci6n.
+- sobre este particular, esta comisi6n entiende que, si bien la renovaci6n de la carta
+de cr6dito por 910 millones acredita la vigencia dei compromiso asumido por Natixis
+frente a la AEE, dicha renovaci6n resulta insuficiente para acreditar la capacidad
+financiera a5{ual y futura de New Fortress Energy Inc. pira responder * ""lidud d"
+garante. De hecho, en su contestaci6n de 8 de diciembre d e 2026) lapropia NFEnergia
+reconoci6 que la carta de cr6dito y la garantia otorgada por su 
+-compafri" 
+-utl.i,
+constituyen obligaciones independientes. Aunque sostuvo que esta fltima continuaba
+cumpliendo con los requisitos de cualificaci6n crediticia uit"blecidos en el contrato,
+omiti6 identificar el criterio financiero que satisfacia, asi como proveer los c{lculos o
+la clasificaci6n crediticia que sustentaran su alegaci6n.
+- __E^ aurt o 1 las intemrpciones en el suministro de gas natural, el representante de
+NFEnergia confirm6 que, a la fedra de la vista priblica, las instalaciones de Altamira
+afn_no operaban con regularidad. segrin surge del expediente, el 1 de noviembre de
+2o26, NFEnergia notific6 a la AEE, a la 3ppo y a la AApp la ocurrencia de un evento
+de fuerza mayor.
+PAG. 39
+
+
+lNmRlr! P6rrlvo I R C. DE u C.,128 I CoMsnoN DE GoBmNo
+Durante el interrogatorio, la Comisi6n cuestion6 las razones por las cuales
+NFEnergia aguard6 hasta la vispera de invocar la defunsa de fuerza mayor pi[a
+advertir sobre el inminente agotamiento de las reservas de gas naturaf mixime
+cuando, desde el 5 de octubre de 2026 (casi un mes antes), su compafria matriz habia
+divulgado la incertidumbre existente en tomo a la reparaci6n de las instalaciones de
+Altamira. A preguntas de la Comisi6n, el aseaor legal general de la AAPP aclar6 que
+el contrato de euministro de gas natural no designaba a Altamira como fuente
+exclusiva de abastecimiento. Por su parte, la AEE inform6 en su memorial explicativo
+que las reclamaciones econ6micas pendientes de adjudicaci6n ante el Tribunal de
+Distrito de los Estados Unidos para el Distrito de Puerto Rico ascendian a
+aproximadamente $101.3 millones (esta cifra sigue ascendiendo en la medida en que
+pasa el tiempo).
+En lo concemiente al acceso de suplidores alternos a las instalaciones portuarias,
+del examen del contrato de arrendamiento surge que Ia AEE ostentaba la primera
+preferencia de atraque en aquellas 6reas de los muelles A y B en las que se reconocia
+a NFEnergia una segunda preferencia. Asimismo, el mecanismo contractual de peaie
+(follizg) permitia recibir, proc€sar y entregar gas natural proveniente de otros
+suplidores mediante la utilizaci6n de las irstalaciones de NFEnergia. Sobre este
+particular, el asesor legal general de la AAPP manifest6 que el acceso del suplidor
+altemo continuaba en controversia. El presidente de la Comisi6n puntualiz6 que dicho
+asunto se encontraba ante la consideraci6n del tribunal federal.
+Por otro lado, el director ejecutivo de la Autoridad de los Puertos manifest6 que
+el contrato de arrendamiento carecia de una cliiusula de terminaci6n por conveniencia
+y que, a la fecha de la vista priblica, dicha instrumentalidad no habia identificado un
+mecanismo que le permitiera enmendar el contrato para modificar las disposiciones
+relativas a la exdusividad. Asimismo, indic6 que, tras consultar esa misma mafrana
+con el director financiero de la Autoridad de los Puertos, este le inform6 que
+NFEnergia se encontraba al dia en sus pagos. Tal aseveraci6n encuentra apoyo en los
+registros contables de la Autoridad de los Puertos, de los cuales surge que la cuenta
+de arrendamiento reflejaba un saldo de cero al 10 de noviembre de 2026.
+Posteriormente, mediante comunicaci6n de 7 de diciembre de 2026, dicha
+instrumentalidad aclar6 que la factura por concepto del servicio de agua del muelle C
+correspondia a NFE Power PR LLC y que, el 4 de diciembre de 2026, su Oficina de
+Finanzas habia certificado que NFEnergia LLC no mantenia deuda algrrna con la
+Autoridad de los Puertos por dicho concepto.
+A preguntas de la Comisi6n sobre si las internrpciones en el suministro de gas
+natural constituian un evento de importancia significativa, segrin contemplado en el
+articulo 7(A) del contrato de arrendamiento, el director ejecutivo de la Autoridad de
+los Puertos respondi6 en la afirmativa, aunque aclar6 que se expresaba a tihrlo
+personal. Asimismo, estim6 que el costo de activar la cldusula de relocalizaci6n
+ascenderia a mds de $70 millones. No obstante, durante la vista pfblica, la Autoridad
+de los Puertos no anunci6 haber adoptado una determinaci6n institucional dirigida a
+relocalizar a NFEnergia.
+PAG. 40
+
+
+INFoRME Pcrryo I R C. DE r.^ C. !t2E I Cor"nsroN DE CoEERNo
+Finalmente, la Comisi6n examin6 el cumplimiento de las obligaciones impuestas
+a NFEnergia en virtud de los articulos 4 y 32 del contrato de arrendamiento. Durante
+el interrogatorio, el director eieortivo de la Autoridad de los Puertos reconoci6 que las
+instalaciones operaban al amparo de la autorizaci6n provisional concedida el 19 de
+marzo de 2021 y que dicha instrummtalidad se encontraba a la espera de una
+contestaci6n sustantiva de la Comisi6n Federal Reguladora de Energia (FERC, por sus
+siglas en ingl6s) sobre los permisos correspondientes. Sobre este particular, eata
+Comisi6n concluye que la facultad de la Autoridad de loe Puertoe para exigir el
+cumplimiento de laa obligaciones contraidas por NFEnergia en virtud del contrato
+de arendamiento no esti supeditada a que la FERC emita inetrucciones a esos
+efectos.
+Al amparo del articulo 1.007de la l,ey Nrim. 107-2U0, *gtnerunendada, conocida
+como "C6digo Mtrnicipal de Puerto Rico", la Comisi6n cErtifica que la medida no
+impone obligaciones econ6micas a los presupuestos municipales.
+CONCLUSI6N
+La Comisi6n de Gobierno recomienda aprobar con enmiendas la R. C. de la C.
+tl28 y ordenar el inicio inmediato de los procedimientos de cancelaci6n de los dos
+conkatos con NFEnergia LLC. La continuidad del servicio el6ctrico justifica el
+ejercicio del poder de raz6n de Estado que reconoce el Articulo tr, secci6n 19 de la
+constitucidn de Puerto Rico.le La secci6n 1 del texto aprobado por la Cdmara ordena
+"iniciar inmediatamente los procedimientos legales y adminishativos necesarios para
+cancelar los contratos". La medida respeta la prohibici6n constitucionai de
+menoscabar las obligaciones contractuales porque exige a la AApp y a puertos ejercer
+las-facultades que ya pactaron, con las causales, los avisos y los remedios propios de
+cada contrato.laE
+^. MET_rgfu se oblig6 a poner el gas nominado a disposici6n de la AEE. El C6digo
+civil de 2020 permite resolver el contrato de suministro cuando la falta en una entre[a
+es significativa y tiene una importancia tal que disminuye razonablemente '.ia
+confianza en la exactitud de los cumplimientos posteriores. El rribrnal de Distrito
+consign6 que las unidades 5 y 6 de san Juan operaban con didsel desde el 15 de
+septiembre de 2026. El 2 de octubre de 2026, NFEnergia condicion6 la reanudaci6n del
+ro Bda, Galib y otrw o. Comisifin Estetal ilc Eta:cionx y otros, 152 DpR 3E2, 400 (2m0).
+ll-goNsr:PR ar! tr; $$ 7 y 19; CONST. EE. UU. arr I, S tO cL 1; R C. de la C. !o8 de 29 de ochrbre de
+2(}26 4ta Ses. Ord.,20ma Asaru kg., sec. f .
+PAG. 41
+IMPACTO FISCAL MUNICIPAL
+
+
+INroRMr Posmvo I R C. DE rA C. 428 I Col{gON DE coBERNo
+suministro a una modificaci6n de la orden sobre r€tenci6n de pagos y a que la AEE
+confirmara que pagaria los balances pendientes. La SPPO le exigi6 cumplir.tle
+El 5 de octubre de 2026, New Forhess Energy Inc. Dvulg6 a sus accionistas Ia
+averia de su instalaci6n de Altamira. Al invocarla como fuerza mayor el 1 de
+noviembre de 2026, NFEnergia activ6 su obligaci6n de facilitar el acceso de otros
+suplidores al terminal. La secci6n 22.12.1 del GSA obliga a la vendedora a concertar
+acuerdos de peaje para recibir combustible de terceros cuando declara fuerza mayor o
+deja de entregar conforme a la secci6n 4.4.1. El 30 de octubre de 2026, el Tribunal de
+Distrito orden6 provisionalmente a NFEnergia divulgar informacidn operacional y
+abstenerse de obstaculizar ese acc€so. El 3 de diciembre de 2026, al aprobar
+condicionalmente la contrataci6n con Crowley, Ia ]unta de Supervisi6n Fiscal coruign6
+que el acuerdo de peaje seguia pendiente. Los faltantee documentados y la necesidad
+de asegurar el acceao de otros suplidores iustifican que la AAPP, por conducto de la
+3PPO, prosiga de inmediato el procedimiento de terminaci6n del GSA.1m
+Para hacer efectiva la terminaci6n por falta de entrega, la secci6n 17.1(v) exige
+conciliar las nominaciones vinculantes con el gas puesto a disposici6n durante un
+periodo de doce meses, descontar los faltantes excusados y acreditar el umbral
+contractual del cincuenta por ciento. Para terminar por una obligaci6n material
+distinta, como la de concertar el acuerdo de peaje, la secci6n 17.1(vi) edge identificar
+la falta imputable a NFEnergia. La AAPP inform6 que la 3PPO curs6 eI aviso de
+incumplimiento el 24 de octubre de 2026 y que se entr€g6 por coneo certificado el 30
+rie G€nera P& Motion in Partial Compliance with Resolution and Order of September 25, 2026 and to
+to Fouth Request for lnformatioo NEPR-MI-2020{D1 (15 de octubre de Z02Q, respu€sta
+a.7b), peg.16. ("For the period of frme through Septerrber 2026 Seller did not make available certah
+quantities nominated by Genera for such period.") Orden de 2 de octubre de 2026, P ,R. Elcc. Power A h.
+o. NFEnergla LLC, nrirn. 3:2Gcv{1621-MAJ (D.P.R), ECF nrim. 18, p5g. 6. ("PREPA has been running
+San Juan Units 5 and 6 on diesel since Septemb€r 16, 2026.") NFEnergia, Puedo Rico Energy Burau,
+Resolution and Order (Case No: NEPR-MI-202&0001), calta d€ 2 de octubre de026, pig.3, pirnto grc
+comienza ("As a result of the above"). ("NFE requires PREPA to explicitly confirrr that it will pay
+outstanding balances as required under the GSAs.") 3PPO, Response to NFE L€tter of October 2, 2025
+- Seller's Continuing Obligation to Deliver Gas under the Gas Sales ASreement [...] (2 de octubre de
+2025), apadado ("Seller's Obligation to Deliver Is Unconditional Except as the Agreemmt Provides").
+("Seller's obligation to deliver Gas remains in full force and effect and 3PPO will enforce it.")
+r$ New Forkess Energy hrc., Form 8-K (5 de octubre de 2026), partida 8.01. ("the Company's Fast LNG
+unit is offline following a mechanical issue with the facility's gas turbine"). NFEnergh LLC, House
+Joint Resolution 428. Request for Additional lnformation (8 de diciernbre de 2026), apartado Itr,
+("Altamira Unit Outage"). AAPP, Memorial explicativo sobre la R C. de la C. 428, pigs. 1F14. Gas
+Sales Agreemmt, $$ 4.4.1,22.12.7 y 22.73(b), p6gs. 19 y,14. ("Seller will mter into tolling arrang€mmts,
+consistent with the terms set forlh h Schedule 5, permifting Buyer to deliver third-party LNG to Seller's
+Facilities"). Temporary Restraining Order de 30 de octubre de 2026, P.R. Elec. Pouxr Auth. o. NPEnngia
+LLC nrim. 3:26-cv-01423-PADIIRV (D.P.R), ECF niLru 2( p6gs. {-6. ("NFE shall refrain from mtering
+into any agr€ement, or taking any other action, that would prevent or delay the receipt at NFE's facilities
+of lNG supplied by a third party for plaintilf [...]"). ]unta de 9upervisi6n Fiscal Crowley LNG Puerto
+Rico, LLC (E*itmcy Procurement) (3 de diciembre de 2026), pdg. 2. ("no tolling agreem€nt is yet in
+place")-
+tt
+PLc. 42
+
+
+INFoRME PGrEvo I R C. DE L^ C. 428 I Cor\fsnON DB GoBEnNo
+de octubre de 2026. La AAPP debe verificar la obligaci6n que identific6 el aviso,
+acreditar su entlega conforme a la secci6n 19.1.4 del GSA y determinar si la falta
+persisti6 al vencer los diez dlas laborables de subsanaci6n o la extensi6n pactada para
+una correcci6n diligente. En ambas vlas, la secci6n 17.t exige un aviso de terminaci6n
+que detalle la causal con al menos veintiocho dias de antelaci6n y que esta subsista al
+concluir ese t6rmino. En cuanto a la garantia de la matriz, corresponde a la AApp, y e
+su dia al rribunal determinar si New Fortress Energy [nc. conserv6 la cualificaci6n
+pactada y, de haberla perdido, si NFEnergia cumpli6 el t€rnino de sustituci6n de la
+secci6n 10.2.2.1s1
+En los muelles A y B, Puertos debe iniciar el himite para r€cuperar el acceso a
+las instalaciones que necesita Puerto Rico para recibir combustible de okos
+suplidores, Puertos ejerce esa facultad como arrendadora bajo su ley orgdnica.rsz Al
+arrendamiento otorgado el 3 de mayo de 2018 le aplica el C6digo Civil de 1930, que
+reconoce la fuerza obligatoria de lo pactado y la resoluci6n por incumplimiento de
+obligaciones reciprocas.rs3 ta solicitud de dragado que public6 ef Cuerpo de
+lngenieros y la consulta que Puertos dirigi6 a la FERC el 19 de octubre de 20i6 para
+precisar las autorizaciones operacionales justifican una determinaci6n formal sobre el
+cumplimiento de los articulos aQ),23(B) y 32. La FERC acus6 recibo de la consulta el
+20 de octubre de 2026. El 7 de diciembrc de 2026, puertos inform6 que su evaluaci6n
+continuaba abierta.l
+Para terminar el arrendamiento por incumplimiento, puertos debe identificar la
+autorizaci6n exigible y acreditar que NFEnergi 7 rcaltzg la actividad sin ella o excedi6
+sus condiciones. El articulo 19(A)(iv) exige notificar por escrito la infracci6n y concede
+treinta dias para subsanarla, con la extensi6n prevista cuando la correcci6n requiera
+mds tiempo y se prosiga con diligencia. si persiste la falta, puertos puede emitir el
+151,Gas Sales Agreemmt, # 4-2.7(i), t2.4.2,17.1(vf(vi) y f 9.1-79.2, p6gs.17,28,33_t4y 36_37. (,,tl*ller
+fails to make_available filty percent (s0y.) of the Gas set fortr in ttie Nos coverinf aoy t""t " 1iz;
+lonth period, excePt to the extsrt sudr failure is otherwise excused pursuant to-n" ie-,s of inis
+Ag,eem"ot"). AAPP, Memorial explicativo sobre ra R. C. de ra c. 428, pei. B. (,,e1 24 de octubre de 2026
+el 3PPo emiti6 rma notificaci6n formal de incumplimiento baio la secci6n r7.r(vi) del GSA.,,) GSA de 4
+de diciembre de2925, ss 1.1 y ro.zz, pegs- 4y z!. 1"ff the guarantor ceases to be creditworthy, seler
+shall within ten (10) Business Days provide a repracemmt *[er Guaranty from another creditworthy
+entity, or equivalent p€rformance security acceptable to Buyer.,,)
+rt [,"y de la Autoridad de los Puertos de puerto Rico, Ley Nrim. r25 de 7 de may o de 7942, arr 6(f),0),
+23 LPRA S 335(0, 0).
+Er COD. Cry. PR (198ol ar1r,. tC!,/', t077 y t4S8-1459, 31 LPRA ants. gg 2D4, 3052y 4MS_4066.
+ra Contrato de arrendamiento nrin. Ap-17-18-(4){S9, arS. 4(C), B(B) y 32(A), p6gs. ?4, 22 y 34.
+cuelpo de Ingenieros, Rai*d pub.lic Not c€ (15 de iunio de 2026), sori"it ra sia-ioio firio, p;g. r.
+h!1rto+ Requft for status rnlonnatbn (r9 de octubre de 2026), p6gs. 1-2. Correo de lonattran Tuiqu-ette
+a Mariana del Mar col6n Donate (20 de octubre de 20201, respulta de tas 10:54 a. m. (,I wil n;; io
+discuss intemally before I can officially reply.") contestaci6; de puertos de 7 de d.iciembre de 2026,
+pdg. 2,riitimo p6rrafo- ("Por ot.a parte, la evaluaci6n del conEato continda €n curso y no ,u t " 
+u"guao
+a una deterrrinaci6n final.")
+P c. 43
+
+
+INrcRME P6nvo I R C. DB L^ C. 428 | Cor,trsoN DE @DERr.lo
+tadas. 1s7
+En el entirillado elech6nico que acompafra este inforrre, la Secci6n I ordena a la
+AEE y a la AAPP activar los mecanismos de terminaci6n del CSA y de los acuerdos
+suplementarios, con la facultad exclusiva de exigir cumplimiento que la secci6n 22.13
+reserva a la AAPP, su sucesora o su rePresentante designado. La Secci6n 2 encomienda
+a Puertos iniciar la cancelaci6n del arrendamiento nrim. AP-17-18-(4)-089 y poner fin
+rs Conhato de arreadamiento nfm. AP-17-1&(4!O[I9, arts. a(C), 19(A)(iv), 19(B), 31(A) y 32, p6gs. &4,
+lGllT y 33-34. ("which shall be at least thtty (30) days after the giving of the Authority Termination
+Notice"). Puertos, mayor de la cumta nim. 52252 (10 de noviembre de 2026), rengl6n ("Customer
+Balance"), pdg.8. ("Customer Balance lGNov-2026 $ r'). Contestaci6n de Puertos de 7 de dicierrbre
+de 2A6, peg.2. AAA, Certificaci6n de servicios nriru 591920 (7 de diciembre de 2O25), incisos 1-3, 7-€
+y 10. ("Balance de la Cuenta") - ("$0.00").
+rs Conkato de arr€ndamiento n(m. AP-17-1&(4)-089, art 7(AHF), P68s. H. ("an unexPected evmt
+of sigpificant importance for the economic development of Puerto Rico and the Authority that is part
+of an economic development plan approved by the Authorit/s Board of Directors"). Contestaci6n de
+Puertos de 7 de diciembrc de 2026, ptg.Z, ultimo pdrrafo.
+ts7 AAPP, Memorial explicativo sobre la R C. de la C. 428, p6gs. 12-14. ("el 3PPO rechaz6 exPresaEEnte
+dicha alegaci6rr ell reptesentaci6n de la AEE y la AAPP").htena. Request lor Status lnfotmation (79 de
+octubre de 2025), p6gs. 1-2. ("the Commission's 2021 determinatiur to allow the Facility to continue
+operating while NFEnergia's application under section 3 of the Natural Gas Act [..-] remains pending").
+PAG. 44
+aviso escrito de terminaci6n del articulo 19(B), con fec-ha efectiva al menos treinta dlas
+despu6s de su expedici6n y suieto a la subsanaci6n alli prevista. El mayor de
+arrendamiento y [a certificaci6n de la AAA descartan el impago de renta y agua como
+fundamento actual respecto de los muelles A y B.l$
+El articulo 7 permite a Puertos actuar por razones de desarrollo econ6mico aun
+cuando la arrendataria est6 aI dia en sus obligaciones. Para eiercer esa facultad, debe
+acreditarse un evento imprevisto de importancia significativa Para el desarrollo
+econ6mico de Puerto Rico y de Puertos, comprendido en un Plan aProbado Por su
+]unta de Dbectores. Ia relocalizaci6n requiere autorizaci6n Previa de la |unta y aviso
+esoito con al menos noventa dias de antelaci6n. Si existe un emplazamiento id6neo y
+la arrendataria lo rechaza, a esta le corresponde la opci6n de terminar bajo el inciso
+(C). Si Puertos acredita que no existe un lugar id6neo, el inciso (E) le permite notificar
+la terminaci6n con al menos noventa dias de antelaci6n. Puertos debe documentar la
+determinaci6n de su funta y la disponibilidad de un emPlazamiento comparable. El
+inciso (F) condiciona la efectividad de esta terminaci6n al PaSo en efectivo de la
+compensaci6n que eliia la arrendataria una vez desocupado el inmueble.ls
+Las enmiendas asigran a la AAPP la eiecuci6n de los remedios del contrato de
+suministro y a Puertos la del arrendamiento. La Exposici6n de Motivos identifica los
+contratos por fecha y nrimero, Precisa los faltantes de suministro, recoge el aviso que
+la 3PPO curs6 el 24 de octubre de 2026 y el rechazo de la fuerza mayor que NFEnergia
+invoc6 el 1 de noviembre de 2026.Identifica tambi6n la acci6n federal de la AEE y
+reconoce que la instalaci6n cuenta con una autorizaci6n provisional de la FERC desde
+el 19 de m.uzo de 2027. La' medida atribuye a NFEnerBia las faltas de suministro
+
+
+INFoRr"c Posnryo I R. C. DE LA C. 428 I Cor"ssroN DE GoBmNo
+a la exclusividad de uso de los muelles A y B mediante las facultades que le confieren
+los articulos 7 y 79. Cad,a instrumentalidad debe actuar aunque el procedimiento
+baio el otro contrato continrie pendiente.
+l^a AAPP y Puertos deben llevar estos procedimientos hasta su conclusi6n
+mientras aseguran el suministro altemo. Acreditada la caueal y cumplidas las
+condiciones del contrato correspondiente, la instrumentalidad competente deberii
+hacer efectiva la terminaci6n sin dilaci6n.
+POR TODO LO ANTES EXPUESTO, Ia Comisi6n de Gobiemo del Senado de Puerto
+Rico presenta al Senado el Informe Positivo sobre la Resoluci6n Coniunta de la
+Citmara 428, recomendando su aprobaci6n con enmiendas,
+RESPETUOSAMENTE SOMETIDO.
+Hon,
+A.
+L6pez
+te
+Senado de Puerto Rico
+PAc. 45
+Gobiemo
+
+
+(ENTIRrttADo ElEcrR6t,ttco)
+oExro DE ApRoract6N RNll pon r.e, cArnru$
+E DE NOVIEMBRE DE 2026)
+4ta. Sesi6n
+Ordinaria
+CAun,ne DE REPRESENTANTES
+R. C. de la C.428
+29 DE OCTI,JBRE DE2O26
+Presentada por el representante Aponte Hendndez y suscrito por los representantes
+Tones Zamora, Paris Otero, P€rez Ortiz, Hendndcz Ccncepciin, Menilez Nifiez,
+Naoarro Suirez y la reprcsentante Ramos Rloera
+Referida a la Comisi6n de Gobiemo
+RESOLUCToN CONIUNTA
+Para ordenar a la Autoridad de Energia El6ctrica de Puerto Rico (AEEbl*yJJg Autoridad
+para las Alianzas P(blico-Privadas de Puerto Ricc (AAPP)rrJa4u+eddad-deJes
+a enEdad e rnstn mentatCad p
+a lnrcuf inmeiliatamente los procedimiedtos lesales u administratiow
+necesaios oara cancelar el contrato ile compraoenta de sas natural aue mantienen con
+NFEnersfaLLC v los acuerilw suplemmtarios relacionados : ordenar a la Autoidad de los
+la antratacifin de suoliilores altemos de sas natural aue sustitu$n a
+Puertos de Puerto Rico (AP) a iniciar inmediatamente los procedimientos legales y
+administrativos necesarios para cancelar @
+anenilamiento ! la exclusiaiilad de uso que mantiene con DtrEner.giaNE!4qry4? LLC
+obre los
+Muelles A y B en eI sector portuario de Puerto Nuevo en la Bahia de San Juaryasi
+maflefa
+NFEnersia LLC: asesurar. como orotecci1n del interis oriblico. el acceso de
+ala
+infraeshuctura de recibo u
+durante la bansici6n; orilanar el recIamo de los
+dafios u
+r emedios iliso onibl e s : fii ar
+de eiecuci6n; reauerir la orcsentaciin a
+la Asat-rblea kgislatiaa ile un plan ilc suministro alterno y d.e informes peri1dicos: y para
+otros fines relacionados.
+20ma. Asamblea
+Legislativa
+GOBIERNO DE PTIERTO RICO
+
+
+DGOSICIoNDEMO-TryOS
+La confiabilidad, continuidad y estabilidad del sistema el6ctrico de Puerto Rico
+constituyen asuntos de la m6s alta prioridad priblica, directamente vinculados a la
+seguridad, la salud y el bienestar del Pueblo. El suministro adecuado y continuo de
+combustible para las instalaciones de generaci6n el6ctrica es un componente esencial para
+garantizar la prestaci6n ininternrmpida del servicio el6ckico y la estabilidad econ6mica
+de la Isla.
+En virtud del mecanismo de M*@ 
+priblico-privadas, la Autoridad de
+Energia El6ctrica de Puerto Rico (AEE! suscribi6 contratos con lFEner€aaMEz@ LLC
+(NFE) para el suministro de gas natural licuado (GNL) para diversas unidades
+generahices en Puerto Rico. El contrato aicmte, conocido como Gas Sales Asrummt, se otorc1
+el 4 de iliciembre de 2025. Conforme a su secci6n 22.'13 la Autoridad oara las Alianzas Piblico-
+Piaadas de Puerto
+AAPP).
+SU sucesota o su tmresentante
+qtado tieru la faultad
+exclusioa ile exiyir a NFE el cumolimiento de sus oblisaciones.
+No obstante, I\fFEn€€ia LI€ d€Uveradarn€nh
+FEnersiq LLC ha incumolido dc
+r ecun ent e sus oblis aciones
+cofltractuales ile suminisbo ilc sas natural . En incidentes m6s recientes podemos mencionar
+el ocurrido durante lulio de 2025, cuando
+interrumoii la entraila al ouerto ile un
+con cafaafiento
+sas natural licuado
+de
+ilestinailo a las uniilailcs generatrices de San luan, retrasando la entrega y suministro del
+combustible programado. 
+ien€s
+(utilbande rxr baree mds 8rarCe a las m€ddas aeerdada+ n€ preveyende al Tribufial
+NeSo€ide d€ En€€fu a su ee
+eeneeida*eenseeueneias,-zasi fumbiin. a oartir del15 de so
+de2025 . NFE no suolii de
+forma continua el gas natural requerido oor las unidades 5 a 6 de la Cmtral San luan u oor las
+unidades temooreras de San luan u Palo Sem. El 24 de octube de 2026 la Oficina lndmendiente
+de Adsuisiciones GPPO, en representaci6n de la AAPP. notific6 formalmente a NEE su
+incumolimimto al amparo ile la secci6n 17.1(ail del contrato. El 1 ile
+dz 2025. NFE
+inoocd un eoento ile fuerza fintor sw el
+rechazo oor carecer de funilmnmto conttactual.
+Antes . el 30 de iunio de 2026 . la AEE habia
+a NFE ante el Tibunal de Distrito de los
+Estados Un los paru el Distrito ile Puerto Rico Dor el incumolimiento ilc sus oblisaciones ile
+suministro. El 30 de octubre ile 2025, tlicho
+oilen6 orovisionalmente a NFE abstenerce
+ile obstaculizar el acceso ile otros suolidores a sus instalaciones.
+1
+
+
+3
+Tales incumplimientos provocaron internrpciones en la entrega del gas naturaf
+obligando a la AEE a recurrir al uso de combustibles alternos como el di6sel,
+significativamente mds costosos, para mantener la continuidad del servicio el6ctrico.
+Estos costos inevitablemente afectan las finanzas pfblicas y terminan recayendo, de
+forma injusta, sobre los consumidores de energia elEctrica a travEs de ajustes tarifarios.
+ha
+iustificar sus
+mriltiples incumplimientos. Sin embargo, las circunstancias alegadas por NFE son el
+resultado de decisiones atribuibles a la propia empresa o razonablemente previsibles
+dentro de su dmbito de operaci6n. Sesinel
+iente ante esta Asamblea ksislatioa. el
+aentrato no desima la instalaci1n de la sue NFE obtenia el sas como fuente exclusioa ilel
+combustible.
+De otra parte, para la descarga del combustible, NFE utiliza los Muelles A y B en
+el sector portuario de Puerto Nuevo en la Bahia de san Juan, sobre los cuales mantiene
+derechos exclusivos, en virtud @
+I Contrato de Anmdamimto
+Nim. AP-17-1.8 14)-089, suscrito el 3 de mavo de 2018 con la Autoridad de los Puertos de
+Puerto Rico (AP). Cabe sefralar que, segrln kascendiera priblicamente, la empresa
+las
+ins
+de una
+autoizaci6n proaisional aue la Feileral Enerca Reeulatora Commission GERC) emitii el 19 ile
+marm ile 2021., sin haber obten ido artn h au
+final.
+A lo anterior, se suma el hecho de que entidades afiliadas a New Fortress Energy
+mantienen una posici6n dominante en 6reas criticas de la infraeskucfura energ€tica de
+Puerto Rico, como lo es Genera PR.
+Ante este cuadro de incumplimimtos contractuales, vulnerabilidad operacional y
+riesgos para la confiabilidad del sistema el6ctrico, resulta imperativo que el Gobiemo de
+Puerto Rico adopte las medidas necesarias para proteger el interds ptiutico y garantizar
+la continuidad del servicio. La dependenciu en ,rr solo suplidor 
+-que 
+ha'in"cumplido
+recurrentemente en su resporulabilidad conkacfual con la enkega del combustible
+necesario para la generaci6n el6ctrica, representa un riesgo inaceptable para la seguridad
+energdtica de la Isla.
+. .E1 gollecuencia, es politica priblica del Gobiemo de puerto Rico salvaguardar la
+estabilidad del sistema el€ctrico, proteger a los consumidores de aumentos iniecesarios
+en los costos de energia y garantizar la disponibilidad de mecanismos altemos de
+suministro de combustible. cuando un suplidor incumple de manera sustancial y
+recurrente con sus obligaciones esenciales, corresponde al Estado ejercer los remedios
+contractuales y legales disponibles para asegurar la continuidad opeiacional del sistema
+y proteger el bienestar colectivo. Por todo lo anterior, resulta necesario y conveniente
+
+
+4
+ordenar que se actioe de innailiato la temrinaci6n de los contratos vigentes con
+LFEnercdeNFEnersia LLC
+los mecaaismw
+rooeen los
+contrato€
+la
+Ia canulacidn ile atos contratos x necesaria u no admite dilacidn. De manera parabla. d
+Gobierno dcbe conlratar suolidores alternw aue sustituyan a NFEnergia LLC, gestidn que ya
+comenzi con las nesociaciofles que la AEE, iunto a la AAPP u la 3PPO. ha sostenido con otro6
+suolidores ile sas naturaL Ambos prwuos ileben aaanzar simultdneameate. sir. aue uno auede
+supeditailo al otro. Esta Asmblea ksislatiaa
+en el eiercicio ilel ooder de ramn ile Estado
+que le reconoce el Articulo ll. Seccidn 19 ile la Constitucidn ik Puerto R
+. la orden aue aaui se
+imoarte exise que las ifistrurnentalidades con
+tes actioen de inmediato los mecanismos
+resolutorios u lw remedios aue los orooios contratos u la leu les
+. m cumolimiento de la
+ile menoscabar obl
+A
+7 delaC
+ile Puerto Rico.
+RESU4LVESE POR LA ASAMBLEA LEGISLATNA DE PUERIO RICO:
+I 
+Secci6n 1.- Se ordena a la Autoridad de Energia El€ctrica de Puerto Rico (AEE) la
+2 yshAutoridad para las Alianzas Prlblico-Privadas de Puerto Rico (AAPPHa-A,r+teridad
+3 
+Por sf
+o por conducto de su represen tante ilesisnado. a iniciar inmediatamente los procedimientos
+5 legales y administrativos necesarios para cancelar los"€€n#atee-ffe+antienen-€e*
+0 Nfgn€rSia tr e eone?endlent€ d s ri 
+o
+zi
+trato de
+comoraoenta ile cas nttural (Gas Sales Asreemea otorsado con NFE
+LLCeI 4 de iliciembre
+8
+9
+l0 
+ilc 2025, con el nimero 2026-G00097 , cualquier otro conhato de sumiaistro ile sas natural oieente
+I I 
+con dicha comoafiia a los
+SUD emen tarios r elacionados,
+12
+Seccidn 2.- Se
+a la Autoriilad ile los Puertos ile Puerto Rico (AP) a iniciar
+13 inmeiliatamentelosoroceilimientos lesales u administratioos necesariw
+cancehr el Contrato
+14 de AnenilamientoNnm. AP-1.7-18-U)489.
+con NFEnercia LLC el 3 ile mnto ile 2018, v
+4
+
+
+5
+I 
+ooner fin ala exclusioidail dt uso de los Muelles A u B en el sector oortuaio ile
+Nueoo en
+de San
+uan.
+tru
+la
+trdmite dcl
+contrato Dara demorar la cancelaci1n que se le ordma.
+3.- Its
+de incu
+de term
+los
+se
+inmediatamente, v m ninsin caso ilcspu4s de auince fi.S dias apartir ile h aorobaci6n
+2
+3
+4
+5
+6
+8
+9
+l0
+de esta Resol
+Coniunta.
+Secci6n 4.- De manera oaralela a los orocedim imtos de cancelaci|n, a sin aue estos quedm
+AEE
+la
+realizardn
+iato las
+contratar suplidores alternos ile gas natural oue sustituvan a NFEnersia LLC,
+a
+ala
+leris
+ualos
+de con
+aolicables.IaAEEu la AAPP sestionardn con
+I
+prioidad las aorobaciones
+requierun los contratos de su
+alterno.
+t2
+Secci6n 2,-5.- la AEE, la AAPP, la Ap y cualquier entidad pfblica concemidaT
+deberdn ejercer todas las acciones legaleq y administrativas necesarias para reclamar
+14 da-fros, penalidades, costos adicionales, gastos operacionales, compensaciones
+15 econ6micas, ejecuci6n de garantias, fianzas y cualquier otro remedio permitido por ley o
+16 por contrato.
+17 
+Secci6n &.f.- La terminaci6n de los contratos no constituira renuncia a ninguna
+t8 teclamaci6nglgsenlggfuturg causa de acci6n o remedio disponible a favor de la AEE, la
+19 AAPP, la AQ del Gobiemo de puerto Rico,sus corporaciones o instrummtaliilaiks, o de
+20 cualquier entidad prlblica afectada por los incumplimientos de NFEne€iaNf!4grgb
+2l LLC, contra dicha
+, sus
+itdas,
+tes o
+
+
+7 
+ien€s
+8
+9
+10
+Secci6n 8.- Ia AEE. la AAPP u la AP rmdirdn a la Seoetaia ile cada
+de la
+1 I 
+Asamblea I* s islatia a lo s sisuim tes informes: h) ilentro dc Ios treinta (30) ilias
+ENtes a la
+12 cDrobacidn ile esta Resoluciin Coniunta, un
+de suministro altenro que identifiaue los
+suoliilores,
+aol menes, los otntos de mtresa. los
+omilientes u el costo estimailo
+t4
+combustible ile reemolam mientras se comoleta la sustituciin. iunto con un primo informe de
+15 cumolimimto : u ft) cada tteinta G0) ilias a oarlir ile mtonces. hasta la tetmi
+de los
+16 contratos u la sustituci6n ile NFE
+LLC co
+uolidor
+informe ile cumolimimto. Cada
+,'no 5
+un
+17 informe identificard las
+cursadas, el estado de los tArminos con
+las
+18
+reclamaciones
+tadas u el orcsteso cn la contratacihn de suolidores alternos.
+19
+Seccidn 9.- Esta Resoluciin Coniuntd no altera los t4rminos de los coatratos aaui
+20 identificados. l,as insfiumental iilailes
+umolirin lo
+ordenado meiliante los
+c
+I
+21 mecanismu aue oroaeen dichos contratos u la leu. m armonia con la Ia de
+uoefotslon,
+6
+1 
+Secci&r LZ- La AEE, la AAPP-la1lP y cualquier entidad priblica concemida
+2 deberdn adoptar las medidas necesarias para asegurar el suministro alterno de
+3 
+combtstrbLe, induido el acceso a la infraestructura
+4 regasificacifin. y taftntizar la continuidad U la confubilidad del servicio elEctrico. Iz AP
+5 garuntiztri a los buques qw transportm combustible para la AEE la pr4ermcia de atraoue que le
+6 
+reconoce el con*ato de arrendamimto,
+
+
+7
+AiniaictnriAn t Fctnhilitat FrnuAnirn to pr
+Rico
+n^rFq/) /,-Altc,c a)1n1 et
+u con las 6rilerus de los tribunales con iurisilici6n.
+Secci1n 1"0.- Si cualauiu cldusula, odnafo, oraci6n, Dalabra, secci1n o Darte de esta
+I
+2
+3
+4
+5
+6
+Resoluci6n Coniunta
+fuclarada inconstitucional o nula oor un tribunal comoetente, la
+sentctcia dictada a tal efecto no afectard, oeriuilicard ni inoalidard el resto ile esta Resoluciin
+Coniunta. El
+de dicha sentencia suedard Iimitado a la cldusula. oinafo.
+, oalabra,
+7 secciin o pafte que ast hubiere sido declaraila inconstituciotal o nula.
+8 
+Secci6n 6.1!- Esta Resoluci6n Conjunta entrard en vigor inmediatamente despuds
+9 de su aprobaci6n.

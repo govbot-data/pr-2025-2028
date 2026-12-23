@@ -1,0 +1,135 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. del S. 701
+17 de diciembre de 2026
+Presentada por la señora Soto Aguilú
+Referida a la Comisión de Asuntos Internos
+RESOLUCIÓN
+Para ordenar a la Comisión de Trabajo y Relaciones Laborales del Senado de Puerto Rico
+realizar una investigación sobre la protección de trabajadores expuestos a calor
+extremo en sus centros de trabajo y las actuaciones de prevención, vigilancia,
+orientación e inspección del sistema de seguridad y salud ocupacional de Puerto
+Rico; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La exposición a temperaturas elevadas y humedad, combinada con trabajo físico y
+ventilación insuficiente, puede generar riesgos ocupacionales diferentes según el oficio y
+el ambiente de trabajo. El riesgo resulta pertinente para personal agrícola, de
+construcción, mantenimiento vial, almacenes y labores que se realizan al aire libre. Sin
+embargo, la magnitud de incidentes en Puerto Rico y la eficacia de las medidas
+preventivas no deben inferirse de cifras de otras jurisdicciones: requieren información
+local verificable.
+En Puerto Rico, las condiciones de humedad, radiación solar, cargas físicas y
+ventilación varían entre faenas agrícolas, construcción, mantenimiento de
+infraestructura, transportación y almacenes. La identificación de riesgos no puede
+descansar únicamente en la temperatura ambiental: importan también la duración de la
+exposición, el esfuerzo requerido, la disponibilidad de agua, pausas, sombra,
+aclimatación y la existencia de supervisión para responder a síntomas. La investigación
+
+2
+pretende establecer si los materiales educativos y las intervenciones de inspección
+consideran esas diferencias ocupacionales y si existen mecanismos para recopilar los
+incidentes de manera consistente.
+Puerto Rico administra un plan estatal de seguridad y salud ocupacional aprobado
+por OSHA federal, que cubre gran parte del empleo privado y el empleo gubernamental
+estatal y municipal. Existen excepciones de jurisdicción y espacios reservados a
+fiscalización federal, incluidos determinados trabajos marítimos y labores privadas en
+propiedades federales. Una investigación de la Comisión de Trabajo y Relaciones
+Laborales debe distinguir esos ámbitos antes de evaluar protocolos e inspecciones de PR
+OSHA.
+El plan de seguridad y salud ocupacional de Puerto Rico posee una distribución de
+competencias con la administración federal que debe precisarse antes de emitir
+conclusiones. La Comisión solicitará información agregada sobre las industrias sujetas a
+fiscalización local, las actuaciones educativas, los criterios para programar inspecciones
+y los recursos técnicos utilizados para evaluar exposiciones. También deberá separar
+medidas preventivas voluntarias, normas generales efectivamente exigibles y eventuales
+estándares nuevos en elaboración. Esta distinción evita imputar incumplimientos a partir
+de disposiciones que aún no constituyen derecho vigente.
+El procedimiento reglamentario federal sobre prevención de enfermedades y lesiones
+por calor en el trabajo incluye una propuesta publicada en 2024. Mientras no exista una
+norma federal final aplicable, sus propuestas técnicas no pueden presentarse como
+obligaciones vigentes. La Comisión puede identificar las normas efectivamente exigibles,
+las guías de orientación utilizadas y los mecanismos para detectar, documentar y
+prevenir situaciones de exposición peligrosa.
+La discusión federal de una norma específica sobre lesiones y enfermedades
+provocadas por calor aporta antecedentes técnicos, pero no reemplaza la investigación
+de la realidad administrativa de Puerto Rico. La Comisión podría comparar los criterios
+locales utilizados en los años 2024 a 2026 con las orientaciones disponibles, identificar
+
+3
+dificultades de recopilación estadística y examinar si se documentan eventos que
+requieran asistencia médica o ausencias laborales. La información debe suministrarse de
+forma agregada y sin exponer expedientes médicos individuales.
+El P. de la C. 555, radicado en 2025, contiene una propuesta de política pública sobre
+calor extremo que incluye materias de salud ocupacional. La presente Resolución no
+procura establecer una normativa paralela: concentra la investigación en las actuaciones,
+los datos y la capacidad real de fiscalización de PR OSHA y de las entidades pertinentes
+durante 2024-2026, para distinguir normas exigibles de proyectos todavía en trámite. No
+se revisarán querellas particulares ni se adjudicarán responsabilidades patronales; el
+resultado permitirá formular recomendaciones administrativas o legislativas basadas en
+evidencia local.
+La existencia de una propuesta legislativa sobre calor extremo obliga a delimitar esta
+investigación a evidencia operativa de Puerto Rico. El informe precisará brechas de
+información, recursos de fiscalización y alternativas administrativas o legislativas. No
+adjudicará querellas individuales ni presumirá infracciones, y distinguirá estrictamente
+la jurisdicción de PR OSHA de la competencia federal.
+RESUÉLVESE POR EL SENADO DE PUERTO RICO:
+1 Sección 1.- Se ordena a la Comisión de Trabajo y Relaciones Laborales del Senado de
+2 Puerto Rico realizar una investigación sobre la protección de trabajadores expuestos a
+3 calor extremo en sus centros de trabajo y las actuaciones de prevención, vigilancia,
+4 orientación e inspección del sistema de seguridad y salud ocupacional de Puerto Rico, de
+5 conformidad con sus facultades reglamentarias.
+6 Sección 2.- La investigación se circunscribirá a:
+7 (a) identificar normas, guías y protocolos sobre calor ocupacional, distinguiendo
+8 obligaciones locales y federales de recomendaciones no vinculantes;
+
+4
+1 (b) obtener datos agregados de querellas, inspecciones, citaciones e incidentes durante
+2 2024, 2025 y 2026, desglosados por sector cuando existan;
+3 (c) examinar la orientación y capacitación ofrecidas a patronos, supervisores,
+4 empleados y contratistas;
+5 (d) evaluar la coordinación de PR OSHA con el Departamento de Salud, la
+6 Corporación del Fondo del Seguro del Estado y entidades federales pertinentes;
+7 (e) examinar recursos técnicos, personal, equipo y fiscalización ante necesidades
+8 documentadas, sin prejuzgar responsabilidades particulares; y
+9 (f) considerar mejoras de prevención, divulgación y seguimiento compatibles con el
+10 derecho federal.
+11 Sección 3.- La Comisión podrá solicitar al Departamento del Trabajo y Recursos
+12 Humanos y a PR OSHA las guías aplicables, estadísticas agregadas de 2024 a 2026, datos
+13 de inspecciones y registros de orientación, distinguiendo las actividades comprendidas
+14 en el plan estatal de aquellas reservadas a OSHA federal. Solicitará al Departamento de
+15 Salud y a la Corporación del Fondo del Seguro del Estado datos agregados pertinentes,
+16 sin requerir expedientes médicos individuales.
+17 Sección 4.- La Comisión podrá celebrar vistas públicas o ejecutivas, recibir memoriales,
+18 citar comparecientes y solicitar documentos conforme al Reglamento del Senado y las
+19 garantías legales aplicables.
+20 Sección 5.- La Comisión protegerá los datos personales, documentos confidenciales e
+21 información privilegiada conforme a derecho. La colaboración de entidades federales o
+
+5
+1 privadas se solicitará mediante los mecanismos legalmente disponibles. Esta Resolución
+2 no sustituye procedimientos adjudicativos.
+3 Sección 6.- El informe final incluirá las normas aplicables por jurisdicción, estadísticas
+4 de incidentes, resultados de orientación e inspección y recomendaciones puntuales de
+5 prevención; expondrá la evidencia recibida, sus límites y las recomendaciones legislativas
+6 o administrativas que correspondan. La Comisión no adjudicará controversias
+7 individuales ni atribuirá infracciones legales sin la prueba y el procedimiento
+8 correspondientes.
+9 Sección 7.- La Comisión rendirá al Senado, dentro de noventa (90) días desde la
+10 aprobación de esta Resolución, un informe preliminar sobre diligencias realizadas,
+11 fuentes consultadas y asuntos pendientes. Dentro de ciento ochenta (180) días desde esa
+12 aprobación, rendirá un informe final con los hallazgos y recomendaciones sobre los
+13 asuntos de la Sección 2. Si necesita más tiempo, solicitará la prórroga correspondiente al
+14 Senado.
+15 Sección 8.- Esta Resolución comenzará a regir inmediatamente después de su
+16 aprobación.

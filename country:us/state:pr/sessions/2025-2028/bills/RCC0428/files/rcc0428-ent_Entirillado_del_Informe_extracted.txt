@@ -1,0 +1,207 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+(TEXTO DE APROBACIÓN FINAL POR LA CÁMARA)
+(2 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+CÁMARA DE REPRESENTANTES
+R. C. de la C. 428
+29 DE OCTUBRE DE 2026
+Presentada por el representante Aponte Hernández y suscrito por los representantes
+Torres Zamora, Parés Otero, Pérez Ortiz, Hernández Concepción, Méndez Núñez,
+Navarro Suárez y la representante Ramos Rivera
+Referida a la Comisión de Gobierno
+RESOLUCIÓN CONJUNTA
+Para ordenar a la Autoridad de Energía Eléctrica de Puerto Rico (AEE), la y a la Autoridad
+para las Alianzas Público-Privadas de Puerto Rico (AAPP), la Autoridad de los
+Puertos de Puerto Rico (AP) y cualquier otra entidad o instrumentalidad pública
+concernida, a a iniciar inmediatamente los procedimientos legales y administrativos
+necesarios para cancelar el contrato de compraventa de gas natural que mantienen con
+NFEnergía LLC y los acuerdos suplementarios relacionados; ordenar a la Autoridad de los
+Puertos de Puerto Rico (AP) a iniciar inmediatamente los procedimientos legales y
+administrativos necesarios para cancelar los contratos que mantienen el contrato de
+arrendamiento y la exclusividad de uso que mantiene con NFEnergiaNFEnergía LLC
+correspondiente al suministro de gas natural y la exclusividad de uso en sobre los
+Muelles A y B en el sector portuario de Puerto Nuevo en la Bahía de San Juan, así
+como cualquier acuerdo suplementario relacionado a dichos contratos; ordenar, de
+manera paralela, la contratación de suplidores alternos de gas natural que sustituyan a
+NFEnergía LLC; asegurar, como protección del interés público, el acceso de terceros a la
+infraestructura de recibo y regasificación durante la transición; ordenar el reclamo de los
+daños y demás remedios disponibles; fijar términos de ejecución; requerir la presentación a
+la Asamblea Legislativa de un plan de suministro alterno y de informes periódicos; y para
+otros fines relacionados.
+
+2
+EXPOSICIÓN DE MOTIVOS
+La confiabilidad, continuidad y estabilidad del sistema eléctrico de Puerto Rico
+constituyen asuntos de la más alta prioridad pública, directamente vinculados a la
+seguridad, la salud y el bienestar del Pueblo. El suministro adecuado y continuo de
+combustible para las instalaciones de generación eléctrica es un componente esencial para
+garantizar la prestación ininterrumpida del servicio eléctrico y la estabilidad económica
+de la Isla.
+En virtud del mecanismo de alianza alianzas público-privadas, la Autoridad de
+Energía Eléctrica de Puerto Rico (AEE), suscribió contratos con NFEnergiaNFEnergía LLC
+(NFE) para el suministro de gas natural licuado (GNL) para diversas unidades
+generatrices en Puerto Rico. El contrato vigente, conocido como Gas Sales Agreement, se otorgó
+el 4 de diciembre de 2025. Conforme a su sección 22.13, la Autoridad para las Alianzas Público-
+Privadas de Puerto Rico (AAPP), su sucesora o su representante designado tiene la facultad
+exclusiva de exigir a NFE el cumplimiento de sus obligaciones.
+No obstante, NFEnergia LLC deliveradamente ha incurrido en la práctica de
+incumplir de manera recurrente con sus obligaciones contractuales relacionadas con el
+suministro de gas natural NFEnergía LLC ha incumplido de manera recurrente sus obligaciones
+contractuales de suministro de gas natural. En incidentes más recientes podemos mencionar
+el ocurrido durante julio de 2025, cuando un buque con cargamento de gas natural
+licuado destinado a las unidades generatrices de San Juan fue interrumpida su entrada
+al puerto se interrumpió la entrada al puerto de un buque con cargamento de gas natural licuado
+destinado a las unidades generatrices de San Juan, retrasando la entrega y suministro del
+combustible programado. Así también, el pasado mes, utilizando diferentes situaciones
+(utilizando un barco más grande a las medidas acordadas, no proveyendo al Tribunal
+documentos e información requerida, interpretando una Resolución emitida por el
+Negocido de Energía a su conveniencia, entre otras más), durante semanas, la empresa,
+mediante subterfugios, provocó nuevamente el retraso de la entrega de GNL, con las
+conocidas consecuencias. Así también, a partir del 16 de septiembre de 2026, NFE no suplió de
+forma continua el gas natural requerido por las unidades 5 y 6 de la Central San Juan y por las
+unidades temporeras de San Juan y Palo Seco. El 24 de octubre de 2026, la Oficina Independiente
+de Adquisiciones (3PPO), en representación de la AAPP, notificó formalmente a NFE su
+incumplimiento al amparo de la sección 17.1(vi) del contrato. El 1 de noviembre de 2026, NFE
+invocó un evento de fuerza mayor que el Gobierno rechazó por carecer de fundamento contractual.
+Antes, el 30 de junio de 2026, la AEE había demandado a NFE ante el Tribunal de Distrito de los
+Estados Unidos para el Distrito de Puerto Rico por el incumplimiento de sus obligaciones de
+suministro. El 30 de octubre de 2026, dicho tribunal ordenó provisionalmente a NFE abstenerse
+de obstaculizar el acceso de otros suplidores a sus instalaciones.
+
+3
+Tales incumplimientos provocaron interrupciones en la entrega del gas natural,
+obligando a la AEE a recurrir al uso de combustibles alternos como el diésel,
+significativamente más costosos, para mantener la continuidad del servicio eléctrico.
+Estos costos inevitablemente afectan las finanzas públicas y terminan recayendo, de
+forma injusta, sobre los consumidores de energía eléctrica a través de ajustes tarifarios.
+La NFE ha querido e insiste en querer justificar NFE ha pretendido justificar sus
+múltiples incumplimientos. Sin embargo, las circunstancias alegadas por NFE son el
+resultado de decisiones atribuibles a la propia empresa o razonablemente previsibles
+dentro de su ámbito de operación. Según el expediente ante esta Asamblea Legislativa, el
+contrato no designa la instalación de la que NFE obtenía el gas como fuente exclusiva del
+combustible.
+De otra parte, para la descarga del combustible, NFE utiliza los Muelles A y B en
+el sector portuario de Puerto Nuevo en la Bahía de San Juan, sobre los cuales mantiene
+derechos exclusivos, en virtud de un contrato suscrito con del Contrato de Arrendamiento
+Núm. AP-17-18-(4)-089, suscrito el 3 de mayo de 2018 con la Autoridad de los Puertos de
+Puerto Rico (AP). Cabe señalar que, según trascendiera públicamente, la empresa
+comenzó a operar en las referidas instalaciones portuarias sin tener el permiso de las
+agencias federales reguladoras como la Federal Energy Regulatory Commission (FERC),
+trámite que no ha completado aúnopera las referidas instalaciones al amparo de una
+autorización provisional que la Federal Energy Regulatory Commission (FERC) emitió el 19 de
+marzo de 2021, sin haber obtenido aún la autorización final.
+A lo anterior, se suma el hecho de que entidades afiliadas a New Fortress Energy
+mantienen una posición dominante en áreas críticas de la infraestructura energética de
+Puerto Rico, como lo es Genera PR.
+Ante este cuadro de incumplimientos contractuales, vulnerabilidad operacional y
+riesgos para la confiabilidad del sistema eléctrico, resulta imperativo que el Gobierno de
+Puerto Rico adopte las medidas necesarias para proteger el interés público y garantizar
+la continuidad del servicio. La dependencia en un solo suplidor que ha incumplido
+recurrentemente en su responsabilidad contractual con la entrega del combustible
+necesario para la generación eléctrica, representa un riesgo inaceptable para la seguridad
+energética de la Isla.
+En consecuencia, es política pública del Gobierno de Puerto Rico salvaguardar la
+estabilidad del sistema eléctrico, proteger a los consumidores de aumentos innecesarios
+en los costos de energía y garantizar la disponibilidad de mecanismos alternos de
+suministro de combustible. Cuando un suplidor incumple de manera sustancial y
+recurrente con sus obligaciones esenciales, corresponde al Estado ejercer los remedios
+contractuales y legales disponibles para asegurar la continuidad operacional del sistema
+y proteger el bienestar colectivo. Por todo lo anterior, resulta necesario y conveniente
+
+4
+ordenar que se active de inmediato la terminación de los contratos vigentes con
+NFEnergiaNFEnergía LLC por los mecanismos que proveen los propios contratos y la ley.
+La cancelación de estos contratos es necesaria y no admite dilación. De manera paralela, el
+Gobierno debe contratar suplidores alternos que sustituyan a NFEnergía LLC, gestión que ya
+comenzó con las negociaciones que la AEE, junto a la AAPP y la 3PPO, ha sostenido con otros
+suplidores de gas natural. Ambos procesos deben avanzar simultáneamente, sin que uno quede
+supeditado al otro. Esta Asamblea Legislativa actúa en el ejercicio del poder de razón de Estado
+que le reconoce el Artículo II, Sección 19 de la Constitución de Puerto Rico. La orden que aquí se
+imparte exige que las instrumentalidades contratantes activen de inmediato los mecanismos
+resolutorios y los remedios que los propios contratos y la ley les reconocen, en cumplimiento de la
+prohibición de menoscabar obligaciones contractuales del Artículo II, Sección 7 de la Constitución
+de Puerto Rico.
+RESUÉLVESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se ordena a la Autoridad de Energía Eléctrica de Puerto Rico (AEE), la
+2 y a la Autoridad para las Alianzas Público-Privadas de Puerto Rico (AAPP), la Autoridad
+3 de los Puertos de Puerto Rico (AP) y cualquier otra entidad pública concernida, a, por sí
+4 o por conducto de su representante designado, a iniciar inmediatamente los procedimientos
+5 legales y administrativos necesarios para cancelar los contratos que mantienen con
+6 NFEnergia LLC correspondiente al suministro de gas natural y la exclusividad de uso en
+7 los Muelles A y B en el sector portuario de Puerto Nuevo en la Bahía de San Juan, así
+8 como cualquier acuerdo suplementario relacionado a dichos contratos.el contrato de
+9 compraventa de gas natural (Gas Sales Agreement) otorgado con NFEnergía LLC el 4 de diciembre
+10 de 2025, con el número 2026-G00097, cualquier otro contrato de suministro de gas natural vigente
+11 con dicha compañía y los acuerdos suplementarios relacionados.
+12 Sección 2.- Se ordena a la Autoridad de los Puertos de Puerto Rico (AP) a iniciar
+13 inmediatamente los procedimientos legales y administrativos necesarios para cancelar el Contrato
+14 de Arrendamiento Núm. AP-17-18-(4)-089, suscrito con NFEnergía LLC el 3 de mayo de 2018, y
+
+5
+1 poner fin a la exclusividad de uso de los Muelles A y B en el sector portuario de Puerto Nuevo en
+2 la Bahía de San Juan. Ninguna instrumentalidad podrá invocar la vigencia o el trámite del otro
+3 contrato para demorar la cancelación que se le ordena.
+4 Sección 3.- Las notificaciones de incumplimiento y de terminación que exigen los contratos
+5 se cursarán inmediatamente, y en ningún caso después de quince (15) días a partir de la aprobación
+6 de esta Resolución Conjunta.
+7 Sección 4.- De manera paralela a los procedimientos de cancelación, y sin que estos queden
+8 supeditados a ella, la AEE y la AAPP realizarán de inmediato las gestiones necesarias para
+9 contratar suplidores alternos de gas natural que sustituyan a NFEnergía LLC, conforme a la
+10 legislación y a los procesos de contratación aplicables. La AEE y la AAPP gestionarán con
+11 prioridad las aprobaciones que requieran los contratos de suministro alterno.
+12 Sección 2. –5.- La AEE, la AAPP, la AP y cualquier entidad pública concernida,
+13 deberán ejercer todas las acciones legales, y administrativas necesarias para reclamar
+14 daños, penalidades, costos adicionales, gastos operacionales, compensaciones
+15 económicas, ejecución de garantías, fianzas y cualquier otro remedio permitido por ley o
+16 por contrato.
+17 Sección 3.6.- La terminación de los contratos no constituirá renuncia a ninguna
+18 reclamación presente o futura, causa de acción o remedio disponible a favor de la AEE, la
+19 AAPP, la AP, del Gobierno de Puerto Rico, sus corporaciones o instrumentalidades, o de
+20 cualquier entidad pública afectada por los incumplimientos de NFEnergiaNFEnergía
+21 LLC, contra dicha compañía, sus afiliadas, garantes o aseguradoras.
+
+6
+1 Sección 4.7.- La AEE, la AAPP, la AP y cualquier entidad pública concernida
+2 deberán adoptar las medidas necesarias para asegurar el suministro alterno de
+3 combustible, incluido el acceso a la infraestructura portuaria y al terminal de recibo y
+4 regasificación, y garantizar la continuidad y la confiabilidad del servicio eléctrico. La AP
+5 garantizará a los buques que transporten combustible para la AEE la preferencia de atraque que le
+6 reconoce el contrato de arrendamiento.
+7 Sección 5.- La terminación de los contratos no constituirá renuncia a reclamaciones
+8 presentes o futuras del Gobierno de Puerto Rico, sus corpocaiones o instrumentalidades
+9 contra NFEnergia LLC, sus afiliadas, garantes o aseguradoras.
+10 Sección 8.- La AEE, la AAPP y la AP rendirán a la Secretaría de cada Cámara de la
+11 Asamblea Legislativa los siguientes informes: (a) dentro de los treinta (30) días siguientes a la
+12 aprobación de esta Resolución Conjunta, un plan de suministro alterno que identifique los
+13 suplidores, los volúmenes, los puntos de entrega, las aprobaciones pendientes y el costo estimado
+14 del combustible de reemplazo mientras se completa la sustitución, junto con un primer informe de
+15 cumplimiento; y (b) cada treinta (30) días a partir de entonces, hasta la terminación de los
+16 contratos y la sustitución de NFEnergía LLC como suplidor, un informe de cumplimiento. Cada
+17 informe identificará las notificaciones cursadas, el estado de los términos contractuales, las
+18 reclamaciones presentadas y el progreso en la contratación de suplidores alternos.
+19 Sección 9.- Esta Resolución Conjunta no altera los términos de los contratos aquí
+20 identificados. Las instrumentalidades concernidas cumplirán lo aquí ordenado mediante los
+21 mecanismos que proveen dichos contratos y la ley, en armonía con la Ley de Supervisión,
+
+7
+1 Administración y Estabilidad Económica de Puerto Rico (PROMESA), 48 U.S.C. § 2101 et seq.,
+2 y con las órdenes de los tribunales con jurisdicción.
+3 Sección 10.- Si cualquier cláusula, párrafo, oración, palabra, sección o parte de esta
+4 Resolución Conjunta fuera declarada inconstitucional o nula por un tribunal competente, la
+5 sentencia dictada a tal efecto no afectará, perjudicará ni invalidará el resto de esta Resolución
+6 Conjunta. El efecto de dicha sentencia quedará limitado a la cláusula, párrafo, oración, palabra,
+7 sección o parte que así hubiere sido declarada inconstitucional o nula.
+8 Sección 6.11.- Esta Resolución Conjunta entrará en vigor inmediatamente después
+9 de su aprobación.
