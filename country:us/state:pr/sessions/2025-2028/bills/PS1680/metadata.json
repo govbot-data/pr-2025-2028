@@ -68,6 +68,8 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-24T12:12:10Z"
+    "logs_latest_update": "2026-12-24T12:12:10Z",
+    "text_extraction_latest_update": "2026-12-24T12:13:08.305544Z",
+    "text_extraction_from_logs_update": "2026-12-24T12:12:10Z"
   }
 }
