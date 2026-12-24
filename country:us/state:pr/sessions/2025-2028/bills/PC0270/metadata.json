@@ -290,14 +290,6 @@
       "organization_id": null
     },
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Vimarie  Pe\u00f1a D\u00e1vila",
       "classification": "primary",
       "entity_type": "person",
@@ -311,6 +303,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],
