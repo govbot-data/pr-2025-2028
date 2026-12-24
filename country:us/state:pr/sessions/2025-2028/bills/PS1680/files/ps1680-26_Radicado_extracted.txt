@@ -1,0 +1,583 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1680
+22 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para crear la “Ley de la Licencia para Microproductores Agrícolas de Puerto Rico”;
+establecer una licencia única, gratuita y voluntaria, expedida por el Departamento de
+Agricultura, para la producción y venta directa al consumidor de huevos y otros
+alimentos frescos a pequeña escala; disponer requisitos sanitarios, de rotulación y de
+bioseguridad según el riesgo; establecer un período de transición para las operaciones
+pequeñas existentes; disponer sobre permisos y otorgamiento de licencias; disponer
+sobre fiscalización, multas administrativas y confidencialidad; disponer sobre el uso
+de la información provista, incluso para fines contributivos; añadir un nuevo Artículo
+9-A a la Ley 238-1996, según enmendada, conocida como “Ley para el Ordenamiento
+de las Industrias Agropecuarias de Puerto Rico”; asignar fondos para su
+cumplimiento; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+De cada cinco huevos que se consumen en Puerto Rico, cuatro llegan en barco. Según
+el Departamento de Agricultura, el País consume cerca de 46 millones de docenas al año.
+De esas, nueve millones se producen aquí y 37 millones se importan de los Estados
+Unidos. No siempre fue así. En 1974 la producción local superó los 33.5 millones de
+docenas y cubrió el 64.6% del consumo. Para 2023 había bajado a 7.9 millones, una caída
+de 76%.
+Esa dependencia se paga en la mesa. Cuando la influenza aviar redujo el número
+de gallinas en los Estados Unidos, el huevo escaseó y se encareció en nuestras góndolas.
+
+2
+Un año después ocurrió lo contrario: el exceso de oferta en ese mercado desplomó el
+precio del importado hasta $1.59 la docena, frente a $3.99 de la docena local más
+económica, y puso en riesgo a los avicultores del País. En ambos casos, el abasto y el
+precio de un alimento básico se decidieron fuera de Puerto Rico.
+El consumidor tiene interés en que haya más productores, más cerca y en más
+municipios. Sin embargo, la producción actual se concentra. El Censo Agrícola federal de
+2022 registró ventas de 8,966,609 docenas de huevos para consumo, por $14.6 millones,
+41.5% más docenas que en 2018. En ese mismo período, las fincas que informaron esas
+ventas bajaron de 192 a 179. El Censo contó, además, 281 fincas con gallinas ponedoras
+de huevos para consumo. Hay fincas con gallinas que no informan ventas; parte de esa
+capacidad puede convertirse en alimento e ingreso para familias puertorriqueñas.
+El obstáculo no es la falta de voluntad. En abril de 2025, una agricultora de Lajas
+anunció que vendería sus 500 gallinas ponedoras, cansada de los requisitos. La prensa
+reseñó lo que se exige a un pequeño productor: local para manipular el producto, licencia
+sanitaria, patente municipal, permiso de uso, estado de situación financiera,
+certificaciones de deuda, lámparas para examinar los huevos, balanza, mesa de
+inspección y salón de clasificación, entre otros. El Departamento de Agricultura aclaró
+que no la multó ni le impidió producir, explicó que esas normas protegen la seguridad
+de los alimentos, e informó que evaluaba reducir por orden administrativa los requisitos
+para productores de menos de 1,000 ponedoras.
+Tampoco es un caso aislado. En 2024 se reseñó una granja en San Juan que
+producía unos 600 huevos diarios y tuvo que detener la venta porque su permiso no decía
+expresamente que vendería huevos. El municipio corrigió la situación después de que el
+caso se hizo público. Ningún agricultor debe necesitar una cámara de televisión para
+resolver un permiso.
+El propio Departamento reconoció el problema hace años. En junio de 2019 su
+secretario firmó una orden administrativa para dar espacio a los productores de menos
+de 3,000 gallinas, que hasta entonces no podían comercializar porque se les exigía lo
+mismo que al productor grande. Una orden administrativa, sin embargo, puede cambiar
+
+3
+con cada administración y no obliga a las demás agencias. Quien invierte sus ahorros en
+un gallinero necesita la certeza de una ley.
+La regulación federal ya distingue por tamaño. La regla de la Administración de
+Alimentos y Medicamentos para prevenir la Salmonella Enteritidis en la producción de
+huevos aplica a fincas con 3,000 ponedoras o más que no venden toda su producción
+directamente al consumidor. Por debajo de ese umbral, corresponde a Puerto Rico
+establecer reglas sensatas. Otras obligaciones federales, como la declaración de manejo
+seguro en el envase, sí aplican a los productores pequeños, y esta Ley las conserva.
+Con ese propósito, esta Ley crea una licencia única, gratuita y voluntaria para
+quien produce a pequeña escala y vende directamente al consumidor. Tiene dos
+categorías: la microfinca, con hasta 500 ponedoras, aves propias y cultivos en pequeña
+cabida; y la pequeña finca avícola, con entre 501 y 2,999 ponedoras. A mayor escala,
+mayores requisitos. Quien crezca o desee vender a colmados y restaurantes tendrá un
+plan de transición para obtener las licencias correspondientes, sin que se le penalice
+mientras las tramite con diligencia.
+Pedir menos papeles no es pedir menos seguridad. Todo microproductor
+licenciado tendrá que adiestrarse en el manejo seguro de los alimentos, refrigerar los
+huevos a 45 grados Fahrenheit o menos, descartar los rotos o sucios, identificar en el
+envase quién los produjo y conservar un registro de ventas que permita rastrear un brote.
+El Departamento de Salud conserva todas sus facultades y podrá detener de inmediato
+la venta de un producto peligroso. Hoy, el consumidor que compra en la informalidad
+no tiene esas garantías.
+La medida ofrece también un camino a quienes ya operan sin licencia. Durante
+treinta y seis meses podrán registrarse sin que la información que entreguen se use para
+multarlos por el tiempo en que operaron sin autorización.
+La protección alcanza también el ámbito contributivo. Quien solicita la licencia
+revela dónde está su finca, cuántas aves tiene y cuánto vende. Si nunca rindió planilla por
+esa actividad, la ley permite al gobierno reclamarle la contribución en cualquier
+
+4
+momento, sin límite de años. Con ese riesgo abierto, muchos preferirán no solicitarla. Por
+eso esta Ley prohíbe usar la información de la solicitud y del registro para iniciar
+investigaciones o imponer contribuciones de forma retroactiva. El efecto fiscal es
+limitado. El Código Municipal ya exime del pago de patente la venta directa de productos
+agrícolas por el agricultor. También exime de contribución sobre la propiedad las aves,
+el equipo y las estructuras de producción avícola. Tampoco se perdona lo que se debe.
+Las deudas ya adjudicadas cuando comience a regir la Ley siguen intactas. El gobierno
+podrá investigar cuando tenga información de otra fuente. Y tanto el agricultor como su
+propiedad pagarán las contribuciones que correspondan desde el año en que presente la
+solicitud. Cada finca que sale de la informalidad es un contribuyente nuevo hacia el
+futuro, una operación cuyo buen funcionamiento puede supervisarse y un lugar que el
+Estado puede localizar si surge un brote de influenza aviar.
+Esta Ley no fija precios, no limita las importaciones ni sustituye a la industria
+avícola comercial, cuya permanencia también es de interés público. Sus beneficios
+dependen del tamaño de la operación y de la venta directa, no del origen del producto.
+El pequeño productor atiende otro mercado: el vecino que compra en la finca, la plaza
+del mercado y la entrega a domicilio.
+La agricultura puertorriqueña necesita ese relevo. El País produce cerca del 15%
+de los alimentos que consume, y quienes los cultivan tienen, en promedio, 60.3 años de
+edad. Esta Asamblea Legislativa entiende que una familia dispuesta a producir alimentos
+seguros para su comunidad debe encontrar en el gobierno reglas claras, simplificación y
+orientación. Con esta Ley, la puerta de entrada a la agricultura será del tamaño de la finca.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como “Ley de la Licencia para Microproductores Agrícolas de
+3 Puerto Rico”.
+
+5
+1 Artículo 2.- Política Pública.
+2 Será política pública del Gobierno de Puerto Rico:
+3 (a) aumentar la producción local de huevos y otros alimentos frescos, y el número de
+4 personas que los producen;
+5 (b) facilitar que las operaciones agrícolas de pequeña escala operen conforme a la ley,
+6 con requisitos que correspondan al riesgo de la actividad;
+7 (c) proteger la salud del consumidor mediante adiestramiento, refrigeración,
+8 rotulación y rastreo del producto; y
+9 (d) orientar antes de sancionar, salvo cuando exista riesgo a la salud, fraude o
+10 reincidencia.
+11 Los beneficios de esta Ley dependen del tamaño de la operación y de que la venta sea
+12 directa al consumidor final, no del origen del producto.
+13 Artículo 3.- Definiciones.
+14 Para fines de esta Ley, los siguientes términos tendrán el significado que se expresa a
+15 continuación:
+16 (a) “Consumidor final”: persona natural que compra un producto para su propio
+17 consumo o el de su hogar. Incluye a los miembros de una cooperativa de consumo o de
+18 un grupo de compra comunitaria que compren a través de estos para ese mismo fin.
+19 (b) “Departamento”: Departamento de Agricultura de Puerto Rico.
+20 (c) “Licencia”: Licencia de Microproductor Agrícola creada por esta Ley.
+21 (d) “Microproductor licenciado”: productor a quien se expide la Licencia.
+
+6
+1 (e) “Operación existente”: actividad agrícola que cumple los límites del Artículo 4 y
+2 que, cuando esta Ley comience a regir, ya funcionaba sin alguno de los permisos o
+3 licencias requeridos.
+4 (f) “Producto elegible”: hortalizas, frutas, farináceos, plantas, flores, café en grano,
+5 miel sin procesar, huevos frescos con cáscara, y aves enteras, frescas o congeladas,
+6 sacrificadas conforme al Artículo 4(a)(2).
+7 (g) “Productor”: persona dueña, administradora, arrendataria o encargada de una
+8 finca destinada a la producción agropecuaria con fines comerciales, según lo define la
+9 Ley 238-1996, según enmendada.
+10 (h) “Secretario”: Secretario del Departamento de Agricultura.
+11 (i) “Venta directa”: venta que hace el productor al consumidor final en la finca, en un
+12 mercado agrícola o feria, o mediante entrega. No incluye la venta a restaurantes, a
+13 detallistas, tales como colmados y supermercados, ni a distribuidores u otros
+14 intermediarios que adquieran el producto para reventa. No se responsabilizará al
+15 productor por el uso que el comprador dé después al producto, si no lo sabía ni tenía
+16 razones para saberlo.
+17 Artículo 4.- Licencia de Microproductor Agrícola; Categorías.
+18 Se crea la Licencia de Microproductor Agrícola, voluntaria y sin costo, para la
+19 producción y venta directa de productos elegibles. La Licencia se expedirá en una de las
+20 siguientes categorías:
+21 (a) Categoría A, Microfinca: operación que no exceda ninguno de los siguientes
+22 límites:
+
+7
+1 (1) quinientas (500) gallinas ponedoras;
+2 (2) mil (1,000) aves sacrificadas por año natural, criadas en la propia finca por el
+3 microproductor licenciado, siempre que este cumpla las condiciones de la
+4 exención federal para productores de esa escala, 21 U.S.C. § 464(c)(4); y
+5 (3) cinco (5) cuerdas dedicadas a cultivos, frutales o colmenas.
+6 (b) Categoría B, Pequeña finca avícola: operación que mantenga entre quinientas una
+7 (501) y dos mil novecientas noventa y nueve (2,999) gallinas ponedoras en una misma
+8 finca. Podrá incluir, además, las actividades de los incisos (a)(2) y (a)(3), dentro de sus
+9 límites.
+10 El ingreso del solicitante no se tomará en cuenta para determinar si cualifica. La
+11 producción para el consumo del propio hogar no requerirá esta Licencia.
+12 La Licencia podrá concederse a personas naturales, a cooperativas agrícolas y a
+13 empresas familiares cuyos dueños trabajen directamente en la finca. No se concederá más
+14 de una Licencia para una misma finca, ni a operaciones que se hayan dividido para evadir
+15 los límites de este Artículo.
+16 Artículo 5.- Solicitud, Expedición y Renovación.
+17 (a) La solicitud se presentará, en papel o por medios electrónicos, en un formulario
+18 del Departamento que no excederá de tres (3) páginas. Incluirá, bajo juramento: el nombre
+19 y la información de contacto del solicitante; la localización de la finca; la categoría
+20 solicitada; el número aproximado de aves y el área de cultivo; y el compromiso de
+21 cumplir con esta Ley.
+
+8
+1 (b) El solicitante demostrará que puede usar el terreno mediante título, contrato de
+2 arrendamiento o usufructo, autorización escrita del dueño, o declaración jurada que
+3 explique la base de su posesión. Esta declaración servirá únicamente para el trámite de la
+4 Licencia. Ni la solicitud ni la Licencia crearán, modificarán o probarán derechos sobre el
+5 terreno.
+6 (c) El Departamento expedirá la Licencia dentro de los treinta (30) días siguientes a la
+7 presentación de la solicitud completa, si esta cumple con los requisitos de esta Ley. Si
+8 estuviera incompleta, notificará por escrito lo que falta dentro de los diez (10) días de
+9 recibirla.
+10 (d) Para la Categoría A, si el Departamento no actúa dentro del término del inciso (c),
+11 la solicitud completa y su acuse de recibo servirán como Licencia provisional hasta que
+12 el Departamento notifique su decisión. Para la Categoría B, el Departamento realizará
+13 una visita de orientación antes de expedir la Licencia, dentro del mismo término de
+14 treinta (30) días.
+15 (e) Dentro de los ciento ochenta (180) días de expedida la primera Licencia, el
+16 microproductor licenciado completará un adiestramiento básico sobre el manejo seguro
+17 de los alimentos (inocuidad) y la prevención de enfermedades en los animales
+18 (bioseguridad). El adiestramiento será gratuito y se ofrecerá de forma presencial o
+19 remota. Dentro del mismo término, completará un plan de bioseguridad en el formulario
+20 del Departamento. El microproductor licenciado de la Categoría B completará el
+21 adiestramiento y el plan antes de comenzar a vender, salvo que se trate de una operación
+22 existente.
+
+9
+1 (f) La Licencia tendrá vigencia de dos (2) años y se renovará por términos iguales si el
+2 microproductor licenciado certifica que sigue cumpliendo con esta Ley. Si solicita la
+3 renovación a tiempo, la Licencia seguirá vigente hasta que el Departamento determine lo
+4 contrario.
+5 (g) Si el Departamento deniega la Licencia, lo notificará por escrito. La notificación
+6 explicará las razones, llevará la firma del funcionario que tomó la decisión e informará
+7 sobre el derecho a solicitar reconsideración y revisión judicial conforme a la Ley 38-2017,
+8 según enmendada, conocida como “Ley de Procedimiento Administrativo Uniforme del
+9 Gobierno de Puerto Rico”. Ninguna denegación, suspensión o cancelación podrá
+10 decidirse únicamente por medios automatizados.
+11 Artículo 6.- Efecto de la Licencia.
+12 Mientras la Licencia esté vigente y el microproductor licenciado opere dentro de los
+13 límites de su categoría:
+14 (a) La Licencia será la única autorización que podrá exigirle el Gobierno de Puerto
+15 Rico, sus agencias o municipios para producir y vender directamente productos elegibles,
+16 salvo lo dispuesto en el Artículo 7.
+17 (b) No se requerirá Permiso Único, permiso de uso, registro de uso ni autorización
+18 equivalente bajo la Ley 161-2009, según enmendada, conocida como “Ley para la Reforma
+19 del Proceso de Permisos de Puerto Rico”, o bajo cualquier ley que la sustituya, para la
+20 producción agrícola primaria y la venta directa en la finca. Esto aplicará en los distritos o
+21 clasificaciones de suelo donde el uso agrícola esté permitido o ya existiera legalmente.
+
+10
+1 (c) No se requerirá permiso de construcción para gallineros móviles, umbráculos,
+2 cobertizos, cercas y otras estructuras agrícolas livianas, desmontables y sin cimientos
+3 permanentes que no estén destinadas a ser ocupadas por personas.
+4 (d) No se exigirán:
+5 (1) la licencia sanitaria del Departamento de Salud;
+6 (2) las licencias para el mercadeo de productos agrícolas que autoriza la Ley Núm.
+7 241 de 8 de mayo de 1950, según enmendada, conocida como “Ley para la
+8 Reglamentación e Inspección de los Mercados Agrícolas”;
+9 (3) las aportaciones aplicables a la industria de huevos; y
+10 (4) los requisitos de clasificación por grado o tamaño, salón, equipo de clasificación
+11 e instalaciones de empaque establecidos en la reglamentación del Departamento
+12 para la venta comercial de huevos.
+13 (e) La Licencia equivaldrá a la certificación de agricultor para vender, como agricultor
+14 autorizado, en los mercados agrícolas organizados al amparo de la Ley 63-2015, según
+15 enmendada, conocida como “Ley para la Organización y Desarrollo de Mercados
+16 Agrícolas Familiares en Puerto Rico”, sujeto a las normas de espacio, horario y orden de
+17 cada mercado.
+18 (f) La Licencia servirá como evidencia de la actividad agrícola para solicitar los
+19 servicios de agua y energía eléctrica en la finca, sujeto a los requisitos técnicos y de
+20 disponibilidad del servicio.
+21 Artículo 7.- Requisitos que Permanecen Aplicables.
+22 Quien tenga la Licencia estará obligado a cumplir con:
+
+11
+1 (a) la legislación y reglamentación federal, incluidas las relativas a inspección de aves,
+2 rotulación y refrigeración de huevos, y calidad de agua;
+3 (b) las normas sobre protección de pozos, cuerpos de agua, sumideros y zonas
+4 ecológicamente sensibles, y la reglamentación sobre desechos de animales que resulte
+5 aplicable según el número de aves;
+6 (c) los permisos de construcción, uso y prevención de incendios para estructuras
+7 permanentes, para instalaciones de elaboración de alimentos, y para áreas de venta en la
+8 finca que excedan de doscientos (200) pies cuadrados;
+9 (d) la legislación sobre bienestar animal; y
+10 (e) las obligaciones contributivas, incluido el Registro de Comerciantes. Si le aplica, el
+11 microproductor licenciado se inscribirá en ese registro dentro de los noventa (90) días de
+12 expedida la Licencia.
+13 Dentro de los noventa (90) días de la vigencia de esta Ley, la agencia a cargo del
+14 cumplimiento ambiental evaluará las actividades de la Categoría A y emitirá la
+15 determinación general que corresponda, que podrá incluir una exclusión categórica. El
+16 propósito es que, cuando la actividad cualifique, no se exija un trámite ambiental
+17 separado a cada finca.
+18 Artículo 8.- Requisitos Sanitarios.
+19 Todo microproductor licenciado cumplirá con lo siguiente:
+20 (a) Los huevos se recogerán al menos una vez al día. Se descartarán los rotos, los
+21 agrietados que pierdan contenido y los que no puedan limpiarse bien.
+
+12
+1 (b) Los huevos se mantendrán a una temperatura ambiente de cuarenta y cinco grados
+2 Fahrenheit (45 °F) o menos. Se refrigerarán no más tarde de treinta y seis (36) horas
+3 después de puestos y se mantendrán así hasta entregarlos al consumidor, incluso durante
+4 el transporte y en el punto de venta. La carne de ave se mantendrá a cuarenta grados
+5 Fahrenheit (40 °F) o menos, o congelada.
+6 (c) En una interrupción del servicio eléctrico, podrán utilizarse medios alternos de
+7 enfriamiento que mantengan esas temperaturas. El producto que no pueda mantenerse a
+8 la temperatura requerida no podrá venderse.
+9 (d) Los envases serán nuevos o estarán limpios y sin marcas ajenas que puedan
+10 confundir al consumidor sobre el origen, la clasificación o la fecha del producto.
+11 (e) El microproductor licenciado llevará un registro sencillo, en papel o electrónico,
+12 de la temperatura diaria y de la fecha, el lugar y la cantidad de sus ventas. Lo conservará
+13 por seis (6) meses y lo mostrará al Departamento o al Departamento de Salud cuando se
+14 le solicite.
+15 Artículo 9.- Rotulación.
+16 Los productos que se vendan bajo la Licencia cumplirán con lo siguiente:
+17 (a) El envase o, si se vende sin envasar, un rótulo visible en el punto de venta indicará:
+18 el nombre del productor o de la finca; el municipio; el número de Licencia; la fecha de
+19 recogido, cosecha o sacrificio; y la siguiente leyenda: “Producto de microproductor
+20 licenciado. No recibe inspección sanitaria continua”.
+
+13
+1 (b) El envase de huevos indicará, además, “Huevos sin clasificar por grado o tamaño”
+2 y contendrá la declaración de manejo seguro requerida por el 21 C.F.R. § 101.17(h), en la
+3 forma que exige esa reglamentación, acompañada de su traducción al español.
+4 (c) El microproductor licenciado podrá preparar sus etiquetas por cualquier medio
+5 legible. El Departamento publicará un modelo gratuito que cumpla con este Artículo.
+6 Artículo 10.- Buenas Prácticas de Bioseguridad.
+7 Todo microproductor licenciado que mantenga aves:
+8 (a) les proveerá agua limpia, alimento protegido de roedores, espacio, sombra y
+9 ventilación adecuados;
+10 (b) limitará el contacto de sus aves con aves silvestres y el acceso de visitantes a las
+11 áreas de crianza;
+12 (c) mantendrá calzado y equipos limpios para uso en esas áreas, y controlará plagas y
+13 roedores;
+14 (d) recogerá, compostará o dispondrá del estiércol de las aves (gallinaza) y de las aves
+15 muertas de forma que no contamine cuerpos de agua ni cree un estorbo para los vecinos;
+16 y
+17 (e) notificará al Departamento, dentro de veinticuatro (24) horas, toda muerte inusual
+18 de aves o sospecha de influenza aviar u otra enfermedad de notificación obligatoria.
+19 Artículo 11.- Requisitos Adicionales.
+20 El microproductor licenciado de la Categoría B, además:
+21 (a) utilizará refrigeración mecánica en la finca, y medios alternos solo durante el
+22 transporte o una interrupción del servicio eléctrico;
+
+14
+1 (b) adquirirá aves de suplidores que certifiquen el estado de salud del grupo de aves
+2 (parvada) del que provienen;
+3 (c) limpiará y desinfectará los gallineros entre parvadas;
+4 (d) mantendrá un plan escrito de manejo de gallinaza; y
+5 (e) recibirá al menos una visita técnica del Departamento durante cada término de la
+6 Licencia.
+7 El Departamento de Agricultura notificará al Departamento de Salud la expedición
+8 de toda Licencia de Categoría B, sin trámite adicional para el microproductor licenciado.
+9 Artículo 12.- Alimentos Excluidos.
+10 La Licencia no autoriza la producción ni la venta de leche o derivados sin pasteurizar,
+11 carnes procesadas o embutidos, huevos líquidos, mayonesas o aderezos preparados con
+12 huevo crudo, conservas de baja acidez, ni otros alimentos que requieran un proceso de
+13 esterilización comercial. El Departamento de Agricultura y el Departamento de Salud
+14 podrán añadir otros alimentos por reglamento, mediante una determinación que
+15 explique el riesgo a la salud.
+16 Artículo 13.- Transición de Operaciones Existentes.
+17 (a) La persona a cargo de una operación existente tendrá treinta y seis (36) meses para
+18 solicitar la Licencia, contados desde la fecha en que el Departamento comience a recibir
+19 solicitudes. Una vez presente la solicitud completa, podrá seguir operando mientras el
+20 Departamento decide, siempre que cumpla con los Artículos 8, 9, 10 y 12.
+21 (b) La información que el solicitante provea para obtener la Licencia no se utilizará
+22 para imponerle multas administrativas por haber operado sin permiso o licencia antes de
+
+15
+1 solicitarla. Una vez expedida la Licencia, ninguna agencia o municipio le impondrá
+2 multas ni órdenes de cierre por ese mismo hecho.
+3 (c) Este Artículo no aplicará a delitos; daños a terceros; peligros inminentes para la
+4 salud, la seguridad o el ambiente; multas finales y firmes; ni información que la persona
+5 sabía que era falsa. Los asuntos contributivos se regirán por el inciso (d).
+6 (d) Protección contributiva de la información.
+7 (1) Prohibición. La información provista en la solicitud, el registro, la renovación
+8 o la fiscalización de la Licencia no se utilizará para iniciar investigaciones,
+9 auditorías, tasaciones o gestiones de cobro sobre años contributivos o fiscales
+10 anteriores al año en que se presentó la solicitud. Tampoco se utilizará para
+11 imponer, de forma retroactiva, contribuciones, patentes, intereses, recargos o
+12 penalidades por esos años. Esta prohibición obliga al Departamento de Hacienda,
+13 al Centro de Recaudación de Ingresos Municipales (CRIM) y a los municipios.
+14 Seguirá vigente aunque la Licencia venza, se deniegue o se cancele.
+15 (2) No divulgación. El Departamento no compartirá esa información con dichas
+16 entidades para los fines prohibidos en este inciso. Esas entidades tampoco podrán
+17 requerirla, ni citar al personal del Departamento para obtenerla con esos fines. Esta
+18 disposición prevalecerá sobre las Secciones 6051.01 y 6051.02 de la Ley 1-2011,
+19 según enmendada, conocida como “Código de Rentas Internas de Puerto Rico de
+20 2011”, y sobre los Artículos 7.039, 7.041, 7.045, 7.132, 7.164, 7.211 y 7.234 de la Ley
+21 107-2020, según enmendada, conocida como “Código Municipal de Puerto Rico”,
+22 únicamente en cuanto a los años anteriores al de la solicitud. Sí podrá compartirse
+
+16
+1 la información necesaria para tramitar una exención que solicite el microproductor
+2 licenciado o para la tributación del año de la solicitud y los siguientes. Este inciso
+3 no impide que el CRIM clasifique y tase la propiedad para la contribución del año
+4 de la solicitud y los siguientes, ni limita las exenciones aplicables.
+5 (3) Registro de Comerciantes. La inscripción que requiere el Artículo 7(e) no será,
+6 por sí sola, fundamento para investigar años anteriores.
+7 (4) Fuente independiente. Esta protección no impide una investigación basada
+8 exclusivamente en información obtenida de fuentes independientes de la Licencia.
+9 La entidad que la inicie tendrá que demostrar de dónde obtuvo la información.
+10 Será nula toda notificación, tasación o imposición que viole este inciso. El
+11 microproductor licenciado podrá reclamar esa nulidad en los procedimientos de
+12 reconsideración, revisión administrativa e impugnación judicial que proveen
+13 ambos códigos, dentro de los términos que estos disponen.
+14 (5) Deudas adjudicadas. Este Artículo no cancela, reduce, suspende ni modifica las
+15 deudas contributivas ya adjudicadas cuando esta Ley comience a regir, sus
+16 intereses y recargos, ni los planes de pago correspondientes. Una deuda está
+17 adjudicada cuando se tasó y notificó conforme a la Ley 1-2011 o a la Ley 107-2020
+18 y, además, venció el término para impugnarla sin que se impugnara, o la decisión
+19 que la confirmó es final y firme. También tendrá que pagarse la contribución que
+20 el propio contribuyente declaró en una planilla o declaración y no pagó. Los
+21 procedimientos contributivos que comenzaron antes de presentarse la solicitud
+22 seguirán su curso ordinario.
+
+17
+1 (6) Obligaciones que permanecen. Este inciso no concede una exención ni condona
+2 (perdona) contribuciones. No extiende, acorta ni interrumpe los términos
+3 prescriptivos, que son los plazos que fija la ley para tasar o cobrar una deuda.
+4 Tampoco releva de rendir las planillas que requiera la ley, ni de cumplir con las
+5 obligaciones contributivas a partir del año en que se presente la solicitud. No
+6 protege a quien obtenga la Licencia mediante fraude. El Departamento de
+7 Hacienda ofrecerá orientación sobre el Programa de Divulgación Voluntaria
+8 autorizado por la Sección 6051.21 de la Ley 1-2011 y los planes de pago disponibles
+9 por ley.
+10 (7) Aviso. El formulario de solicitud explicará esta protección y sus límites en
+11 lenguaje sencillo. Advertirá, de forma destacada, que la propiedad podrá ser
+12 tasada para el año de la solicitud y los siguientes, que las deudas adjudicadas
+13 todavía tienen que pagarse y que pueden existir exenciones para la propiedad
+14 agrícola, e indicará dónde solicitar orientación sobre estas.
+15 (e) Si el microproductor licenciado incumple después con esta Ley, no se le impondrán
+16 las multas de las que ya fue relevado, salvo que la Licencia se haya obtenido mediante
+17 fraude.
+18 (f) Cuando una operación existente no pueda cumplir de inmediato con una distancia
+19 o requisito físico aplicable, el Departamento podrá aprobar un plan de cumplimiento de
+20 hasta doce (12) meses. Ese plan no podrá eximir de las normas que protegen pozos, tomas
+21 de agua potable, cuerpos de agua o sumideros.
+
+18
+1 Artículo 14.- Cambio de Categoría o Superación de Límites.
+2 (a) El microproductor licenciado notificará al Departamento, dentro de treinta (30)
+3 días, si excede los límites de su categoría o desea vender a detallistas u otros
+4 intermediarios para reventa.
+5 (b) El Departamento reclasificará de la Categoría A a la Categoría B a quien cumpla
+6 sus requisitos. En los demás casos, concederá un plan de hasta doce (12) meses para
+7 obtener los permisos y licencias ordinarios. El plan podrá extenderse una sola vez, por
+8 justa causa, hasta doce (12) meses más. La Licencia seguirá vigente durante el plan, pero
+9 cubrirá únicamente la producción y las ventas dentro de los límites de esta Ley.
+10 (c) Mientras el plan esté vigente y el microproductor licenciado tramite con diligencia
+11 los permisos y licencias que este requiera, no se le impondrán multas ni penalidades por
+12 no tenerlos todavía. Esto cubre la producción y las ventas que excedan los límites de esta
+13 Ley, e incluye las multas y penalidades de la Ley Núm. 241 de 8 de mayo de 1950, según
+14 enmendada, de la Ley 238-1996, según enmendada, y de cualquier otra ley o reglamento
+15 de Puerto Rico. Esta protección no aplicará a violaciones de los Artículos 8 al 12, a peligros
+16 inminentes para la salud ni a requisitos federales.
+17 (d) Este Artículo no pospone la obligación de cumplir con el 21 C.F.R. Parte 118
+18 cuando la finca alcance las tres mil (3,000) ponedoras.
+19 Artículo 15.- Fiscalización y Multas Administrativas.
+20 (a) El Departamento fiscalizará el cumplimiento de esta Ley. El Departamento de
+21 Salud conserva sus facultades de vigilancia epidemiológica, inspección, muestreo y
+22 retención de productos.
+
+19
+1 (b) Ante un incumplimiento subsanable, el Departamento lo notificará por escrito,
+2 ofrecerá orientación y concederá no menos de treinta (30) días para corregirlo. Si no se
+3 corrige, podrá imponer una multa administrativa no menor de cien dólares ($100) ni
+4 mayor de mil dólares ($1,000), o suspender temporalmente la Licencia.
+5 (c) El Departamento podrá, sin conceder antes un término para corregir, imponer una
+6 multa administrativa no menor de quinientos dólares ($500) ni mayor de cinco mil
+7 dólares ($5,000) por violación, y suspender temporalmente o cancelar la Licencia, a quien:
+8 (1) venda alimentos excluidos por el Artículo 12;
+9 (2) venda a sabiendas un producto adulterado o falsamente rotulado;
+10 (3) provea a sabiendas información falsa; o
+11 (4) divida una operación para evadir los límites de esta Ley.
+12 (d) Al fijar la multa se considerarán el riesgo a la salud, la intención, la reincidencia,
+13 el tamaño de la operación y las gestiones para corregir.
+14 (e) Cuando exista peligro inminente para la salud, el Departamento o el Departamento
+15 de Salud podrá ordenar por escrito que la venta se detenga de inmediato, por no más de
+16 diez (10) días. Dentro de ese término se celebrará una vista, conforme a las disposiciones
+17 sobre procedimientos adjudicativos de acción inmediata de la Ley 38-2017, según
+18 enmendada.
+19 (f) Toda multa, suspensión o cancelación se adjudicará conforme a la Ley 38-2017,
+20 según enmendada.
+
+20
+1 Artículo 16.- Efecto en Reclamaciones Civiles.
+2 (a) Este inciso aplica a las demandas por daños que aleguen negligencia por el
+3 consumo de un producto elegible. El microproductor licenciado tendrá a su favor la
+4 presunción controvertible de que actuó con el cuidado requerido si prueba que, al
+5 momento de los hechos, tenía la Licencia vigente, había completado el adiestramiento
+6 requerido y cumplía con los Artículos 8 al 12 que le fueran aplicables. Es decir, se
+7 presumirá que actuó con ese cuidado, salvo que se pruebe lo contrario.
+8 (b) Este Artículo no aplicará a casos de dolo, fraude o adulteración, ni limitará las
+9 reclamaciones por responsabilidad por productos defectuosos, saneamiento, u otros
+10 remedios disponibles en ley.
+11 (c) La Licencia no servirá de defensa ante reclamaciones de vecinos por daños o
+12 estorbos, ni como evidencia de la titularidad o posesión del terreno.
+13 Artículo 17.- Confidencialidad.
+14 (a) La dirección exacta, las coordenadas y el inventario de aves de cada finca serán
+15 confidenciales, con el propósito de proteger la seguridad del agricultor y prevenir la
+16 apropiación ilegal de animales y equipo. El público podrá conocer el nombre comercial,
+17 el municipio, la categoría y la vigencia de la Licencia.
+18 (b) La información confidencial podrá compartirse con el Departamento de Salud para
+19 vigilancia epidemiológica; con autoridades de sanidad animal ante una enfermedad de
+20 notificación obligatoria; mediante orden judicial; o en una investigación criminal,
+21 conforme a derecho. Su uso para fines contributivos estará sujeto al Artículo 13(d).
+
+21
+1 (c) El Departamento publicará datos agregados y atenderá las solicitudes de
+2 información conforme a la Ley 141-2019, según enmendada, conocida como “Ley de
+3 Transparencia y Procedimiento Expedito para el Acceso a la Información Pública”.
+4 Artículo 18.- Se añade un nuevo Artículo 9-A a la Ley 238-1996, según enmendada,
+5 conocida como “Ley para el Ordenamiento de las Industrias Agropecuarias de Puerto
+6 Rico”, para que lea como sigue:
+7 “Artículo 9-A. — Microproductores Licenciados.
+8 Las personas que tengan una Licencia de Microproductor Agrícola vigente,
+9 expedida conforme a la “Ley de la Licencia para Microproductores Agrícolas de Puerto
+10 Rico”, no tendrán que cumplir con los requisitos de registro y licencia, ni pagar las
+11 aportaciones al fondo de su sector, que establezcan esta Ley o los reglamentos adoptados a
+12 su amparo. Tampoco estarán sujetas a las penalidades correspondientes. Podrán participar
+13 y aportar voluntariamente. Esta exclusión cubre únicamente la producción y las ventas
+14 que autoriza dicha Licencia. No aplicará a lo que exceda los límites de la Licencia, salvo la
+15 protección que concede el Artículo 14(c) de dicha ley durante un plan de transición.
+16 Tampoco limitará la autoridad del Secretario para atender emergencias de sanidad animal.”
+17 Artículo 19.- Implantación.
+18 (a) El Departamento comenzará a recibir solicitudes dentro de los noventa (90) días
+19 de la vigencia de esta Ley, con un formulario en papel y mediante las plataformas
+20 electrónicas que ya opere. La falta de reglamento o de una plataforma electrónica no será
+21 motivo para dejar de recibirlas.
+
+22
+1 (b) Todo trámite podrá completarse de forma presencial en las oficinas regionales del
+2 Departamento. El Departamento podrá establecer acuerdos voluntarios con municipios
+3 y con el Servicio de Extensión Agrícola de la Universidad de Puerto Rico para recibir
+4 solicitudes, orientar y ofrecer el adiestramiento.
+5 (c) El personal de Extensión Agrícola que ofrezca orientación no tendrá funciones de
+6 fiscalización.
+7 Artículo 20.- Reglamentación.
+8 El Departamento, en coordinación con el Departamento de Salud, adoptará o
+9 enmendará la reglamentación necesaria para implantar esta Ley dentro de ciento ochenta
+10 (180) días de su vigencia, conforme a la Ley 38-2017, según enmendada. La
+11 reglamentación no podrá añadir requisitos para obtener la Licencia que no surjan de esta
+12 Ley, salvo los que sean indispensables para atender un riesgo a la salud que se haya
+13 documentado por escrito.
+14 Artículo 21.- Informe Anual.
+15 No más tarde del 1 de marzo de cada año, el Departamento remitirá un informe a
+16 ambas Secretarías de la Asamblea Legislativa. El informe evaluará si deben modificarse
+17 los límites del Artículo 4. También incluirá:
+18 (1) el número de solicitudes y de licencias expedidas, denegadas y canceladas, por
+19 categoría y municipio;
+20 (2) el tiempo promedio de expedición;
+21 (3) el número de operaciones existentes incorporadas;
+22 (4) la producción informada;
+
+23
+1 (5) los incidentes de salud asociados a productos elegibles;
+2 (6) las multas impuestas; y
+3 (7) las recomendaciones del Departamento.
+4 Artículo 22.- Asignación de Fondos.
+5 Para implantar esta Ley durante el Año Fiscal 2027-2028, se asigna al Departamento
+6 de Agricultura la cantidad de hasta novecientos mil dólares ($900,000), que se consignará
+7 en el Presupuesto General de ese año fiscal. En años subsiguientes, los gastos se incluirán
+8 en el presupuesto del Departamento. El Departamento podrá utilizar, además, fondos
+9 federales y donativos disponibles para estos fines. La asignación estará sujeta a la
+10 disponibilidad de fondos y a la Ley Pública 114-187, conocida como “Puerto Rico
+11 Oversight, Management, and Economic Stability Act” (PROMESA).
+12 Artículo 23.- Cláusula de Supremacía.
+13 (a) Ante cualquier discrepancia entre las disposiciones de esta Ley y las de cualquier
+14 otra ley, reglamento, orden administrativa, carta circular, ordenanza municipal o plan
+15 territorial del Gobierno de Puerto Rico, prevalecerán las de esta Ley. Toda disposición
+16 incompatible quedará sin efecto en cuanto a los microproductores licenciados,
+17 únicamente en la medida de esa incompatibilidad.
+18 (b) Esta cláusula no se interpretará en menoscabo de la Constitución de Puerto Rico,
+19 la Constitución de los Estados Unidos, la legislación y reglamentación federal aplicable,
+20 incluida la Ley Pública 114-187 (PROMESA), ni de los requisitos que el Artículo 7
+21 mantiene aplicables.
+
+24
+1 (c) Ninguna ley general posterior sobre permisos, planificación, contribuciones o
+2 industrias agropecuarias se interpretará como una derogación tácita de esta Ley, salvo
+3 que así lo disponga expresamente. Toda referencia a una ley, agencia o permiso incluirá
+4 a los que los sustituyan.
+5 Artículo 24.- Separabilidad.
+6 Si cualquier parte de esta Ley fuera declarada inconstitucional o nula por un tribunal
+7 con jurisdicción, dicha determinación no afectará las restantes disposiciones, que
+8 permanecerán en vigor.
+9 Artículo 25.- Vigencia.
+10 Esta Ley comenzará a regir inmediatamente después de su aprobación.

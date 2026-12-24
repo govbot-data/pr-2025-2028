@@ -1,0 +1,440 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 5 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1679
+22 de diciembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para crear la “Ley de Acceso a Tierras, Incentivos y Apoyo Técnico para
+Microproductores Agrícolas”; establecer una categoría de incentivo de equipo para
+productores de huevos y otros alimentos a pequeña escala; crear el Registro de Tierras
+Agrícolas Públicas Subutilizadas y disponer su actualización periódica; ordenar a la
+Autoridad de Tierras de Puerto Rico que ofrezca parcelas de cinco (5) cuerdas o menos
+en arrendamiento a microproductores; disponer la orientación técnica; ordenar el
+estudio y desarrollo de una póliza grupal de responsabilidad; añadir un párrafo (4) al
+apartado (a) de la Sección 1020.08 de la Ley 60-2019, según enmendada, conocida
+como “Código de Incentivos de Puerto Rico”, para aclarar cómo los microproductores
+acreditan que cualifican como Agricultor Bona Fide; enmendar el inciso b) del
+Artículo 3 y el inciso 3 del Artículo 4 de la Ley 12-2026, conocida como “Ley del
+Registro Digital de Agricultores y Productos Locales”, para proteger la localización
+de las fincas; enmendar el inciso (j) del Artículo 7.092 de la Ley 107-2020, según
+enmendada, conocida como “Código Municipal de Puerto Rico”, a los fines de aclarar
+el alcance de la exención contributiva sobre bienes de producción avícola; asignar
+fondos para su cumplimiento; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Un avicultor con 600 gallinas ponedoras no llega al mínimo que el gobierno
+anunció para ayudar mediante incentivos a los pequeños avicultores. En octubre de 2025
+el Departamento de Agricultura informó que amplió su programa de incentivos a los
+productores de más de 1,000 ponedoras. El incentivo cubre el 50% de la inversión en
+
+2
+equipo y mejoras, hasta $12,000. Fue un paso correcto. Falta el siguiente: atender al que
+comienza, que es quien menos capital tiene.
+Hay una razón de interés público para hacerlo. Puerto Rico consume cerca de 46
+millones de docenas de huevos al año y produce nueve millones. Las restantes 37
+millones se importan. En 1974 producíamos más de 33.5 millones de docenas, el 64.6% de
+lo que consumíamos. Cada docena que dejamos de producir es ingreso que no circula en
+nuestros municipios y alimento que depende del mercado naviero.
+El huevo es una de las puertas de entrada más accesibles a la agricultura. La prensa
+reseñó en 2025 un estimado de que con unos $15,000 y tres o cuatro personas puede
+iniciarse una operación comercial pequeña de 1,000 gallinas, y que hay que esperar cerca
+de seis meses para recoger el primer huevo. El primer obstáculo, entonces, es el capital:
+son meses de gastos sin ingresos. A esa escala, una nevera, un sistema de agua o un
+gallinero bien construido pueden decidir si la finca abre.
+El segundo obstáculo es la tierra. Según el Censo Agrícola federal de 2022, en
+Puerto Rico hay 7,602 agricultores, 7.6% menos que en el censo anterior, con una edad
+promedio de 60.3 años y fincas de unas 65 cuerdas en promedio. Quien desea comenzar
+rara vez necesita, o puede pagar, una finca de ese tamaño. La Autoridad de Tierras
+administra fincas públicas y arrienda terrenos para uso agrícola, pero varios agricultores
+han señalado que sus solicitudes no se consideran cuando piden pocas cuerdas. La
+Autoridad ha respondido que su normativa no exige un mínimo. Si ambas partes
+coinciden en que el tamaño no debe ser impedimento, corresponde que la ley lo garantice.
+Tampoco puede solicitarse un terreno que no se sabe que existe. Un joven
+agricultor debería poder consultar, sin costo y en un solo lugar, qué fincas públicas están
+ociosas, en qué municipio, con qué cabida y cómo pedirlas. Para eso esta Ley crea el
+Registro de Tierras Agrícolas Públicas Subutilizadas.
+No obstante, un registro solo tiene utilidad si está al día. Esta Ley exige
+certificaciones semestrales y retira de la lista los datos vencidos; asigna fondos, se
+
+3
+implanta por fases y utiliza las plataformas que el Departamento de Agricultura ya opera;
+y dispone que el acceso será siempre gratuito.
+La medida tampoco traspasa la propiedad de los terrenos públicos. Autoriza a
+arrendarlos, con el compromiso de sembrar o producir, y permite recuperar la parcela
+que no se trabaje.
+El tercer obstáculo es demostrar que se es agricultor. La Certificación de Agricultor
+Bona Fide abre la puerta a los beneficios contributivos del sector. La Ley 67-2025 permite
+obtenerla cuando el 51% del ingreso bruto proviene del negocio agroindustrial o, de
+forma alterna, por el valor de la producción o la inversión. Esa segunda vía es la que
+mejor describe a quien trabaja a tiempo parcial fuera de la finca mientras la levanta. Esta
+medida no reduce el 51%. Aclara con qué documentos se acredita la vía de producción o
+inversión, y que el salario del solicitante o de su cónyuge no es razón para denegar una
+solicitud basada en ella.
+La certeza también importa al momento de invertir. El Código Municipal exime
+de contribución sobre la propiedad las aves, el equipo y las estructuras construidas
+específicamente para la producción avícola, pero no especifica la producción de huevos.
+Criar gallinas ponedoras es producción avícola, y la ley debe decirlo sin dejar espacio a
+dudas. Esta Ley no crea una exención nueva: aclara que la vigente comprende la
+producción de huevos y su refrigeración, clasificación y empaque en la finca. La
+aclaración da certeza a todo avicultor, grande o pequeño.
+Ningún incentivo rinde fruto sin conocimiento. Por eso se fortalece la presencia en
+la finca del Servicio de Extensión Agrícola de la Universidad de Puerto Rico, con
+adiestramiento sobre el manejo seguro de los alimentos, la prevención de enfermedades
+en los animales y el manejo del negocio. También se ordena evaluar una póliza grupal de
+responsabilidad, para que un solo incidente no arruine a una familia ni deje sin remedio
+a un consumidor.
+La inversión que se propone es de $2.05 millones para el primer año. De esa
+cantidad, $150,000 provendrán del programa de incentivos agrícolas existente y el resto
+
+4
+se consignará en el presupuesto. Para ponerla en perspectiva, el gobierno informó $63.1
+millones en incentivos agrícolas estatales para el Año Fiscal 2026-2027. La medida exige,
+además, informar cuántas fincas se atienden y cuánto producen, para que la Asamblea
+Legislativa evalúe sus resultados antes de continuarla.
+La seguridad alimentaria se construye con fincas grandes, medianas y pequeñas.
+Esta Asamblea Legislativa entiende necesario que el próximo agricultor puertorriqueño,
+aunque comience con pocas aves y poca tierra, encuentre un lugar donde producir, un
+incentivo a su alcance y alguien que lo oriente.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como “Ley de Acceso a Tierras, Incentivos y Apoyo Técnico para
+3 Microproductores Agrícolas”.
+4 Artículo 2.- Política Pública.
+5 Será política pública del Gobierno de Puerto Rico aumentar el número de personas
+6 que producen alimentos en Puerto Rico, en particular huevos, y facilitar que los
+7 productores a pequeña escala tengan acceso a terrenos públicos, incentivos, orientación
+8 técnica y seguros adecuados a su tamaño. Para lograrlo, las agencias utilizarán los
+9 programas, la información y las plataformas que ya existen, y evitarán duplicarlos.
+10 Artículo 3.- Definiciones.
+11 Para fines de esta Ley, los siguientes términos tendrán el significado que se expresa a
+12 continuación:
+13 (a) “Autoridad”: Autoridad de Tierras de Puerto Rico.
+14 (b) “Departamento”: Departamento de Agricultura de Puerto Rico.
+
+5
+1 (c) “Microproductor”: productor, según lo define la Ley 238-1996, según enmendada,
+2 conocida como “Ley para el Ordenamiento de las Industrias Agropecuarias de Puerto
+3 Rico”, o persona que se proponga serlo, que cumpla con dos condiciones: (1) ser persona
+4 natural, cooperativa agrícola o empresa familiar cuyos dueños trabajen directamente la
+5 finca; y (2) producir o proponerse producir alimentos en Puerto Rico, con una operación
+6 que no exceda de dos mil novecientas noventa y nueve (2,999) gallinas ponedoras, mil
+7 (1,000) aves para sacrificio al año, ni cinco (5) cuerdas de cultivo.
+8 (d) “Entidad titular”: la Autoridad, la Administración de Terrenos de Puerto Rico y
+9 toda otra agencia o corporación pública de la Rama Ejecutiva que sea dueña o
+10 administradora de una tierra agrícola subutilizada.
+11 (e) “Registro”: Registro de Tierras Agrícolas Públicas Subutilizadas creado por esta
+12 Ley.
+13 (f) “Secretario”: Secretario del Departamento de Agricultura.
+14 (g) “Servicio de Extensión”: Servicio de Extensión Agrícola de la Universidad de
+15 Puerto Rico.
+16 (h) “Tierra agrícola subutilizada”: terreno público rústico con potencial agrícola que
+17 esté en desuso, abandonado o sin uso productivo durante los doce (12) meses anteriores,
+18 y que no esté arrendado, reservado por ley para otro fin público ni comprometido en un
+19 proyecto con fondos asignados.
+
+6
+1 Artículo 4.- Acreditación como Microproductor.
+2 (a) El Departamento acreditará como microproductor, sin costo, a quien presente una
+3 certificación jurada de que cumple con el Artículo 3(c) y evidencia de que opera una finca
+4 o tiene un plan para comenzarla. Emitirá su determinación dentro de treinta (30) días.
+5 (b) Toda licencia que el Departamento expida a productores dentro de los límites del
+6 Artículo 3(c) bastará para acreditar esa condición, sin trámite adicional.
+7 (c) La acreditación permitirá solicitar los beneficios de esta Ley. No sustituirá los
+8 permisos o licencias que se requieran para operar, ni constituirá por sí sola una
+9 Certificación de Agricultor Bona Fide.
+10 Artículo 5.- Incentivo de Equipo para Microproductores.
+11 (a) El Departamento establecerá, dentro de su programa de incentivos agrícolas, una
+12 categoría para microproductores. No podrá requerir para esta un mínimo de gallinas
+13 ponedoras, de cuerdas ni de ingresos.
+14 (b) El incentivo podrá cubrir hasta el cincuenta por ciento (50%) del costo de equipo
+15 de refrigeración, energía de respaldo, gallineros, cercas, sistemas de agua, manejo de
+16 desechos y bioseguridad. El Departamento fijará por reglamento o carta circular la
+17 cantidad máxima por finca, según los fondos disponibles.
+18 (c) El pago se hará al suplidor contra factura o mediante reembolso, si el
+19 microproductor presenta evidencia del pago. El Departamento verificará la compra y su
+20 uso en la finca.
+
+7
+1 (d) Tendrán prioridad los productores de huevos con menos de mil una (1,001)
+2 ponedoras, las personas que inician su primera finca y las operaciones que requieran
+3 equipo para cumplir con requisitos sanitarios o ambientales.
+4 (e) No podrán recibirse dos incentivos para cubrir la misma parte del costo de un
+5 equipo. El participante que venda o abandone el equipo antes de tres (3) años sin
+6 autorización devolverá la parte proporcional del incentivo.
+7 Artículo 6.- Registro de Tierras Agrícolas Públicas Subutilizadas.
+8 (a) Creación. Se crea el Registro de Tierras Agrícolas Públicas Subutilizadas, público
+9 y gratuito, adscrito al Departamento. Este lo mantendrá en las plataformas electrónicas
+10 que ya opera, en coordinación con la Junta de Planificación y el Puerto Rico Innovation
+11 and Technology Service (PRITS). No se cobrará cargo o cuota alguna por consultarlo, sin
+12 importar la frecuencia de uso.
+13 (b) Información inicial. Las entidades titulares identificarán sus tierras agrícolas
+14 subutilizadas con la información que ya tengan y la remitirán al Departamento en el
+15 formato uniforme que este provea. No se requerirá una mensura o tasación nueva para
+16 incluir un terreno. La implantación será por fases:
+17 (1) la Autoridad remitirá su información dentro de los ciento ochenta (180) días de
+18 la vigencia de esta Ley;
+19 (2) la Administración de Terrenos de Puerto Rico, dentro de los doce (12) meses; y
+20 (3) las demás entidades titulares, dentro de los dieciocho (18) meses.
+21 (c) Contenido. El Registro indicará, para cada terreno: el municipio; la cabida
+22 aproximada; la entidad titular; el uso agrícola permitido; si se conoce que tiene acceso,
+
+8
+1 agua o electricidad; su disponibilidad; la forma de solicitarlo; y la fecha de la última
+2 certificación. Para prevenir ocupaciones ilegales, la localización exacta según el catastro
+3 no aparecerá en el listado general. Se informará a los solicitantes durante la convocatoria.
+4 (d) Actualización. Cada entidad titular designará a un funcionario responsable, quien:
+5 (1) certificará la información los días 31 de enero y 31 de julio de cada año, aunque
+6 no haya cambios; y
+7 (2) notificará al Departamento, dentro de treinta (30) días, todo arrendamiento,
+8 venta, cambio de uso o cualquier otra situación que afecte la disponibilidad de un
+9 terreno.
+10 (e) Información vencida. Si una entidad no certifica dentro de los treinta (30) días
+11 siguientes a la fecha requerida, el Registro marcará sus terrenos como “información sin
+12 certificar”. Si pasan noventa (90) días sin certificación, dejarán de anunciarse como
+13 disponibles hasta que se certifiquen. El Departamento publicará en el Registro el nombre
+14 de las entidades en incumplimiento y lo notificará a la Asamblea Legislativa en el informe
+15 anual.
+16 (f) Coordinación. El Departamento utilizará la información del Registro Interactivo de
+17 Propiedades Públicas creado por la Ley 19-2011, según enmendada, y la del Comité de
+18 Evaluación y Disposición de Bienes Inmuebles, y la compartirá con estos, para que
+19 ninguna entidad tenga que informar dos veces el mismo terreno.
+20 (g) Efecto. La inclusión de un terreno en el Registro no constituye una oferta ni
+21 concede derechos sobre él. Su omisión no impedirá que se solicite.
+
+9
+1 Artículo 7.- Acceso a Terrenos de la Autoridad de Tierras.
+2 (a) La Autoridad considerará las solicitudes de arrendamiento de microproductores
+3 sin exigir un número mínimo de cuerdas.
+4 (b) Dentro de ciento ochenta (180) días de la vigencia de esta Ley, la Autoridad
+5 identificará, entre los terrenos que informe al Registro, predios aptos para ofrecerse en
+6 parcelas de entre un cuarto (1/4) de cuerda y cinco (5) cuerdas. Procurará incluir predios
+7 en cada una de las regiones agrícolas en que tenga terrenos disponibles, y dará
+8 preferencia a los que cuenten con acceso y agua.
+9 (c) La Autoridad anunciará en el Registro, junto con la información requerida por el
+10 Artículo 6(c), el canon y la fecha límite para solicitar cada parcela.
+11 (d) Las parcelas se adjudicarán mediante convocatoria pública y criterios publicados
+12 de antemano, que incluirán la viabilidad del plan de trabajo, la experiencia o el
+13 compromiso de adiestrarse, y la producción de alimentos que Puerto Rico importa en
+14 grandes cantidades, como el huevo. Ningún solicitante recibirá más de una parcela
+15 mientras haya otros solicitantes cualificados en espera.
+16 (e) La Administración de Terrenos de Puerto Rico y las demás entidades titulares
+17 podrán ofrecer sus terrenos conforme a este Artículo y al Artículo 8, directamente o
+18 mediante acuerdo con la Autoridad, en la medida en que su ley orgánica lo permita.
+19 Artículo 8.- Condiciones de los Contratos.
+20 (a) Los contratos tendrán un término inicial de cinco (5) años, renovable si el
+21 microproductor ha cumplido. El canon podrá ser menor al del mercado cuando la
+22 Autoridad determine por escrito que el fin público agrícola lo justifica.
+
+10
+1 (b) El terreno se destinará exclusivamente a la producción agrícola. Se prohíben la
+2 construcción de residencias, el subarrendamiento y la cesión del contrato sin
+3 autorización.
+4 (c) La Autoridad podrá resolver (dar por terminado) el contrato, luego de notificar al
+5 microproductor y darle oportunidad de ser oído, si:
+6 (1) la producción no comienza dentro de doce (12) meses;
+7 (2) el terreno se abandona por seis (6) meses sin justa causa; o
+8 (3) se incumplen las condiciones del contrato.
+9 (d) Si la Autoridad termina el contrato antes de su vencimiento por una necesidad
+10 pública, compensará el valor razonable de las mejoras agrícolas autorizadas que no
+11 puedan removerse y permitirá recoger la cosecha.
+12 (e) La Autoridad conservará siempre la titularidad. Los contratos no concederán
+13 opción de compra ni derecho a título.
+14 (f) Los contratos cumplirán con la legislación aplicable sobre propiedad pública,
+15 contratación gubernamental, uso de terrenos y reservas agrícolas, incluida la Ley 26-2017,
+16 según enmendada, conocida como “Ley de Cumplimiento con el Plan Fiscal”, en lo que
+17 corresponda. Cuando se requiera la intervención del Comité de Evaluación y Disposición
+18 de Bienes Inmuebles, la Autoridad la solicitará antes de publicar la parcela.
+19 Artículo 9.- Orientación y Adiestramiento.
+20 (a) Dentro de noventa (90) días de la vigencia de esta Ley, el Departamento y la
+21 Universidad de Puerto Rico otorgarán un acuerdo para que el Servicio de Extensión
+22 ofrezca a los microproductores, sin costo:
+
+11
+1 (1) adiestramiento sobre el manejo seguro de los alimentos (inocuidad), la
+2 prevención de enfermedades en los animales (bioseguridad) y el manejo del
+3 negocio;
+4 (2) visitas de orientación a la finca; y
+5 (3) ayuda para completar solicitudes de incentivos, permisos y registros.
+6 (b) El personal del Servicio de Extensión no tendrá funciones de fiscalización.
+7 (c) Si el acuerdo no se otorga dentro del término dispuesto, el Departamento prestará
+8 estos servicios con su personal o mediante contrato con agrónomos licenciados, hasta que
+9 se otorgue.
+10 (d) El Departamento podrá establecer acuerdos voluntarios y compensados con
+11 municipios para ofrecer orientación y recibir documentos. Esta Ley no impone
+12 obligaciones económicas a los municipios.
+13 Artículo 10.- Póliza Grupal de Responsabilidad.
+14 (a) La Corporación de Seguros Agrícolas, en consulta con la Oficina del Comisionado
+15 de Seguros, completará dentro de doce (12) meses de la vigencia de esta Ley un estudio
+16 actuarial y de mercado sobre una póliza grupal de responsabilidad pública y de
+17 productos para microproductores.
+18 (b) Si el estudio demuestra que es viable, la Corporación negociará o facilitará la póliza
+19 dentro de los seis (6) meses siguientes. La cubierta no será menor de cien mil dólares
+20 ($100,000) por ocurrencia. Los fondos asignados por esta Ley podrán utilizarse para pagar
+21 parte de la prima.
+
+12
+1 (c) No se creará un fondo autoasegurado sin autorización legislativa posterior. El
+2 Gobierno de Puerto Rico no responderá por las reclamaciones cubiertas por la póliza.
+3 Artículo 11.- Se añade un párrafo (4) al apartado (a) de la Sección 1020.08 de la Ley 60-
+4 2019, según enmendada, conocida como “Código de Incentivos de Puerto Rico”, para que
+5 lea como sigue:
+6 “Sección 1020.08. — Definiciones Aplicables a Actividades de Agroindustrias. —
+7 (a) …
+8 (1) …
+9 (2) …
+10 (3) …
+11 (4) Acreditación por Microproductores. — El microproductor acreditado por el
+12 Secretario de Agricultura conforme a la “Ley de Acceso a Tierras, Incentivos y Apoyo
+13 Técnico para Microproductores Agrícolas” podrá demostrar que cumple con el
+14 requisito de cincuenta y un por ciento (51%) del valor de la producción y/o inversión,
+15 dispuesto en el párrafo (3) de este apartado, conforme a lo siguiente:
+16 (A) La producción podrá demostrarse con registros de venta, recibos, facturas o
+17 informes de producción correspondientes a los doce (12) meses anteriores a la solicitud.
+18 La inversión podrá demostrarse con evidencia de los gastos de capital y de operación
+19 del negocio agroindustrial. El Secretario de Agricultura podrá verificar esta
+20 información mediante visita a la finca.
+
+13
+1 (B) Los ingresos por salario u otras fuentes ajenas al negocio agroindustrial, del
+2 solicitante o de su cónyuge, no se considerarán en contra de una solicitud basada en el
+3 valor de la producción y/o inversión.
+4 (C) No se exigirá una cabida mínima de terreno. La posesión de la finca podrá
+5 demostrarse mediante título, contrato, autorización escrita del dueño o declaración
+6 jurada que explique la base de la posesión.
+7 (D) Los beneficios contributivos reclamados se limitarán a los ingresos, la propiedad y
+8 las compras atribuibles al negocio agroindustrial.
+9 Lo dispuesto en este párrafo no exime del cumplimiento con los demás requisitos de este
+10 Código ni de la obligación de rendir planillas.”
+11 Artículo 12.- Se enmienda el inciso b) del Artículo 3 de la Ley 12-2026, conocida como
+12 “Ley del Registro Digital de Agricultores y Productos Locales”, para que lea como sigue:
+13 “Artículo 3. Definiciones
+14 Para fines de esta Ley, los términos tendrán los siguientes significados:
+15 a) …
+16 b) Registro Público de Agricultores: Plataforma digital que contendrá información
+17 sobre los agricultores bonafide, los productos que cosechan y los lugares donde
+18 están disponibles, incluyendo pero no limitándose a sus números de teléfono de
+19 contacto, correo electrónico[, dirección física y postal] y, con la autorización escrita
+20 del agricultor, su dirección física y postal.
+21 c) …”
+
+14
+1 Artículo 13.- Se enmienda el inciso 3 del Artículo 4 de la Ley 12-2026, conocida
+2 como “Ley del Registro Digital de Agricultores y Productos Locales”, para que lea como
+3 sigue:
+4 “Artículo 4. Creación del Registro Público de Agricultores Bonafide
+5 Se ordena al Departamento de Agricultura establecer y mantener un registro
+6 público digital que incluirá:
+7 1. …
+8 2. …
+9 3. [Ubicación de la finca o] Municipio en que ubica la finca y punto de venta que el
+10 agricultor designe. La dirección física o las coordenadas de la finca se publicarán
+11 únicamente con la autorización escrita del agricultor.
+12 4. …
+13 5. …
+14 …”
+15 Artículo 14.- Se enmienda el inciso (j) del Artículo 7.092 de la Ley 107-2020, según
+16 enmendada, conocida como “Código Municipal de Puerto Rico”, para que lea como
+17 sigue:
+18 “Artículo 7.092 — Propiedad Exenta de la Imposición de Contribuciones
+19 Estarán exentos de tributación para la imposición de toda contribución sobre la
+20 propiedad mueble e inmueble los siguientes bienes:
+21 (a) …
+22 …
+
+15
+1 (j) Los frutos por cosechar y productos de la tierra que sean precisamente
+2 propiedad del productor y mientras estén en poder de este; el ganado vacuno y
+3 los silos que se usen en la ganadería exclusivamente para fermentar forraje; las
+4 aves, el equipo y las estructuras construidas específicamente para la producción
+5 avícola, incluida la producción de huevos y su refrigeración, clasificación y empaque en la
+6 finca; el ganado porcino y el equipo y estructuras construidas específicamente para
+7 la crianza porcina; y el ganado caballar de sangre pura dedicado a la reproducción,
+8 caballos de carreras, el equipo y estructuras construidas y los terrenos
+9 desarrollados específicamente para la crianza de caballos de carreras de sangre
+10 pura. Se entenderá por ganado caballar de sangre pura de carrera dedicado a la
+11 reproducción aquel que este inscrito en el Registro Genealógico de Ejemplares de
+12 Carreras de Puerto Rico que mantiene la Administración de la Industria y el
+13 Deporte Hípico, de conformidad con los reglamentos vigentes.
+14 (k) …
+15 …”
+16 Artículo 15.- Asignación de Fondos.
+17 (a) Para implantar esta Ley durante el Año Fiscal 2027-2028, se asigna al
+18 Departamento de Agricultura la cantidad de hasta dos millones cincuenta mil dólares
+19 ($2,050,000), que provendrá de:
+20 (1) el programa de incentivos agrícolas del Departamento, hasta ciento cincuenta
+21 mil dólares ($150,000), para el incentivo de equipo del Artículo 5; y
+
+16
+1 (2) una partida que se consignará en el Presupuesto General de ese año fiscal, hasta
+2 un millón novecientos mil dólares ($1,900,000), para los demás fines de esta Ley.
+3 (b) Esos fondos se distribuirán como sigue:
+4 (1) hasta un millón de dólares ($1,000,000) para el acuerdo con el Servicio de
+5 Extensión;
+6 (2) hasta trescientos cincuenta mil dólares ($350,000) para acuerdos con
+7 municipios;
+8 (3) hasta ciento cincuenta mil dólares ($150,000) para el incentivo de equipo del
+9 Artículo 5;
+10 (4) hasta doscientos mil dólares ($200,000) para el estudio y para pagar parte de la
+11 prima de la póliza del Artículo 10; y
+12 (5) hasta trescientos cincuenta mil dólares ($350,000) para el Registro del Artículo
+13 6, incluida la verificación de los terrenos en el campo.
+14 (c) El Secretario podrá transferir entre partidas hasta el quince por ciento (15%) de
+15 cada una, previa notificación a la Oficina de Gerencia y Presupuesto. Los sobrantes
+16 podrán destinarse, sin ese límite, al incentivo de equipo.
+17 (d) En años subsiguientes, los gastos se incluirán en el presupuesto del Departamento.
+18 El Departamento podrá parear estos fondos con fondos federales o privados.
+19 (e) La asignación estará sujeta a la disponibilidad de fondos y a la Ley Pública 114-
+20 187, conocida como “Puerto Rico Oversight, Management, and Economic Stability Act”
+21 (PROMESA).
+
+17
+1 Artículo 16.- Reglamentación.
+2 El Departamento, la Autoridad y la Corporación de Seguros Agrícolas adoptarán o
+3 enmendarán la reglamentación necesaria para implantar esta Ley dentro de ciento
+4 ochenta (180) días de su vigencia, conforme a la Ley 38-2017, según enmendada, conocida
+5 como “Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”, en
+6 lo que les sea aplicable.
+7 Artículo 17.- Informe Anual.
+8 No más tarde del 1 de marzo de cada año, el Departamento remitirá un informe a
+9 ambas Secretarías de la Asamblea Legislativa. Lo preparará con la información que le
+10 provean las entidades titulares y la Corporación de Seguros Agrícolas. El informe
+11 incluirá:
+12 (1) el número de microproductores acreditados;
+13 (2) los incentivos solicitados y concedidos, por municipio y tamaño de finca;
+14 (3) los terrenos incluidos en el Registro y el cumplimiento de cada entidad titular
+15 con las certificaciones;
+16 (4) las parcelas ofrecidas, solicitadas, adjudicadas y recuperadas;
+17 (5) las visitas y los adiestramientos ofrecidos;
+18 (6) la producción informada, con detalle de las docenas de huevos;
+19 (7) el estado de la póliza grupal; y
+20 (8) el uso de los fondos.
+
+18
+1 Artículo 18.- Cláusula de Supremacía.
+2 (a) Ante cualquier discrepancia entre las disposiciones de esta Ley y las de cualquier
+3 otra ley, reglamento, orden administrativa, carta circular u ordenanza municipal del
+4 Gobierno de Puerto Rico, prevalecerán las de esta Ley. Toda disposición incompatible
+5 quedará sin efecto únicamente en la medida de esa incompatibilidad.
+6 (b) Esta cláusula no se interpretará en menoscabo de la Constitución de Puerto Rico,
+7 la Constitución de los Estados Unidos, la legislación y reglamentación federal aplicable,
+8 incluida la Ley Pública 114-187 (PROMESA), ni de las leyes que el Artículo 8(f) mantiene
+9 aplicables a los contratos sobre terrenos públicos.
+10 Artículo 19.- Separabilidad.
+11 Si cualquier parte de esta Ley fuera declarada inconstitucional o nula por un tribunal
+12 con jurisdicción, dicha determinación no afectará las restantes disposiciones, que
+13 permanecerán en vigor.
+14 Artículo 20.- Vigencia.
+15 Esta Ley comenzará a regir inmediatamente después de su aprobación. El Artículo 14
+16 aplicará a los años fiscales que comiencen después de su vigencia y no dará derecho a
+17 reintegros.
