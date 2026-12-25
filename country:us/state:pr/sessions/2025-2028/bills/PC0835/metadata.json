@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
@@ -236,11 +236,11 @@
       "organization_id": null
     },
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

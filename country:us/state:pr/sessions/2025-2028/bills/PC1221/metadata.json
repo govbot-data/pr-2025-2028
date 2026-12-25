@@ -54,6 +54,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Swanny  E. Vargas Laureano",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
@@ -62,19 +70,11 @@
       "organization_id": null
     },
     {
-      "name": "Estrella   Mart\u00ednez Soto",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Swanny  E. Vargas Laureano",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     },
     {
@@ -86,11 +86,11 @@
       "organization_id": null
     },
     {
-      "name": "Sol Y. Higgins Cuadrado",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

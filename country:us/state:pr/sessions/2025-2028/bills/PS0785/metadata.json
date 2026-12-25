@@ -206,22 +206,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
@@ -230,11 +214,27 @@
       "organization_id": null
     },
     {
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
+      "organization_id": null
+    },
+    {
       "name": "\u00c1ngel   Toledo L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
