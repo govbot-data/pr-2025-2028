@@ -106,11 +106,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz",
+      "name": "Migdalia   Padilla Alvelo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
+      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
       "organization_id": null
     },
     {
@@ -119,22 +119,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "H\u00e9ctor  J. S\u00e1nchez \u00c1lvarez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor  J. S\\u00e1nchez \\u00c1lvarez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Migdalia   Padilla Alvelo",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
       "organization_id": null
     },
     {
@@ -151,6 +135,22 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas  Rivera Schatz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "H\u00e9ctor  J. S\u00e1nchez \u00c1lvarez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"H\\u00e9ctor  J. S\\u00e1nchez \\u00c1lvarez\"}",
       "organization_id": null
     }
   ],

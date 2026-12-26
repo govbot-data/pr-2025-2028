@@ -548,14 +548,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda  Soto Tolentino",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
-      "organization_id": null
-    },
-    {
       "name": "Migdalia   Padilla Alvelo",
       "classification": "primary",
       "entity_type": "person",
@@ -569,6 +561,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wanda  Soto Tolentino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
       "organization_id": null
     }
   ],

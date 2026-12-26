@@ -344,11 +344,35 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carmen   Medina Calder\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ensol  Rodr\u00edguez Torres",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Edgar  Robles  Rivera",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     },
     {
@@ -360,11 +384,19 @@
       "organization_id": null
     },
     {
-      "name": "Edgar  Robles  Rivera",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jorge  Navarro  Su\u00e1rez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     },
     {
@@ -384,11 +416,11 @@
       "organization_id": null
     },
     {
-      "name": "Ensol  Rodr\u00edguez Torres",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     },
     {
@@ -400,43 +432,11 @@
       "organization_id": null
     },
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Emilio   Carlo  Acosta",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmen   Medina Calder\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Wanda   Del Valle Correa",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jorge  Navarro  Su\u00e1rez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

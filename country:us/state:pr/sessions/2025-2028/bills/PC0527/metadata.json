@@ -188,11 +188,27 @@
   ],
   "sponsorships": [
     {
+      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Edgar  Robles  Rivera",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     },
     {
@@ -209,22 +225,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
-      "organization_id": null
-    },
-    {
-      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Edgar  Robles  Rivera",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],
