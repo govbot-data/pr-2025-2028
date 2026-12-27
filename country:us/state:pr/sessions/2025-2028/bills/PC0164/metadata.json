@@ -314,11 +314,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     },
     {
@@ -330,22 +330,6 @@
       "organization_id": null
     },
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jorge  Navarro  Su\u00e1rez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
@@ -354,11 +338,19 @@
       "organization_id": null
     },
     {
-      "name": "Jerry   Nieves Rosario",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     },
     {
@@ -370,11 +362,19 @@
       "organization_id": null
     },
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jerry   Nieves Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],
