@@ -294,6 +294,22 @@
   ],
   "sponsorships": [
     {
+      "name": "Lisie J. Burgos Mu\u00f1iz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jerry   Nieves Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
@@ -302,19 +318,11 @@
       "organization_id": null
     },
     {
-      "name": "Fernando   Sanabria  Col\u00f3n",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Nelie  Lebr\u00f3n Robles",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     },
     {
@@ -334,27 +342,11 @@
       "organization_id": null
     },
     {
-      "name": "Gretchen M. Hau",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Lisie J. Burgos Mu\u00f1iz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jerry   Nieves Rosario",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     },
     {
@@ -363,6 +355,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nelie  Lebr\u00f3n Robles",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     }
   ],
