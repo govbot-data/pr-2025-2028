@@ -1,0 +1,458 @@
+[
+  {
+    "bill": "NM0056",
+    "id": "20250319T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#29546-0056",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#29546",
+    "state": "pr"
+  },
+  {
+    "bill": "NM0186",
+    "id": "20250623T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30677-0186",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30677",
+    "state": "pr"
+  },
+  {
+    "bill": "NM0225",
+    "id": "20250828T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31054-0225",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31054",
+    "state": "pr"
+  },
+  {
+    "bill": "NM0349",
+    "id": "20260202T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#32761-0349",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#32761",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0011",
+    "id": "20260622T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34912-0011",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34912",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0347",
+    "id": "20251112T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#32108-0347",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#32108",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0348",
+    "id": "20260622T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34944-0348",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34944",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0426",
+    "id": "20260615T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34824-0426",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34824",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0500",
+    "id": "20250625T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30800-0500",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30800",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0500",
+    "id": "20250630T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30924-0500",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30924",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0559",
+    "id": "20260202T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#32713-0559",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#32713",
+    "state": "pr"
+  },
+  {
+    "bill": "PC0781",
+    "id": "20251112T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#32125-0781",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#32125",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0049",
+    "id": "20250206T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#29165-0049",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#29165",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0049",
+    "id": "20250529T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30392-0049",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30392",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0057",
+    "id": "20250825T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31016-0057",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31016",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0057",
+    "id": "20251118T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#32263-0057",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#32263",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0097",
+    "id": "20250922T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31250-0097",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31250",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0670",
+    "id": "20251014T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31529-0670",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31529",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0679",
+    "id": "20251023T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31750-0679",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31750",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0751",
+    "id": "20260521T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34443-0751",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34443",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0767",
+    "id": "20260427T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#33947-0767",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#33947",
+    "state": "pr"
+  },
+  {
+    "bill": "PS0992",
+    "id": "20260507T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34245-0992",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34245",
+    "state": "pr"
+  },
+  {
+    "bill": "PS1027",
+    "id": "20260625T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#35079-1027",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#35079",
+    "state": "pr"
+  },
+  {
+    "bill": "PS1418",
+    "id": "20261022T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#36019-1418",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#36019",
+    "state": "pr"
+  },
+  {
+    "bill": "PS1447",
+    "id": "20261102T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#36163-1447",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#36163",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0025",
+    "id": "20250609T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30474-0025",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30474",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0140",
+    "id": "20250625T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30821-0140",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30821",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0273",
+    "id": "20260924T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#35695-0273",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#35695",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0273",
+    "id": "20261116T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#36337-0273",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#36337",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0291",
+    "id": "20260615T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34825-0291",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34825",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0328",
+    "id": "20260914T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#35582-0328",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#35582",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0339",
+    "id": "20261001T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#35783-0339",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#35783",
+    "state": "pr"
+  },
+  {
+    "bill": "RCC0417",
+    "id": "20261111T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#36355-0417",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#36355",
+    "state": "pr"
+  },
+  {
+    "bill": "RCS0032",
+    "id": "20250407T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#29730-0032",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#29730",
+    "state": "pr"
+  },
+  {
+    "bill": "RCS0032",
+    "id": "20260619T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34853-0032",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34853",
+    "state": "pr"
+  },
+  {
+    "bill": "RCS0100",
+    "id": "20260120T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#32465-0100",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#32465",
+    "state": "pr"
+  },
+  {
+    "bill": "RCS0100",
+    "id": "20260217T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#33042-0100",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#33042",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0048",
+    "id": "20250306T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#29377-0048",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#29377",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0161",
+    "id": "20250529T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30386-0161",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30386",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0165",
+    "id": "20250602T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30410-0165",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30410",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0173",
+    "id": "20250609T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#30473-0173",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#30473",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0193",
+    "id": "20250929T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31318-0193",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31318",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0226",
+    "id": "20250908T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31107-0226",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31107",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0252",
+    "id": "20251023T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31757-0252",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31757",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0287",
+    "id": "20251001T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31353-0287",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31353",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0308",
+    "id": "20251027T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#31817-0308",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#31817",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0345",
+    "id": "20260528T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34574-0345",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34574",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0432",
+    "id": "20260209T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#32924-0432",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#32924",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0510",
+    "id": "20260521T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#34463-0510",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#34463",
+    "state": "pr"
+  },
+  {
+    "bill": "RS0597",
+    "id": "20261015T000000Z.vote_event.pass.upper",
+    "kind": "renamed_key",
+    "new_key": "https://public.senado.evotepr.com/api/reports/measures#35896-0597",
+    "night": "2026-12-29T13:15:56Z",
+    "old_key": "https://public.senado.evotepr.com/api/reports/measures#35896",
+    "state": "pr"
+  },
+  {
+    "kind": "renamed_key",
+    "more": 2515,
+    "night": "2026-12-29T13:15:56Z",
+    "state": "pr"
+  }
+]
