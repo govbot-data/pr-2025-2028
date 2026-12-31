@@ -186,11 +186,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Juan O. Morales Rodr\u00edguez",
+      "name": "\u00c1ngel   Toledo L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rafael   Santos Ortiz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     },
     {
@@ -202,6 +210,22 @@
       "organization_id": null
     },
     {
+      "name": "Jos\u00e9 Luis  Dalmau Santiago",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Juan O. Morales Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
@@ -210,19 +234,11 @@
       "organization_id": null
     },
     {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "name": "Joanne  Rodr\u00edguez Veve",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Rafael   Santos Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
+      "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve\"}",
       "organization_id": null
     },
     {
@@ -242,19 +258,11 @@
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 Luis  Dalmau Santiago",
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Joanne  Rodr\u00edguez Veve",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve\"}",
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
@@ -279,14 +287,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "\u00c1ngel   Toledo L\u00f3pez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

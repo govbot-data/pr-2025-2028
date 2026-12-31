@@ -116,14 +116,6 @@
       "organization_id": null
     },
     {
-      "name": "Miembros   PNP",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Miembros   PNP\"}",
-      "organization_id": null
-    },
-    {
       "name": "Joanne  Rodr\u00edguez Veve",
       "classification": "primary",
       "entity_type": "person",
@@ -137,6 +129,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Miembros   PNP",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Miembros   PNP\"}",
       "organization_id": null
     }
   ],
