@@ -96,11 +96,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde",
+      "name": "Migdalia   Padilla Alvelo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
+      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
       "organization_id": null
     },
     {
@@ -109,14 +109,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Migdalia   Padilla Alvelo",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
       "organization_id": null
     },
     {
@@ -133,6 +125,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ada   \u00c1lvarez Conde",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

@@ -140,14 +140,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
-      "organization_id": null
-    },
-    {
       "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
@@ -161,6 +153,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joel   Franqui Atiles",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

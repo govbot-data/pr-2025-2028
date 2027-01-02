@@ -304,6 +304,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Axel  Roque Gracia",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
+      "organization_id": null
+    },
+    {
       "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
@@ -312,11 +320,11 @@
       "organization_id": null
     },
     {
-      "name": "Swanny  E. Vargas Laureano",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     },
     {
@@ -325,14 +333,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Axel  Roque Gracia",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     },
     {
@@ -352,11 +352,11 @@
       "organization_id": null
     },
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     },
     {
